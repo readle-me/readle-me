@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>2027 Fortune · readle me</title>
-<meta property="og:title" content="Your 2027 Fortune · readle me.">
+<meta property="og:title" content="2027 Fortune · readle me">
 <meta property="og:description" content="Your 2027 Year of the Red Sheep fortune from Korean saju: scores, month-by-month luck, roasts and compatibility.">
 <meta property="og:type" content="website">
 <meta name="description" content="Your 2027 Year of the Red Sheep fortune from Korean saju: scores, month-by-month luck, roasts and compatibility.">
@@ -163,6 +163,16 @@ body :is(h1,h2,h3),.disp{font-family:Fredoka,Nunito,"Noto Sans KR",sans-serif;fo
 @keyframes qw{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg) translateY(-3px)}}
 @keyframes fpop{0%{transform:scale(.2) rotate(-25deg);opacity:0}100%{transform:none;opacity:1}}
 @media (prefers-reduced-motion:reduce){.fvs .q span,.fvs .pop{animation:none}}
+</style>
+<style>
+.yc .tag.t2{margin-left:6px;background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.vx{font-weight:600;border-left:3px solid var(--acc);padding-left:12px;border-radius:0}
+.vrels{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.vrel{padding:16px 18px}
+.vrel .vrp{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.04em;color:var(--mut);margin-right:8px}
+.vrel b{font-size:17px}
+.vrel p{margin:8px 0 0}
+.rd .vxp{font-weight:700}
 </style>
 <style>
 .rmsv{position:fixed;inset:0;z-index:999;background:rgba(31,24,40,.62);display:grid;place-items:center;padding:16px}
@@ -586,6 +596,35 @@ $('unk').addEventListener('change',()=>{$('tfs').disabled=$('unk').checked});
 ['csol','clun','leap'].forEach(i=>$(i).addEventListener('change',()=>{$('leapw').hidden=!$('clun').checked;$('err').textContent=''}));
 
 
+
+const VX={"ko": {"sl": ["신강 사주 · 기운이 넉넉한 편", "신약 사주 · 기운이 섬세한 편"], "tone": {"boost": "원래 기운이 넉넉한 사주예요. 2027년은 그 남는 힘을 밖으로 꺼내 쓰게 만드는 해라, 움직인 만큼 성과로 돌아와요.", "over": "원래 기운이 넉넉한 사주인데, 2027년이 힘을 더 얹어 줘요. 자신감이 넘쳐 고집으로 보이기 쉬우니 브레이크를 한 번씩 밟아 주세요.", "backup": "기운이 섬세한 편인 사주예요. 2027년이 뒤에서 받쳐 주는 기운을 보내 줘서, 작년보다 덜 지치고 든든하게 버틸 수 있어요.", "heavy": "기운이 섬세한 편인 사주예요. 2027년은 해야 할 일과 써야 할 에너지가 한꺼번에 몰려오는 해라, 욕심을 반만 내야 끝까지 갈 수 있어요."}, "tw": [["이미 힘이 센데 비견까지 와서, 혼자서도 충분하다는 착각이 커져요. 협업을 일부러 챙기세요.", "힘이 부족했던 사주에 같은 편이 생기는 해라, 든든한 동료나 친구가 나타나요."], ["경쟁심이 과열되기 쉬워요. 이기는 것보다 지키는 게 중요한 해예요.", "경쟁자가 오히려 자극이 돼서, 오랜만에 승부욕이 살아나요."], ["넘치는 힘이 재능으로 술술 풀려 나와요. 취미가 일이 될 수도 있어요.", "하고 싶은 건 많은데 체력이 따라가기 벅차요. 먹고 자는 것부터 챙기세요."], ["말과 아이디어가 무기가 되는 해예요. 표현할수록 기회가 와요.", "말이 많아질수록 기운이 새요. 할 말의 반만 해도 충분해요."], ["큰돈을 굴릴 힘이 있는 해예요. 과감한 투자도 감당할 체력이 돼요.", "돈 냄새는 나는데 감당이 버거워요. 작게 시작해서 확인하고 키우세요."], ["꾸준히 모으는 돈이 제대로 불어나요. 월급과 저축이 효자예요.", "돈 관리할 일이 늘어서 피곤해요. 자동이체와 가계부가 살길이에요."], ["압박이 오히려 실력을 끌어올려요. 어려운 미션일수록 잘 맞아요.", "책임과 압박이 한꺼번에 몰려와요. 못 하겠는 일은 일찍 말하세요."], ["승진, 직함, 인정이 따라오는 해예요. 원칙대로 가면 이겨요.", "규칙과 평가가 부담으로 다가와요. 완벽보다 마감 지키기가 먼저예요."], ["생각이 너무 많아져서 실행이 늦어져요. 고민은 3일 안에 끝내세요.", "직감과 영감이 살아나서, 공부나 새로운 분야에 눈이 뜨이는 해예요."], ["도와주는 사람이 많아서 오히려 게을러지기 쉬워요. 받은 만큼 움직이세요.", "귀인과 공부운이 같이 들어와요. 자격증이나 배움에 투자하면 남아요."]], "toneRoast": {"boost": "힘이 넘쳐서 운동, 공부, 사이드 프로젝트를 한꺼번에 등록하실 거예요. 셋 중 끝까지 가는 건 하나예요.", "over": "\"내 말이 맞다니까\"를 올해의 유행어로 미실 거예요. 틀린 날도 있어요.", "backup": "작년보다 덜 지쳐서 약속을 마구 잡으실 거예요. 체력이 리필된 거지, 무한은 아니에요.", "heavy": "\"이번 주만 버티자\"를 쉰 번은 하실 거예요. 쉬는 것도 일정에 넣으세요."}, "tonePred": {"boost": "가을쯤 \"올해 진짜 많이 했다\"는 말을 들어요", "over": "고집 때문에 한 번 손해 보고, 그걸로 크게 배워요", "backup": "오래 미뤘던 일을 드디어 시작해요", "heavy": "한 가지를 과감히 그만두고 오히려 숨통이 트여요"}, "pn": ["연주", "월주", "일주", "시주"], "dom": ["집안과 뿌리", "일과 직장", "연애와 나 자신", "계획과 미래"], "rel": {"chung": ["충 · 부딪힘", "{d} 쪽 판이 크게 흔들려요. 이사, 이직, 이별처럼 무언가를 바꾸는 일이 생기기 쉬운 자리예요. 흔들릴 때 새판을 짜면 오히려 기회가 돼요.", "올해 \"다 갈아엎고 싶다\"는 말을 최소 세 번은 하실 거예요. 그리고 한 번은 진짜 엎어요.", "방 구조든 직장이든, 뭔가 하나는 통째로 바꿔요"], "hyung": ["형 · 삐걱거림", "{d} 쪽에서 사소한 마찰이 자꾸 생겨요. 서류, 계약, 약속은 두 번씩 확인하세요. 꼼꼼함이 올해의 부적이에요.", "\"그거 확인했어?\"라는 질문에 \"어… 아마?\"라고 답하는 순간이 올 거예요. 확인하세요.", "서류 하나 때문에 은행이나 관공서를 두 번 가요"], "hap": ["합 · 끌림", "{d} 쪽에 좋은 인연이 붙어요. 사람이 들어오고, 손잡을 일이 생겨요. 제안이 오면 일단 들어 보세요.", "올해 사람 복이 터지는데, 그 약속을 다 잡다가 정작 쉴 날이 없어요.", "\"우리 같이 해 볼래요?\"라는 제안을 받아요"], "samhap": ["반합 · 한 팀", "{d} 쪽 기운이 2027년과 한 팀이 돼요. 같이 일할 사람과 같이 갈 방향이 또렷해지는 자리예요.", "팀이 생기니까 신나서 단톡방을 만드실 거예요. 그리고 공지는 혼자 다 올리시겠죠.", "새로운 모임이나 팀에 들어가요"], "wonjin": ["원진 · 신경전", "{d} 쪽에 괜히 서운하고 신경 쓰이는 일이 생겨요. 별것 아닌 말이 마음에 걸리면, 하루 자고 나서 다시 생각하세요.", "읽씹 하나로 밤새 소설을 쓰실 거예요. 상대는 그냥 자고 있었어요.", "사소한 오해 하나가 생겼다가 웃으면서 풀려요"], "same": ["복음 · 같은 글자", "{d} 자리에 2027년과 같은 未가 있어요. 예전에 했던 고민이나 일이 다시 돌아오는 해라, 그때 못 끝낸 걸 마무리하기 좋아요.", "\"이거 예전에도 했던 고민인데…\" 네, 맞아요. 또 하실 거예요.", "연락이 끊겼던 사람에게서 갑자기 연락이 와요"]}, "calm": ["조용한 해", "2027년의 未가 내 사주 지지와 크게 부딪히거나 묶이지 않아요. 큰 변동 없이 내 페이스대로 가는 해예요.", "큰 사건 없이 평온해서, 연말에 \"올해 뭐 했지?\" 하실 거예요"], "secH": "2027년, 내 사주에서 움직이는 자리", "secS": "2027년의 未(양)가 내 사주 네 기둥과 어떻게 부딪히고 묶이는지 봤어요.", "dist": {"new": ["원래 사주에 내 편 기운(비겁)이 없었는데, 올해 처음 들어와요. 혼자 버티던 일에 같이 갈 사람이 생겨요.", "사주에 표현하는 기운(식상)이 없던 분이라, 올해는 처음으로 마음을 밖으로 꺼내기 쉬워져요. 하고 싶던 말, 해 보세요.", "원래 사주에 돈 기운(재성)이 없었는데 올해 들어와요. 처음 만져 보는 큰돈이나 첫 재테크가 생길 수 있어요. 흥분하지 말고 공부부터요.", "사주에 직장·책임 기운(관성)이 없던 분이라, 올해 처음으로 직함이나 역할이 주어져요. 낯설어도 받아 보세요.", "사주에 배움·도움 기운(인성)이 없던 분에게, 올해 처음으로 스승이나 귀인이 나타나요. 배우는 데 쓰는 돈은 아끼지 마세요."], "heavy": ["원래 내 편 기운(비겁)이 많은 사주에 또 더해져요. 고집과 경쟁이 과열되기 쉬우니, 돈이 얽힌 공동 일은 피하세요.", "원래 표현하는 기운(식상)이 넘치는 사주에 또 더해져요. 일을 자꾸 벌이기 쉬우니, 시작한 것 하나는 끝까지 가세요.", "원래 돈 기운(재성)이 많은 사주에 더해지는 해라, 들어오는 만큼 나가는 구멍도 커져요. 통장 쪼개기가 답이에요.", "원래 책임 기운(관성)이 많은 사주에 압박이 더해져요. 일을 더 받기 전에, 지금 들고 있는 걸 먼저 내려놓으세요.", "원래 생각·도움 기운(인성)이 많은 사주라, 올해는 고민만 하다 시기를 놓치기 쉬워요. 결정은 빠르게, 수정은 나중에."]}}, "en": {"sl": ["Strong chart", "Gentle chart"], "tone": {"boost": "Your chart runs on a full tank. 2027 gives that extra energy somewhere to go, so effort turns into results this year.", "over": "Your chart already runs on a full tank, and 2027 tops it up. Confidence will spill into stubbornness, so tap the brakes now and then.", "backup": "Your chart runs on a gentler battery. 2027 sends backup your way, so you will feel steadier and less drained than last year.", "heavy": "Your chart runs on a gentler battery, and 2027 piles on tasks and spending at once. Aim for half of what you want and you will actually finish it."}, "tw": [["You're already strong, and a Friend year makes you think you can do it all alone. Make a point of teaming up.", "A chart that needed allies finally gets one. Expect a solid friend or teammate to show up."], ["Competition can overheat. This year, protecting what you have matters more than winning.", "A rival turns into fuel. Your competitive streak comes back to life."], ["Extra energy flows straight into talent. A hobby could turn into income.", "You want to do everything, but your battery can't keep up. Food and sleep come first."], ["Words and ideas become weapons. The more you express, the more doors open.", "Every extra word drains you. Say half of what you planned and it's plenty."], ["You have the stamina for big money moves this year, even bold ones.", "You can smell money, but handling it feels heavy. Start small, test, then grow."], ["Steady saving actually compounds. Your paycheck and savings are the MVPs.", "More money admin than you'd like. Autopay and a budget app will save you."], ["Pressure levels you up. The harder the mission, the better you do.", "Responsibility and pressure arrive together. Say no early to what you can't carry."], ["Promotions, titles and recognition follow you. Play it by the book and you win.", "Rules and reviews feel heavy. Hit the deadline before chasing perfect."], ["Overthinking slows you down. Give every big decision three days, max.", "Intuition switches on. Great year to study something new or follow a hunch."], ["So much support that you might get lazy. Move as much as you're helped.", "Mentors and study luck arrive together. Courses and certificates pay off."]], "toneRoast": {"boost": "You'll sign up for the gym, a class and a side project in the same week. One survives.", "over": "'I told you so' becomes your catchphrase. You will be wrong at least once.", "backup": "Less tired than last year, so you'll say yes to everything. It's a refill, not infinite.", "heavy": "You'll say 'just get through this week' fifty times. Put rest on the calendar too."}, "tonePred": {"boost": "Someone tells you 'you did so much this year' by fall", "over": "Stubbornness costs you once, and you learn a lot from it", "backup": "You finally start the thing you kept postponing", "heavy": "You quit one thing on purpose and finally breathe"}, "pn": ["Year pillar", "Month pillar", "Day pillar", "Hour pillar"], "dom": ["your family", "your career", "your love life", "your plans"], "rel": {"chung": ["Clash", "Things shake up around {d}. Moving, switching jobs or ending something is likely here. Rebuild while it shakes and it turns into an opening.", "You'll say 'I want to burn it all down and start over' at least three times. Once, you actually will.", "You overhaul something completely, your room or your job"], "hyung": ["Friction", "Small frictions keep popping up around {d}. Double-check papers, contracts and plans. Being thorough is your lucky charm.", "Someone will ask 'did you check that?' and you'll say 'uh… probably?' Check it.", "One missing document sends you to the bank twice"], "hap": ["Bond", "Good connections stick around {d}. People come in and partnerships form. If someone pitches you something, hear them out.", "Your people luck explodes, and you'll book so many hangouts you forget to rest.", "Someone asks 'want to do this together?'"], "samhap": ["Team-up", "Energy around {d} teams up with 2027. Who to work with and where to head both get clearer here.", "New team, new group chat. You'll post every announcement yourself.", "You join a new club or team"], "wonjin": ["Tension", "Little hurts and irritations show up around {d}. If a throwaway comment sticks with you, sleep on it before reacting.", "One 'seen' with no reply and you'll write a whole novel overnight. They were asleep.", "A small misunderstanding happens, then gets laughed off"], "same": ["Echo", "2027 repeats the exact Sheep sign that sits in your chart around {d}. Old worries and unfinished business circle back, so it is a good year to finally close them out.", "'Haven't I worried about this before?' Yes. You're doing it again.", "Someone you lost touch with suddenly texts"]}, "calm": ["A quiet year", "2027's Sheep doesn't clash or bond with any branch in your chart. No big shake-ups, just your own pace.", "It's so calm that in December you'll wonder what you even did this year"], "secH": "Where 2027 hits your chart", "secS": "How 2027's Sheep sign meets each of the four pillars in your chart.", "dist": {"new": ["Your chart had no ally energy, and 2027 brings it in for the first time. Someone finally shows up to share the load.", "Your chart had little self-expression energy, so this is the year your feelings finally come out. Say the thing.", "Your chart had no money energy, and 2027 brings it in. First big paycheck, first real investment. Learn before you leap.", "Your chart had no career energy, so a title or role lands on you for the first time. Take it, even if it feels strange.", "Your chart had no mentor energy, and 2027 sends a teacher your way. Money spent on learning comes back."], "heavy": ["Your chart is already packed with ally energy, and 2027 adds more. Stubbornness and rivalry run hot, so skip shared-money deals.", "Your chart is already full of expression energy, and 2027 adds more. You'll start too many things, so finish at least one.", "Your chart is already rich in money energy, and 2027 adds more. More comes in, more leaks out. Split your accounts.", "Your chart already carries a lot of responsibility, and 2027 adds pressure. Put something down before you pick up more.", "Your chart is already heavy on thinking energy, so you may overthink past the deadline. Decide fast, adjust later."]}}};
+const VADJ={boost:4,over:-2,backup:2,heavy:-4};
+function vkeys(p){
+ const dm=se(p.ds),gp=e=>(e-dm+5)%5;
+ const pos=[[p.ys,'s',1],[p.ms,'s',1],[p.hs,'s',1],[p.yb,'b',1],[p.mb,'b',3],[p.db,'b',1.5],[p.hb,'b',1]].filter(x=>x[0]!==null&&x[0]!==undefined);
+ let sup=0,tot=0;const cnt=[0,0,0,0,0];
+ pos.forEach(([v,k,w])=>{const e=k=='s'?se(v):BE[v],g=gp(e);tot+=w;if(g==0||g==4)sup+=w;cnt[g]++});
+ const strong=sup/tot>=0.5;
+ const yg=[gp(1),gp(2)],ysup=yg.filter(g=>g==0||g==4).length;
+ const state=strong?(ysup?'over':'boost'):(ysup?'backup':'heavy');
+ const RT={1:'chung',10:'hyung',6:'hap',11:'samhap',3:'samhap',0:'wonjin',7:'same'};
+ const rels=[p.yb,p.mb,p.db,p.hb].map((b,i)=>b===null||b===undefined?null:(RT[b]?{i,t:RT[b]}:null)).filter(Boolean);
+ const dist=[...new Set(yg)].map(g=>cnt[g]==0?{g,k:'new'}:cnt[g]>=3?{g,k:'heavy'}:null).filter(Boolean);
+ const h=(p.ys+p.yb*3+p.ms*5+p.mb*7+p.db*11+(p.hb===null||p.hb===undefined?0:p.hb*13))%3;
+ return{strong,state,rels,dist,h};
+}
+function vy(base,p,f){
+ const v=f.V,x=VX[LANG=='ko'?'ko':'en'];
+ const pri=[2,1,0,3],rr=[...v.rels].sort((a,b)=>pri.indexOf(a.i)-pri.indexOf(b.i));
+ const r0=rr[0];
+ const roasts=[base.roasts[v.h%3],r0?x.rel[r0.t][2]:x.toneRoast[v.state],base.roasts[(v.h+1)%3]];
+ const predict=[base.predict[v.h%3],r0?x.rel[r0.t][3]:x.calm[2],x.tonePred[v.state]];
+ const card={love:[],money:[],work:[]},CN={new:['love','love','money','work','work'],heavy:['money','work','money','work','work']};
+ v.dist.forEach(d=>card[CN[d.k][d.g]].push(x.dist[d.k][d.g]));
+ const grp={};rr.forEach(r=>{(grp[r.t]=grp[r.t]||[]).push(r.i)});const J=LANG=='ko'?', ':' and ';
+ const relHTML=rr.length?Object.keys(grp).map(t=>{const is=grp[t];return`<div class="vrel sk"><span class="vrp">${is.map(i=>x.pn[i]).join(' · ')}</span><b>${x.rel[t][0]}</b><p>${x.rel[t][1].replace('{d}',is.map(i=>x.dom[i]).join(J))}</p></div>`}).join(''):`<div class="vrel sk"><b>${x.calm[0]}</b><p>${x.calm[1]}</p></div>`;
+ return Object.assign({},base,{roasts,predict,vsl:x.sl[v.strong?0:1],vtone:x.tone[v.state]+' '+x.tw[f.g][v.strong?0:1],vH:x.secH,vS:x.secS,relHTML,vlove:card.love,vmoney:card.money,vwork:card.work});
+}
 function fortune(p){
  const st=[p.ys,p.ms,p.ds,p.hs].filter(v=>v!==null),br=[p.yb,p.mb,p.db,p.hb].filter(v=>v!==null);
  const cnt=[0,0,0,0,0];[...st.map(se),...br.map(i=>BE[i])].forEach(e=>cnt[e]++);
@@ -593,13 +632,14 @@ function fortune(p){
  const g=god(p.ds,YS),rel=brel(p.db,YB);
  const fit=e=>(miss.includes(e)?10:e==lo?6:0)-(e==hi?8:0);
  const samjae=[11,3,7].includes(p.yb)?'out':[2,6,10].includes(p.yb)?'next':'free';
- const adj=BADJ[rel]+(fit(1)+fit(2))/4+(samjae=='out'?-3:0);
+ const V=vkeys(p);
+ const adj=BADJ[rel]+(fit(1)+fit(2))/4+(samjae=='out'?-3:0)+VADJ[V.state];
  const sc=BASE[g].map((v,i)=>Math.max(12,Math.min(99,Math.round(v+adj+(i==3&&rel=='sneaky'?-4:0)))));
  const overall=Math.round(sc.reduce((a,b)=>a+b)/4);
  const months=MS.map((s,i)=>{const b=MB[i],r=brel(p.db,b);return{s,b,g:god(p.ds,s),r,v:Math.max(18,Math.min(98,Math.round(overall+fit(se(s))+fit(BE[b])+MADJ[r])))}});
  const order=months.map((m,i)=>[m.v,i]).sort((a,b)=>b[0]-a[0]||a[1]-b[1]);
  const pw=order.slice(0,3).map(x=>x[1]),lw=order.slice(-2).map(x=>x[1]);
- return{cnt,hi,lo,miss,g,rel,samjae,sc,overall,months,pw,lw,fit};
+ return{cnt,hi,lo,miss,g,rel,samjae,sc,overall,months,pw,lw,fit,V};
 }
 const SAMJAE={out:["Exit door","You were born in a Pig, Rabbit or Sheep year, so 2027 is your nal-samjae: the last of your three 'calamity years'. Korean grandmas say: don't launch anything huge, wrap things up, and walk into 2028 free."],next:["Do it now","Your Samjae (three 'calamity years') starts in 2028. That makes 2027 your green-light window: start the big thing this year."],free:["All clear","Not your Samjae years. Go wild (responsibly)."]};
 const EN={Y,DMP,MLINE,MREL,BTXT,SAMJAE};
@@ -1058,7 +1098,7 @@ $('lko').addEventListener('click',()=>{LANG='ko';try{localStorage.setItem('saju-
 
 function render(p,f,quiet){
  last={p,f};
- const t=T_(),c=C_(),me=se(p.ds),yin=p.ds%2,y=c.Y[f.g],MN=t.MN;
+ const t=T_(),c=C_(),me=se(p.ds),yin=p.ds%2,y=vy(c.Y[f.g],p,f),MN=t.MN;
  const [bt,bx]=c.BTXT[f.rel],[sjt,sjx]=c.SAMJAE[f.samjae];
  const mn=i=>MN[i]+(i==11?t.jan:'');
  const top=[...f.pw].sort((a,b)=>a-b).map(mn).join(', '),low=[...f.lw].sort((a,b)=>a-b).map(mn).join(t.and);
@@ -1067,9 +1107,10 @@ function render(p,f,quiet){
  <div class="yc sk">
   <div class="duo"><div class="me" style="--c:${EC[me]}">${msvg(me,yin,t.meA(p))}</div><b>×</b><div class="me" style="--c:#ffd9d4"><svg viewBox="0 0 100 100" role="img" aria-label="${t.sheepA}"><image href="${GZI(3,7)}" width="100" height="100"/></svg></div></div>
   <div>
-   <span class="tag">${t.gods[f.g]}</span>
+   <span class="tag">${t.gods[f.g]}</span><span class="tag t2">${y.vsl}</span>
    <h3>${y.t}</h3>
    <p>${y.what}</p>
+   <p class="vx">${y.vtone}</p>
    <p style="color:var(--mut);font-size:15px">${t.you(p)}</p>
    ${p.conv?`<p class="conv">${t.conv(p.conv[0],p.conv[1])}</p>`:''}
   </div>
@@ -1087,6 +1128,12 @@ function render(p,f,quiet){
    <p class="sub">${t.prs}</p>
    <ul class="pred">${[...y.predict,c.DMP[p.ds]].map(x=>`<li>${x}</li>`).join('')}</ul>
   </div>
+ </div>
+
+ <div class="sec">
+  <h2>${y.vH}</h2>
+  <p class="sub">${y.vS}</p>
+  <div class="vrels">${y.relHTML}</div>
  </div>
 
  <div class="sec">
@@ -1114,9 +1161,9 @@ function render(p,f,quiet){
   <h2>${t.dec}</h2>
   <div class="rcpt"><i class="zz zt"></i><div class="rch rcm"><b>readle me.</b><span>${t.rcN} #2027-${String((((6*p.ds-5*p.db)%60+60)%60)+1).padStart(2,'0')}</span> · <span>${new Date().toLocaleDateString(LANG=='ko'?'ko-KR':'en-US')}</span></div>
   <div class="reads rcp">
-   <article class="rd sk">${dood('heart')}<h3>${t.love}</h3><p><b>${t.sg}</b> ${y.single}</p><p><b>${t.tk}</b> ${y.taken}</p></article>
-   <article class="rd sk">${dood('coin')}<h3>${t.money}</h3><p>${y.money}</p><p class="rr">${y.mroast}</p></article>
-   <article class="rd sk">${dood('bag')}<h3>${t.career}</h3><p>${y.work}</p><p class="rr">${y.wroast}</p></article>
+   <article class="rd sk">${dood('heart')}<h3>${t.love}</h3><p><b>${t.sg}</b> ${y.single}</p><p><b>${t.tk}</b> ${y.taken}</p>${y.vlove.map(x=>`<p class="vxp">${x}</p>`).join('')}</article>
+   <article class="rd sk">${dood('coin')}<h3>${t.money}</h3><p>${y.money}</p>${y.vmoney.map(x=>`<p class="vxp">${x}</p>`).join('')}<p class="rr">${y.mroast}</p></article>
+   <article class="rd sk">${dood('bag')}<h3>${t.career}</h3><p>${y.work}</p>${y.vwork.map(x=>`<p class="vxp">${x}</p>`).join('')}<p class="rr">${y.wroast}</p></article>
    <article class="rd sk"><svg class="ic" viewBox="0 0 100 100" aria-hidden="true"><image href="${GZI(p.ds,p.db)}" width="100" height="100"/></svg><h3>${t.anT(t.ani[p.db],bt)}</h3><p>${t.anP(p,bx)}</p></article>
    <article class="rd sk">${dood('bolt')}<h3>${t.sjT(sjt)}</h3><p>${t.sjP(t.ani[p.yb])}</p><p>${sjx}</p></article>
    <article class="rd sk">${dood('clover')}<h3>${t.ew}</h3><p>${t.ewT(f)}</p></article>
