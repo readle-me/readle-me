@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Read Me · Your saju character · readle me.</title>
+<meta property="og:title" content="Read Me · readle me.">
+<meta property="og:description" content="Turn your birthday into 8 saju characters and meet the cute creature living inside you.">
+<meta property="og:type" content="website">
+<meta name="description" content="Turn your birthday into 8 saju characters and meet the cute creature living inside you.">
+<meta name="claude:search" content="A playful Korean saju (four pillars) reading in English: enter your birth date and time to get your eight-character chart, decoded line by line, plus a cute hand-drawn character card. It explains saju for beginners, shows your five-element balance and stats, and gives funny roast-style readings on love, work, money and your inner zodiac animal. Doodle, sticker and notebook style, like a personality quiz or horoscope.">
+
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffdf8,#221c2b);--dot:light-dark(#e9e2f3,#342b40);--card:light-dark(#ffffff,#2d2538);--ink:light-dark(#30263A,#fbf3e6);--mut:light-dark(#6a5d72,#cdbfd6);--acc:#F4A9BE;--acc2:light-dark(#ffe7f0,#4a2a3c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,"Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:900;line-height:1.12;text-transform:uppercase;margin:0}
+h2{font-size:clamp(26px,4vw,36px);margin-bottom:8px}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1140px;margin:0 auto}
+.hz{font-family:"Noto Sans KR",sans-serif;font-weight:900}
+.sk{background:var(--card);border:1.5px solid var(--ink);border-radius:12px}
+.sub{color:var(--mut);margin:0 0 20px;max-width:46em}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+@keyframes up{from{opacity:0;transform:translateY(22px)}}
+@keyframes pop{from{opacity:0;transform:scale(.7) rotate(-4deg)}}
+@keyframes bob{50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#FFFCF6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#30263A" media="(prefers-color-scheme: dark)">
+<meta property="og:image" content="https://readle-me.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script>window.KTZ=function(y,m,d,hh,mm){var w=Date.UTC(y,m-1,d,hh,mm),t=w-9*36e5;try{var f=new Intl.DateTimeFormat('en-US',{timeZone:'Asia/Seoul',hourCycle:'h23',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',second:'numeric'});for(var i=0;i<4;i++){var o={};f.formatToParts(new Date(t)).forEach(function(p){o[p.type]=+p.value});var a=Date.UTC(o.year,o.month-1,o.day,o.hour%24,o.minute,o.second);if(a===w)break;t+=w-a}}catch(e){}return t};</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800;900&family=Noto+Sans+KR:wght@400;500;700;900&family=Gaegu:wght@700&display=swap">
+
+<style id="rm-theme">
+:root:root{color-scheme:light dark;--plum:#30263A;--milk:#FFFCF6;
+--bg:light-dark(#FFFCF6,#30263A);--card:light-dark(#FFFFFF,#3A2F47);--ink:light-dark(#30263A,#FFFCF6);--mut:light-dark(#6E6478,#CEC4D8);
+--acc:light-dark(#30263A,#FFFCF6);--on:light-dark(#FFFCF6,#30263A);--acc2:light-dark(#FCF1CB,#4A3C5A);--shd:light-dark(#30263A,#1F1828);--good:#7CC9A0;
+--pk:#F8C6C1;--yl:#FCEDB6;--gr:#D3E9C9;--bl:#CFE2F4;--lv:#E6DFF0}
+:root:root[data-theme=light]{color-scheme:light}:root:root[data-theme=dark]{color-scheme:dark}
+body{font-family:Nunito,"Noto Sans KR",system-ui,sans-serif}
+body :is(h1,h2,h3),.disp{font-family:Fredoka,Nunito,"Noto Sans KR",sans-serif;font-weight:700;letter-spacing:-.005em}
+
+:root .sk{border-width:2px;border-radius:16px}
+.rmh{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;max-width:1240px;margin:0 auto;padding:16px max(5vw,16px) 6px}
+.rmh .logo{display:block;height:clamp(30px,3.4vw,40px);margin-right:auto}
+.rmn{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.rmn::-webkit-scrollbar{display:none}
+.rmn a,.rmn span{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 13px;border-radius:99px;font:600 16px/1 Fredoka,Nunito,sans-serif;color:var(--ink);text-decoration:none;white-space:nowrap}
+.rmn a:hover{background:var(--acc2)}
+.rmn a[aria-current=page]{background:var(--ink);color:var(--bg)}
+.rmn span{opacity:.5;cursor:default}
+.rmn i{font:700 10px/1 Nunito,sans-serif;font-style:normal;text-transform:uppercase;letter-spacing:.04em;border:1.5px solid currentColor;border-radius:99px;padding:3px 6px}
+.rmmb{display:none;flex:none;width:44px;height:44px;border-radius:50%;border:2px solid var(--ink);background:none;color:var(--ink);place-items:center;cursor:pointer;padding:0}
+.rmmb svg{width:22px;height:22px}.rmmb .x{display:none}.rmh.open .rmmb .x{display:block}.rmh.open .rmmb .b{display:none}
+.rmh .lang{flex:none;display:inline-flex;border:2px solid var(--ink);border-radius:99px;overflow:hidden}
+.rmh .lang button{font:800 14px Nunito,"Noto Sans KR",sans-serif;border:0;background:none;color:var(--ink);min-height:38px;padding:0 13px;cursor:pointer}
+.rmh .lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(max-width:860px){.rmh{gap:10px 10px}.rmh .logo{height:clamp(22px,6.4vw,30px)}.rmmb{display:grid}.rmn{display:none;order:3;flex:1 0 100%;flex-direction:column;gap:2px;padding:8px;border:2px solid var(--ink);border-radius:20px;background:var(--bg)}.rmh.open .rmn{display:flex}.rmn a,.rmn span{min-height:48px;justify-content:space-between;font-size:18px;padding:0 14px}}
+
+.rmf{max-width:1240px;margin:0 auto;padding:36px max(5vw,16px) 44px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;font-size:14px;color:var(--mut);border-top:2px solid var(--ink)}
+.rmf .logo{display:block;height:26px}
+.rmf nav{display:flex;flex-wrap:wrap;gap:6px 16px}.rmf a{color:inherit}
+.rmf p{margin:0;flex:1 0 100%}
+.spk{fill:var(--ink)}
+.rebble{position:relative;display:block;aspect-ratio:220/210}
+.rebble .rbimg{position:absolute;left:7%;top:0;width:86%;height:auto;animation:rbob 3.6s ease-in-out infinite}
+.rebble .rbs .spk{transform-box:fill-box;transform-origin:center;animation:sp1 4.2s ease-in-out infinite}
+.rebble .rbs .s1{animation-name:sp2;animation-duration:3.6s;animation-delay:-1.2s}
+.rebble .rbs .s2{animation-name:sp3;animation-duration:4.8s;animation-delay:-2.1s}
+.rebble .rbs .s3{animation-name:sp2;animation-duration:5.2s;animation-delay:-.6s;animation-direction:reverse}
+.rebble .rbs .s4{animation-name:sp1;animation-duration:3.9s;animation-delay:-2.8s;animation-direction:reverse}
+.rebble .rbs .s5{animation-name:sp3;animation-duration:4.4s;animation-delay:-1.7s}
+@keyframes rbob{50%{transform:translateY(-3%)}}
+@keyframes sp1{0%,100%{transform:translate(0,0) scale(1) rotate(0);opacity:1}25%{transform:translate(9px,-11px) scale(.5) rotate(25deg);opacity:.55}50%{transform:translate(18px,0) scale(1.15) rotate(0);opacity:1}75%{transform:translate(9px,11px) scale(.6) rotate(-25deg);opacity:.6}}
+@keyframes sp2{0%,100%{transform:translate(0,0) scale(.9);opacity:.9}33%{transform:translate(-12px,8px) scale(1.2) rotate(30deg);opacity:1}66%{transform:translate(6px,14px) scale(.45) rotate(-15deg);opacity:.4}}
+@keyframes sp3{0%,100%{transform:translate(0,0) scale(1);opacity:1}50%{transform:translate(-8px,-16px) scale(.5) rotate(45deg);opacity:.5}}
+@media (prefers-reduced-motion:reduce){.rebble .rbimg,.rebble .rbs .spk{animation:none}}
+.rebble .rbs{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.lgo{display:block;height:100%;aspect-ratio:719/120;background:var(--ink);-webkit-mask:var(--lgo) center/contain no-repeat;mask:var(--lgo) center/contain no-repeat}
+:root{--lgo:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAs8AAAB4CAYAAAANIh9TAABI1UlEQVR4Xu2dB9g8WVHui2u8Ss6sCpJzECQoIoKA5CAZJIgBhAuoCFclIwgGFBQUCRLkAoIgOWdQFFCiSlAQAUkKAgZMeJ/fbL3/re3tmel0TnfP1Ps8s9/+v29muvucCm/VqVPndJZIJBLLwen8Vvip/4/4H/8HP/X/pcF9/K+OF9F91bq3RCKRSFRGm3NKJBKJmojk9Ks9SPHXNIj0lIQ13tN/DxgM3Vuf50kkEonECpDkOZFIzAUR1CY5PauZndHMzmC2IZ+8D2JM9vffzeyLZvYFM/uPxo3zd94/FhDfeE9nMrPzmdnZzOxbzezrzOyb/P8/5vfEvXzCzD7nP7lHYar7SiQSicQCkOQ5kUjMARFicA4zu7qZXdvMLmpm5zLbEFYIdBt5hjjz+qSZvd3MXm1m7/SHGEtUdV9nNrObmdmNzOxiZnZeM/vmDgP1Jb+v95vZC8zshWb2FSf+UxD7RCKRSCQSicSRIQbt9zGzv/XMcqwXJvNLNrf5+q+W9/K7V5nZNX0cVTLRF6prvrWZfbBxHe7jXzu8eF98jj/zoAAMva9EIpFIJBKJxJFCGwEpzXixE02IciSm/+bZWjK2bS/+zkuf4T0Q1v80s5/yce26wU8QsX1AIL/6ft0PJSP7XtxLvDfui99ByEHf+0okEolEIpFIHDEgjxDV5zhJ/Rcnm/tI6b6/8z28B7L6Iz2JqgjtXf3zkGYI8L5rdvk790U2mvdeo+d9JRKJRGKByJrnRCJRC9qIdxcze4pnjr92wotTU8z3QX6v5KUX+2qg9Xfqmv/ENwKSCZ8yQ0xZCRsMqcu+mhNpMGV3kEQikUhUwpQOIpFIJLZBG/Egtz/qxHHq4B17RpaXjYb38BvZdw39/Q6+SZHSj6ntIs9MJvsKZnaD0DkkkUgkEivE1E4ikUgk2gBJJTN8ITO7hLeCK2F/yG6T0b2OmX2DX2cbgeb3ZJkht9erQGq53vV9cDLrnEgkEitFCeeVSCQSTYjAnidkePdlhYeA76RMgr7MvLqA/s2Qeoh0iXsC+t5LJXlOJBKJdSPJcyKRqImTKlyMrO7Xm9lF/Frb7JwI7fk9S10jG0wPa/pac61SRD2RSCQSBZHkOZFI1AQt6kqD8hBsmzLPu8o2AO+DbOtAlhJQiQinJp7TL5DkOZFIJFaIJM+JRKImzl3hYjrJ71v2XEvk9ez+vtInAFJOAnmmTAQkeU4kEokVIslzIpGoCbph1AJHfHchqRzFDWqUbbCh8etqDUAikUgkpkeS50QiURNsGKyFfZlkZX6VCS4JlW1gc5XpzsxzIpFIrBBJnhOJRE1QtrA07CPZU0GZ7cw8JxKJxIqR5DmRSNQE7eCOHTXKQxKJRCJRCEmeE4lETWSpQiKRSCRWjSTPiUQikUgkEolERyR5TiQSiUQikUgkOiLJcyKRSCQSiUQi0RFJnhOJRCKRSCQSiY5I8pxIJBKJRCKRSHREkudEIpFIJBKJRKIjkjwnEolEIpFIJBIdkeQ5kUgkEolEIpHoiCTPiUQikUgkEolERyR5TiQSiUQikUgkOiLJcyKRSCQSiUQi0RFJnhOJRCKRSCQSiY5I8pxIJBKJRCKRSHREkudEIpFIJBKJRKIjkjwnEolEIpFIJBId8bUd35coj9OZnXhF/E+HS/NZgffrlUgkEiWQ9iqRWCdSdyfAEPIsohYJWyRuoAvhG4q5rz8VmgL83xOP29f4jR4jmW6TzVJyuUse4zVL6kQN1BzTxPKQ9mq5mFs3t12/K2raxjXd61RI3S2ALuSZgae8g59f9dc+IgJx4/0oBZ8ZoxyaeO6B74Fkdr2+rj3m+lMiPst/NcaFv53XzM5lZieZ2bea2beY2Vn8d7w/Kj7//59m9ikz+4KZ/a2ZfdLMPm1mHzGzf2vcOHO9tPEYi0hcVYK0LQjhvVEuhwYVcQ4B87JPHvkM469rMg9LRjS20mPpXROMu3Rz6Jgmlolo+5v26hvdRmGrzm1m32Zm5zSzc5jZmd1OSz+RC3TvX4O9+hsz+3u3V9gubFmE7NXSdaU2tulmkxQy5vLvUS/H+sLm9YFs7hBiyv3IhsiOjuUMoO0+xV+G3KfubQofUgP7uMa3u96iu+dz3T272ebFfLbpLtziH83s42b2Cdflv9vBNQ5ad3eRZ5ERBiA6zm822xjO0wcJELH+shvIf29IBwLXVyFkuKWYmoivM9vcwxmD09b1v2hm/9y4XzDk+lNCxE0OiGf5BjO7sJldycy+z8wu5qQZB8QzDsU/mW0E+mNm9hYze72Z/YWZfcW/UOO6ZsGWsY3ENT4Pco2MyDDz7LzaCCDv7ZL13yaP4AyuD8ypnBPvJ4D5F5dJ3Ws07EuaAz1fdIZNoPNxReNLjYBaiMH2WGedqI+oX9IZCPGFzOy7zexqZnYRD+oJ9sfgs06iP2hmbzSzN5nZX4WgNPqhY4Z0aputatOzaHOEob6w6cPaMFTXY1Iu2hAwxEbyjLts+tD7lG1sguspUTg32rjG/3Z+ge5e2f+fxBzEecy+t39w3f1r1923uu5GriFudnDYRp4ZUAktA3x1J3hkRvk3xOSsjUwo7ycqgcCSUSCbgCF8s9mG0IH4vbsg4UcBICZXNLPvN7OL+vXJxhIhKePFBPHez/m1yMa+38xea2bvdkLf5/pTIRo8DBnkCuG9uTuhyzaIMgpIBoYMTd/omM/yGQjOZfx1I1fqPzezV5vZc8zsvf47RaZDjNNckOGPxvY8ZnZJM7ucGwX+TWCFs1fGCwJLdh45/KiZ/anZZkwIMORgdjkVyS0yhs5wvWubbeYPI4QuIJPohcaTz0Au0QeMDNd9h5m9zlcGROznHv8YFIgo8RxkJtA7ZAm95/l4KbDj/tE3AmYyEn9pZu80sw+Y2eeDgGhcE8tHJAHIJXp0TTO7odurizcegffgKPk5xF6hI2fzrBf6e2v/PvTzlWb2bNdR2e6hZGrtiH6T8bqUmX2HJ19ItsjWRTAf6OFnzOzDZvZ2JzbYJCAf2wV6r3wYQRR+DHmAD3APfedf4HPYZ2wJK6bvcp+NTenrs6OdBtjm7zKzS5jZ+Z0zkPgbQ57xIwR8BHvvcX+Kje87plMjBpnME8/Js9/MzL7HZSYm5dBZuEbMMneFuIZ4GD7iB/274FsvN7NnuS/Qew+WREcos0RW9HddqJvLPvybCWq+2t4HQXmIk+BoBLdBQnAmM3twmIDmd3e5PgICWbyf2Sb66nL9KaDoT0CJf8bJUyydIEMPUdZLGVJ+P/TFd5DxjN+pseNvL3CHKIjgLxlaKhOQzZ91JYWYtsndvt9B+l5mZj/aWEWR/MfxEe5kZn/kc9P8fua1KZNxrvV+VkYgBZcPBncONGX0683s+mb222b2vi3PuG9MeV70/Rlmdgs34ALfD37P5wv5HCrj+z6HM+Zef9OvuW0lR7//VX8/n9v33WP+ztxzX7f3+9q18lcTcdkcEBz+opl9qKFb2A/ZFWwM/x4zHny2aa/4neQMovJkD+CEpi04dMgfQpif4KuK+/Rw298h0Y/yFU7QtHVt0PXxYQ9wHwbpGnoPXT4Hkf5/nrADSvTsgu6T997OzF7qiYsu1xvzHrKuv+YrMV3HdEo07TglGD/vyaH4XFF30eESust36pr41+eFOQRr4BqDIQEkY0n2VplQLT8z6Py/DKfInn7qbzghvVcEgkzfpf3Oti0VSJmv4VFyJH18X/ze5rWjEdb74mQS0VIiUVLAm4JMxItjJlJtPgtjNdbxdP28yPR/+H1A8l7oy6/RKS0NTad+Eyf/IiGST8295j3KqWQyyg/v11jwHWQ8CLAI2CQf0WCTeWUVQ3PIuDd1Yps8auy5N/5f14UY3GGPPpRAW2DHs1Pa0wzs4r1vG1ONq2xC/A6W3+/jmTGN6zOTPC+GPDdlgRXGp/tqgmRdMlDTXomgi6ThiJ8S/Icc8SEjllH9pJd+MSdkCqO9izYvJmLa/KXmlJpVVj93jWO8/g95nWvT/sVrNK/d99/RZ8fyRoI48YJt2W39nQwopQO6T2xt04b1va99Yyp7h49XUNwlKJkC8TqsghJcEXgsjWuQsLtKeOBa41MNIrQs0SEwCAUkZWyEwueVCaKcgwi6TWl1fbJfIkf8HGu0RXIQKLKULDeVML4xqmIp65e8VIDrYgxEProS3lLvU9TJfXGN3/HlrUga50bTqSOT1ENGoxgz60PHSt+h74VA3qqh5Mwly3O8R+8fej19DrlGJnCEut6Y2rOuiNegvOVhvsk0GluR/KHPKH1H7/S9lFDd0m/yqUmeF0Geoyyw/P60ENhBOsbKwVD5iZ9TtkwBJ8vjrGJqvw2Z+6HlAkuH5ueXXV80J2P8MTqJ7RHh+/EdvlAEBxsh0l5LJmRDlPwioKPksS1zqfu8lvv3Ke10FxnWvSrQe1AhfhERx4HEzq+HgHcpXEO6q5Uk/s2qJn5nSVxjMKSgqh1mxzSlGggqD8uy5ljjxOcxcigeA4fz1GYufbeufwH/+zc5aeb6Y0kFn9f1qRdjGRDji5KNfTZBO8MBZQDU7JHNo14bwoVAo+Rjn2UKaNlT5AYD+javN9QmiznvU7LAvVDX9yIze4nX3SvjgvHnOcYu4eo7VD7DSsHve5aLLDT3gPMio4HT0fvHArnGGfIcBC/U4w2pG+0DySjXvrvL6AO9ZlEBlXR1zPzH75ABpQzgub68iQ5OqXuJ/pAsYJ9+wcz+2GxTkiTigSzynjFyMAUURHM/yCh+gVK+N3gNtvYrTGXHlwLtE6AG/L6hrnxssMB8ov/YO+zP431ZXfZU4H3YPmQCG6GVuloyIRsC4A139KCpaSN1n2xepcyDvSfIyVR2ugt0r8gi4/pQs80KKfdaQn+ku3z3Pd13szIBZ1sS14gJMLgG/76blz2qPnrVfiDWCfEgOFVaDaEsU6fWUVoG8TvN7MahEwJQhopsLZsPpABTguvzvWS+79K4/hgwTigOdbiQvCf5BisJ8liDVwqaX+6ToInNhI8x29SmllL8fZDT4B4w2mw2RVZEmpHXsYS5DTKAug7yQVkLm6VQdLIKqtmdCjwHDozNPvfyLy1hbFV+goyyKYuNWDhN5py559lKOUUFrsqW/ZSZXdevWeJZE7sRZYGOGWzopo6VZIKC6SXaK+knhA6ZxYe8xszuHXzHoRBobawieCewUZZ4yudD97AHzDX1sfxbxFTJC2pn8cfaRDyHvoqAYSfhJhds8U3cF6WR8AZkeK59BBpDuMzD3V9MSQ6j7pLkoab7NzwhqUqBJeou0EZk7pNEEYkUklL6/RyyNRpK/6M4ZCFYHmfCSz2MSDKt2YCUg99Darm+nHkJyDCQbYUMDdlpKkiY+Y7buiO6QagHX6ogR0TSCMHBGREAsELQzEaUhnZ0UxdPfTHLhUTTGESR5tLQdbgmMvoHQcFLQM/MjmgyssjSlLoneUe/yE6QsSMgUH1yLRnVM2kZNlEfURZYFXuFr+zg0JC7EkHp1JC9Qn5JhhDsEwiqh/qUujMXNE+0FSMhA3GcOpEFGDN8LZ0Y6KwjoscY8/8kEGhDSDZ1znEV0Vfnl8gb8FF0lLieJ1jmIs6C7pV5Y7VyKvKs8ef72CdD0EsSQiWttez4GESuQeDGisrzfZ/RXMm6UWBSpKzspuVgjjGEch9EOFleAZEsaHc+Cj1llB3Bs/L9CPdV/Q9DDEN0RI/wtiwYGmXMh3znnJAccP/X8bZ2ZB6mJnNtUADFtZABiDNZMUXTJRzHPnBNiB4BZcm55NmRR8aa9k9yDFNAWXwyWGzSoy5OGcY5Soh41pJjmdgOZcWQZ1aYyChqJXANjrcJyTbkgYzkH7psr9IJb8H3hqx6KTBedKGibla2BztM0oKSkaWMpwg9mecmbhOCp7mhVQN0i5W9Kex5XBUgWKSTES3ikP057PhYyAfg3ylveZWP1VJkrTOiM8OBs4RckrwKRFASLNUDEwFPIWz7oCV4Ivsh15MwU7eNI2LZK9aErRk4UpW20MaNYKqkUMfsPa3naG1D/27uYW6nzjxvO1WvBOhhPhWU0SZIJBhhFzjGVhnGxPFARBNdptQBUqQSjTkC06mgoBtbwYolexW0kbBU8qUGdO/sE6jxHFoNjr6QvSbsP6qRPOkKxiLaY/wSJJ8OMUP8eClo5R4/Nva+pLusShIgsjKM7sJh1q674ho0cGC1m2csyTUmRyTPipRqgEGSYCFsGD2W62sMnp4ZAwH6ECQRZyI/ao7kiJS5PQRIqDHeOCSWy6ZafooQcWbOqd16ZNjIMvfym1DLeQGC1ykg4ox8czAO9aFaEanxPInlQLKALnM4D47q0GRB9oouTY/1occer1HWRRCZN2p45SNLQ8ks+cYr+MpE2wmFc0L3p5VfkgPwlpKr5XNByRtIJeSSvT9rzTZvg3SXNntwDR1gswrdjeSZso1aYJDiAKEAZL1R1tIDp+9nmVwF610g4swyOJvJqIktsbFxCVB3ErLzdINQND3V3Oh7IM6/5buGyd6DY13an0L/RJaoaybjDCGfcxNNYj7EPQQ4XzoSaEXn0IC9Qs6p02UlcEkZ0z5QeQJljWQuRWpLo7kZGlIKlORaCmQj5T9qrpbXhLgGMoDuUtd96FyDE6Q51AqZX8P+i1MRFdoAlYaEnt651AUp68sOTG36KA0ZKDbFyWjsI4X6O/dMzRH1aLTQWUqGtATUnYSaMjYYTeWQlHEGbPb5CXd88ffHiJP8offJ4jYgi8wR5U8s8RGMluiak1g+lMFEpigtw74eKnEWIBxsbqOVHZupprJXc4ByhKm7+7RBK4qU9ACRZf17aYmM5pjQGSze9yFA/IRadLKxEOdj4BoEv7T5ZQ8DSdSlyd5pMFfmOZZtAIh7zcHi+iiilG8fYVEkCNlj+QRHtO3I30MCESD1VbRMYsl3CoekOi42WqIoh7aMPBRjskzIJwaHFkYc/U0ZVBLn44SCUFb36H2LTBw6cQYiHegChzGwgbtGGeCUkB+iVI5XrXKEuBIIdNLq0iAbqZ8qbTkUSHd5vid6Z6Rj4Ro8O1yDEyXpvDYF1yiKSFjnyKJKaUVixxCIPuA6PC+b/vZBy5/04v2xUHd0DGB+IGUECo8L47Uv2NgG9cS+q5n93JGNZSmo/o+VFDIVZI0gznPoc2JeoJcK9NmZT2nZMZXtKPtM67VH+1QMtVVzgsQONreWPxS4HtcWeV762NVYLa8J6S6+kSPRjyHoFZQAQvYo5VRycrEyGMlzbUWNkBLUvAeuta+mS8SZtna/4j0317oZZSjUto2NZ/cYkc3RWOLQf+1Ix3JqKFPB2HJyJhH7MRncxKmhTUY/YrYJUI9x9UH2ig4zbCJcY4eZ2AGjJrguJSOUfIGlEhfxBB31vNT77APpLseMc8gKJUhr7qgxBDwvwT6tarFhi145qlkqsTZoGZDeqE/wSKj0EcpLhTLQnBDHJo2+Qq2ImmW2p3lv0WMdyykhg/sgJwpJnI8XkgU2BhLoswR6rBD55KhkylfS1nRHl6TSUnAo/EWrh6zAU3IESnS4WgO0X+P+vml2sbq7FOH78kyR7q7nZxKZOI6vJaOnk+6OEYwTJ12x0ZOT6oYoNp+hJR3km4zYUmRvrVAmn13KdBg4xkxF4mQo88ZPDsOhleYqNt0UArqBPrBadqvCp+YeGrDTS2tRtw1fXPDg71vVboJxZx8QXcCO2T+q9IryQ1bP1OlrcZibwGj55R8rk2dlUj8forwIbWq7ktmm1jmJyclLSBjVW/rx3V03s2gsbxf6Yh/bctTUUKYCkkQtulZJDmH5MtEfWtnh6F5KFdQP9pgh33I3r/9fbAZrQUCOkJ3P+j31JYC1IDv3uS3+e05I7nSK8j6bLN2lg9cPFzyOfU1Q/TOduBjHRW4eXAp5/qeeh5WMBeTtn83sCy1fJCIC6DKRy34ng3Eh+0yvTQg02Cc/Mgz0q3xUxd3jhw6tirC0dTEP7vbNReIwIVnAyTwwdewEVPtMAoR9FovNYC0IkiVaoy0ZIqRasV4SFHCQ2NiH2CGGOme1G91HuA8dIs9wjZsG/rEoLMXhfqTiMqMiw4+FusC4UVGE7wfMNkvix7jpZhskL+wEVkZ5F2Qc2D3MQTiQ76XI3Fqhcg2WpInMc0yPG1qFuLMv+bJKljp2MnTgAqte+ndiO7Qi+MmVjNfHl0qsOjQjANLd2/omueQap0D7FhgbjdOisBQj+/dmG4WtcVCKiPJfb8lGaDPcfXueQFgaEqb4szbUi5EacI5wlXNqg4IQjt6kdimd+jRQvTlZRrrUdC2fSRwepGNkue45YCNvKSzBVkVyQiKEMcrSjd0QH8A3gqVlQHU/8uHwBrLkc7T1Gwtl+QlY7uO+tGa3sV1o6u8cQBbZ9Mwpx/CNvk0KimMu8tzM9FJn9Q5X1tJ1Vrr2n/roxjHQcd3XMNu8yOrNVZ+rXc/UGTMm3AfBBS/dE3+DPNVSOpFnTj8iK78P3NdPe3/odFzjoWw/rXyulwHJ0UMrO2Sd6W08Z4CKrmOLtNlMtkr2Cv2XLatprxgTWpphz8Fc9nwNkO/9cycu8odLgU4k1n1+yGyTfa6RdJsayqbe0My+YwFcQ7rL2C5Fd7knEkTS3UUFc3ORZyZH15aCvnFq6WwBRpsm8LT0+iP/eyTrMup38fuTstaEnBBjRL01wsNParSpDedFtE0/Tv4GkdVSfg1o3tiYBNrGSCTv0mZ28ywtmAwKQMhUkG3JgOS4ge5hJyDPQzrgTAHZK+QRW4RNwsZ+KdgrkiPRlqkdVQ1oZYZj60Et4r4myKbLF5JY+tSCTtEVadKx4VrxpOb5T1Y4r3GDN0dSg9JJw218SDZEuoueMq7iGvCOqLs1uYZA7+vF6W7tU8gkNPT75XQ/anxEvp5vZg/2I7PJUJSIMhBQSOfrzOz9jUy3lkCpzb3BTDs8lWHmHmnDQzb+pWb2YS9rIYvCuOCcOH6WbBNLktc22/Sj1t9LQnPIRjUyOhjZuMkyCjnlGsxz9h8eDwUkVzGz62ZAcvSQE7uOmV1yJnnAdmOrsJ10aHiNmb3ZbLOH5dNhVQxCja2gBzVBN5kkbFiNllzKNHPQFfcpMp0k+pRAQoeNAMaL5Az+mL7+IldLQNuJwBxBT/BYgi+Ugko2Luq6QHlC7UQm80rAi/7SOAG9fX3gGuoTz3sIWi5strE1bL5Fn2vorrLzJOFok4tNEU+bHbXJs4DwxPolBoS2MxzL+DCfGB3POBVkLCGovxrqdUXeNSlkSjkisna7J+6D6I9SEdqPPd7MPtDh4Z9otqkrZlPerSsQaJVucArV5Zw8yykBjSMKR4/VNZ7wtUSoDo2Tl7R6Mpf+JuaH7Bm70dXXuKY8yF5htzkx9OluC3bhZd6HGgf8EDO7egUnjL0iGXNxd8DUyTaD/WMH9kSQXOFXyIqSdVxKq7CYnVUN7FvN7A1OQteSpJGPxF8TEMzFNcgqM89P2sM13uvC8Vgzu7yfKwBPKk2g1eHrJDM7v5PnxQRJtaOdbUBhuZdHm9lrXaCIfKbKDqBoMvYcIsA14vKDlhH5HVnn2tC9vc9ridn8A3HmvrgnXoxPfOn3vOc9ZnYbs82JWkSSU43bNuCMcNQ0dAdRoLlH/n1jX0WokQ3fBdWOIwN6lR6fqaFMBUYEsrSEgKQ5rmsb0zVD8kCQzyqEVqxqQfbqlWabjC5tKFmBQve72CtK9MhiPSu0Ai0FjRWJiUu02KvEqf2FSCn+h5VglYfNUVawz64ztxA4ytjIlkP013DAi+qK0YHakO6+0wMOxq4r10C/qYe/hZn9ZgXdBcqQQ56bXGNWLIk8AyJHGv2/xQk0iqtNJghcVwctx64ieNXscPQlXTTaUv98hr6C9AWteTqXhPkVZptG6UTSIsuqJ+Q9kfwpGNBmQb2fbM7LnUDXqNc+r0tvnBfGjn+jYHMKuzYoYWCZ//hSP82lOYRt0NIzxPlsvjoxRwQeN4VxfQI1vdCp2htYjxWy21d2m0WioZY8yF5xWiglGJSUoU8iqfx9n73i/ayw3d3MPugyVFIXRVY43XROm7QWKBgj0cSLZXr0vPaGz31QRvxdzhvI4KoDkWSwK2eoBXEPSpgoR6hZsiHdfYmXX0Cg+3ANyQW6zknDlHogFyW5huwa4wUWM59LIc9AES91LWRTyKJ+JmyYg/xI8BA4FLn54vcylLxfRfDU4HHSFMZaExAnQeNAW5Qz+vfWcEbcK/dJxpneyRTpDyF2quMDlHyUdETR+ZzDx1PX0zhSg1k7CBFE8BQwAXZlv9sz9GTpqfFCNniPAq2lQqsi/KTDxlxQtls6xZyrxeQnnAzNsYH1GCHbRPlDLJkqDeac+ace9t5+MZyvAuau0MoV+zqeUaGMQraevTaJbpA/plsSfpNWstq8rmx033kvAd3nH/r+HxoBIKOy7yrbWUpGWrrL3pWaXAP7jb9jgyWHnJGp1+p7H74gP8BnnuK6W4MrcdAaWAx5rlkj1wVMCBNBBposKpNDK5eb+KYY6mxP3+GLIKEc+U2tzovNNpEW/4511hH6PS3AgBSyJFSqQgaGwy44KlyOaAgkVH/r5JCxKrXxUiALGgVawQ0bguao5VLgRDT8l2b2VF/FoG8p9V3MMy8y5tSJU9PHZktQu+6sD5hbNoh+1wz1hwoucEboJXWrf+BLfdS7qhYb40bQdDMPfmttKjk2iAxgK+i1Dmo4L+YZ0kTAdK9w3aFZJ76P+2YZONqQEpBtlL2qMV5rh/SasWLF9oW+p4ZaVzaLi8xopWFOKCMKcb6ml17e3vWDUjdsEVDmvAa2kTz9Hh+57T1Tg+toIyhJREopx3TNEE8jIaXOXzGBVwJsGFwUlkaeZURRWIgYPRxRXF4YvguabZSBo2h5QRA1kWSsce6QZAjk3/jECtuERZk9xoJm3KBGRl5ZHHYLo/RjhFngWWT0aiBGrBpHQFRdG1qSos3OI3zz6bbjW1kq5vVcr83+Fe8EsEQCrcwiqyLoQOlNGhEiOBBnAlACWpGdJtBVlk+f6U6L9xL4cr8KWhLjIR3H/hEA1gj0gQgKtY4Q6CnsFSB5UAt9MmyJkyHiRU37Y/zFXhd8Jf6YQIrN4TVLh9qgEg7kiSw0LzpQEWBSrkO9+49VyPYqMFNnkEiQpbsEoehuLbsoroFtZuV1Kt3FttfSKRJii8ISybMUVsoggYMU8+oDbV5TjXAbVKtHCQJF6SLjpaEMEgKNMulehwAFZS51IACnadWopYpBhsYRosXR0cqs14CIM0eusyRFiz+gWuGmgstocY+sTPyZmT3NbNNPcmkEWuS55qqIdJBxYgzvZ7YJMECU06Zj0OcYzxuZ2cPN7P6BQCemA4SAMgTIQulMKvOslla/H/r/Dr2uCBl6exkfkqHf1Qc1rnGIiL4YW8pKnk4hZB8GK3kKtOeEfDc2ivsheaLzI5BfulvIN5aWBa1yNBNM/Ju9VWTua42Z9qM82XV3DGmX7mJ3qNkmSOD/Sycc4TaLwlLJs9AUPE26CHVELMlQ9rVPVMSyABF0DWekWmey4/RGHbr0GcF3IMi0rJPxKA1qh0E0RPTJpv906ZKRKCO0WqLult3L1DerbnzbuEbSx3up56PcQBsplkKg4xI9mYrmWJcEY8S4ssxHOyMFIl1kVQcfPcD1if0LNTPmhwzpGiUysoOliYCy29RLfnSiwUWOsBV0FhI5KwWNj5IvtZbLDwnRl6LfjCn2QXZhKWBuZaMU/ANWqUvrSUSbjOn6JOkU+JaGEktknN820cX4ToIQlW/V0CdWPhaFpZPnpjCWmKQo0LWckbK0GCQ2gY0hu7p/on+axbNMpZqmUtA8/EMgdLoPolGMao0gRFEwWfbbBeLcZ3MI78UBUBN9Ry+hoTSoRua+C3hGDD+BXa1MhQzuE5w4Kxjpqn+qf2Nc6duObNKfeilByZohPau5+1z2ivmkBSXoKgtN6P7JOLPngAx66XaWuqbsVWIc8FtaWRwqBzUgIh0J9ZyQHGLLa/Vml+4CVgNBW/KxC3T/lOvANdDh0lxD2FaCORvWRJ5LIx79WRrKKF7As51TomaGj9pHEJdsiKqjsy0JjDjLcdTi0d4Qee5DnAXtIKZu94G+0XAJkJFjCZBsfg1CrzFlVeTnQ4ebvk5Sqz88A2UfbMxcQm3koYCsLeg7L0OgZV9WdqbsTcu917BXskeyVzXGLDE91j5vun/pbg1IdyG6lChOiRq6qzHTilfN1YOdmIs8L2YAAtSzuCYgelPW8ugQldIQWWZjphy4flcrCBHJo50hh+u09e7uAy1NP9ts054JY1PDOOyC9ITjc2sdZ6xxoI8vZTljNpeo+wmdZDg9lMM0CFTmsjtrB/KgJWl1O6hpS7FVXcp2uoD7rmGvtDqFLqtOd+0kbGqsZTzUb1qrmmu5b0H3q84RNXWXMZtKd0EN3QUaI9oNLwq1nZgyrmzOU/uYoUsIU4PTumqDZ689B2OBAWCD45fM7P2BPKsmTr1USxsGLRvSOg0CPZY86/swMvSxhTzX6mSwDyJKpaGABLLLYTtT6KY28TzHDyiqtWHnUKHSHTbm1sYa7RXAxrKSwoZisDbSVQoaB4LzNUD9m0uX+ZSCxpu2o7WxRt2VP/qs2QnyvBjdLb1Dsg08PEvtSyONypgmdkOZHFq9caynnJHIM+2BakBKxBHBymKNBd/DixKQ0puY+qBWNl9zS49syAbos+m2DaqPhLj81cj6/sTJ4HCFOTLPa4Sybeg0pGvM/pJDRZezE5YAlYKtHbSZBKUTTIcA9BV/xCr3FMmcyTAHeQZLVIK5xmJtEGnlOHHQ3G09lmx1AfdA8MVSLEo1lTyJ6NF9g4N2yLAvIdKtLZsQZ2Xip4Da20Gepf+J4VCQl9gPkeXXJmHZiho2O3EKluBT1gCN00uXuEG1tlNOrBsirXSm4ICROQF51kmSUxMySjfWujQ4BaaswwfKGNBOcOq5SiS2Qcu+1Esq2E+imEgsH+Ia+HgOvFmc30jynOgDlkDJxnI881/4EuiUmxD6Avkt1Wd0SUtqa89U6P6RHZHpRKI0VG//ON+jof7jiURi2UB38RccykTwi+4uKvBN8pzoCgkzm8nomjA3uaRTCf2Pp6wf0zPxvdSVzhkYRNTeH1Cqbj33FSRqQb3KCfKfMsGG4kSiD9ae8JgTakpAX3ZxjcWNZ5LnU7CoqGZhQHBFnumDzGbBbd0taoyjurbQvo2T96asAeW7Lu6nNdJXee4gAXzO5aH0vej7eX52tk81l6qfvlyl5zh0SB8T7UBuyVShv/f2Y5rB4hxw4uAgG0pThG0yV9qOrx1qccr5AOxpGttJqwiSPJ8CDshInBZy1LQW/E3v19sUZtUnAdrG1XBUMkA/6E5xCqKnjYcc1Q2WYuQ0pqXB81LvfVFv1QfGlsXo85f3711KQLJm0CZSp+UlITw11CWHwPpnzOx1S1zyTRws5DPo5azNqk0/wuptDR+5NuDDtWL0q35Y2SKJM0jyfAr+cW2SVhg4ZR1dTRaSukHOstfmr6bT1r9rZUmRXYjY1c3sap4lHUP0VA95STP7AX/2ufVDY/qpwnMtMLcyXnedMFPHc9zNs9lJnsdB+sdR54lTIHuFraLMCVtFsD/mkJ9EYkqIROuky8QpQQRcgxpn9BfifN8QfCwyQTA3OVgSdFreMUIZV2WZEWQUnWwzTvonzeyeIRPbJsz6nU7xKp21VenGN7qykWniHoZeV6SEI6mpd14SySNTQVBSo3WegpJbm9mVnEwPDUpEXL7TzG7rWe2h35U4Wb41fsd81HSbvYIwY68ING+VxDmxQMg3HXPXoTbdxeegu180s59YA3EGtTciLRk6FGIo+RqKKcoNxkJ9eHHMCqggzXTVeJiZva9Dg3KRZ+qhax0wwv3S6xmSx3HSZDeZv75LPZBSyPIdnOTRqm0JJE9jyhI9h4xwMmdpUq/sM8bsSZ7Vp0ygbwZP7ycQ4Whuvm/u484PAZKJD/nD1E6ALMVeqdOO7DUrh9irh5ttyAl/X8qG38Q0EPFaKySrfzfTAyxVd79sZs8zswf54Vx9/fcsSPJ8yiYSyAn9iyn0V4uj0kCZyJzODTLN1LrSUxHy+wYze4mZvcNvrEubmOjUcWRn89KH0sEIigYpo8yA697f5xTZxnnuWvJR0AAhvZ6TPMZiKVCmkUCGjD4Z3BpHhmtMOaIco3YL33QlOdg1pgrKVfIDAb+ir2AsISBZOzT2OnCmtH5FLMVeoa/oPPb6vWb2GjN7oesI6BvoHTuWQKr2AbnHNxOEE8xrpXBN0DjTeg3Zxffjo2ro8FJ0F79AcupfzDYJAPYk0Mf5PYFrTBn0Kpm2a4xjNnyfbzuBOcgzN4dzPsnMProAyddgfdrv59JumEsKtJr3c5IdZG8uwqa54Ox4lBmljpvTlNXqI8wQ8Peb2TUrLtOL7FFywWY3dtgztkAEWcY21mzLmN3GzJ7ohpkgonY2bxckh5AE7rOkXEYwBpD26/gBEwQntP2KYwqkP7ovZAV5/hbPXBOU8D1JnE9BZwO9Ax+oeNw090tZ1J95idScc4l8UcKEncF/fCGMkfYt9LFXxwzp7Jl8EJQ0mkI+pwT3yb19s5mdxWzjq9cIjStyiwyfv0KCSVyDstSH+srlnJDucj/aHyWfAqbQXdknnRjc5ztFtlXCuhVzkGegetolQNk9lg5wSJDn0saD5yd7QnaWkoh3LWEgWpxQn4yExhFBfbuT59LjGCGyd3Mv42DTwbNCV4I20AGCem7KNZR9XxJxBpqDNzdqXmsAIwTxvaqZvcV7btIzd9fmWkgWJP/BZnaBlRDnWgGJwKYYlUjFHfldlqWlU9T2ftjMLlWpHIbrnsdXpP61hvD1QJLmcVBf91orrkPRRT+WDCWr2MNCmSjkubSPFNc4p5m9zbO9S4J0tw/X2Ia2ZN+5zOzCZpvnh2+J82ouyIJjSyHyrLqzqiGyvXOldS7yHEnBEiDn+admdssKN6S6Uu0svW6o062hTFxf0byEVoKidjFj8CazTY/G2vIlsvdtZvZYb1VFCcofeyaabBUHoEDq6KhBpw6yGTqOemnEGUge3u0rA9w72fFahE9jSu3yL5nZ3c3sxWb2Wjc6OALkmEwzZSWUeKif81oyzgSyNaA5u4Qb6JgR0Twz3k3djFCQyrLnnzt5rmEz0BHmmEML6GTBknONFTPZqm32ijHsk1lKnBZTEJdEN8gGkAy5VrePjIK4Bn4O+419Zo/PvpLGKVBTd2OpFmWCN/RSTA7mYrViV3ks9hN7yioWCdSXuY9TZURriVBtcrNUzJHd02Y3yhvoR/pIz0btXS4YAAmxOilEqDg/OqChNYMaR8gzJSAXrEz0APeOo+deINF39BeAJOmIaIDzXzrBi2Tp9T6mzFVN3WVMlZk/n3deofsKY8cOaWoRMVAC9aiaiyVDpFOdK0oHJNKr2/u+AjLHrHghr+ghpVOxBd22jTO6z7e6bJe+b80lQRvBE3JIjXGXfQVDoKVT6eg+e7WKDUaJRAArebXqncU1bmpm9/DN9VNmfCP2cQ1s7hRcI0J29WK+6ZCzH+IhNfgufJLKOJr3y+ch1/AFXtc225SAPt3MftFLxE5DoGs64CVDTvQvPXVP3awcWkkwITikX3CB+uVAOqYg0TgVXgiPvo8lOsoVbuxZKzZgADo6vMLMnrtNWDpASyEQgFe5otYmeoBxjSSa+9LvtOQcO4ysBa80sx+bqX64OaYA+8FyGOMr4ySZWxNqZd4YQ3SRrilsyCXwINuh7i78myVE6tvJ7rMSJmIcs8tyPm/0jAmOooYjlg3BqdzZN/pIDsZmsiJhjtnks5vZlc3sRr6fAZljvuiowUYjxkn7FGrNYyIxFJJRyjVpUkDpRk2u8Wi31/RAB1OR6DauQUKF1Uj2vVAOC0FFz7FxLzez50+w+VNddTjY7Mlmdla3B/h5+Xiwyy+J0GsljTmixINe09cw25SC0iHlVAQ6yfPJiNk9llOIYGp0NdBk4CxYUmG5m4hHPaejQ1G9V3SiMePUdD5ydDwHCnIF73+KILNs3AYiU7LgtIx5zsBd67onFOPHg3LWyI41IcInMCZrlHkZXIIbdihTw1XD4LYhjin3pXtbI2kWapIuxo8VEGSRpVTKYZq6wZLj/zWzXw89T2WnIujAwn6J7/HvLL2RT6UT3Ddt4dhXwIoZ5VBAshFtVZu9isu5slMxI4WT/V5fYiYL9O2tkmh2Ow8wsFlk4YeumCUStSCuwb6RP/ESwtJlV9JN6RptXeEa+HltrO+juyDWF0euwcouXIPy15v4SmkbKB/Bxv2cB8FDVo/0GQ5Jg69wbUgzdqCPn5f91U8lHEkIQf7hMtghkhsnCPQSazznBvUuEvAa0GQwURwkQbaJpQIIkhwK5FpLDk3HI0fF34mclGVGgL7DBZS6X5zLfZw4Q7zIDre9LmRmz/YuIFxXNZhdoQwYQQg1mWwgq0lOdmEOAj8FJI/MF0ZCJGZuRFlcI+S0cCBaNakBBbroCrqI7uslnYRgQwp/u6V1puSBn2RwQA0HLCfMvfFiXwObg9l0y3HE3AP2Z5+90r4KvZfPsQJGCdsj3AZqlYUyIcZmm70iK/1qs82hPnOsciUSbejiawhApVM1ELnGXbx7Dh04KK/so7tNrgFRvYpzBvw+XOOn/Xt36S4r/C9wO6IkX5dx05hxz+xhoh0qxJlrcS9dv2MfV+A7qYWGQJPU1Ar2Bn3Y+aFDBA9DTEYHEllrY5ZICA6CZUqiMWoLiUy5H1qEsTuX0gpleQAZmtP7hi2Wgs/ry0CQZiYcx6OyDJ6F75fj3pal0uY5DhvAQVJK0jejo6UU2r/h3BLjIXL0TDP7KZ/zGkv1xwD0Yo4AT3rfBuab++LgHxwSAW3MzkgeXuSGvWbPWCVduD+CfDLkZJG4TzaS0oOasgqya9R0C2TZcUiUjrH5kM082NnLei9w/i2fhB1S8L4ryUOmiQD9GW6vKeUYksVKJKaAiBudafC97GNoQrqLvlC6gdzja2skMyPXoOSO7DMbgP/ISy1pM/tx7z5BplVgUzgrTvANPsc9U3IC16AMlP/Xpjy4hlZGdz2T+Air7vw/pSRduYb24bC6DQnHDpTgs3wnc/Ojfg4EVQEb+1LiYmuFsjlELxwMQaRRO5OBQDBROHKElI4QvLg3iDOKSCQkR49A4zh48X61HBLI7Kj2hwnvsqyr1lkIP0KNMpHd6uOQ1PIIR/azYeNgDeNwqFAZEZvMiNbv5GQhdXg45MToc47BVz3tFJmLsdA9MO8P8KVD7lGQjrFPgw187GHAdnTR8amgjUiMIw6VY7F5YTuo5cb2RPKAjdLmHHoLN3fA83zRXnWRbd6DnYOUE6xr30ofe5VITI1dK7bKshJcEvxCXmuX4XF/6Bv3Am+4gb+wIeguPKPJNdhbwQs9hkhH8Lm+uss9cH2enRIwDkohoNinu9hGuBn3QOlWyVVDroV9oX6bstbHKLPdxTgdE2J2j12pTE7t7J5qj5gwBFIEngJ2ssttUHkHxJ/3q1Ce7xoyxyoLQLAf7zVMKNSJep89UCDCZ4gmqbGqtax8DMDQsImBoOlUS0mJXojkWQRsSVB2hT0YlDRQyhAzM/r7U7010xykXwGxgn7GFCJLf9Vt96OyDbJNkl99zxB7xWdxwKza/ZoHEmlvEnNin/zp76yYsLo0RO7HInINiDT3xH2gRwTDbZDuaoN4LN0b8gxapSYRCNfgTAEC7l1cQ5+5pDc9qHGwGWPDXpQTXCYzgaeGsnssO5JtVSZqDqi8Qq3VdCRtrI/U/yM8Is28H6cad5oOAZ/n+9msQ6103+hOmTEcO+OpY88TwyH5ZDWArihLqidfMwjyyAJp5/mSAKlHF9kUCCIhVWAPqaZDx5w6Jkcsm4lNarNV/E5EWxt7lKUbQ/65Lt99fQ8sld1LHA7wQftI6VogW86pnXANbPlc/cqj7jK+u7iGdBebhM5NwTX4DgJpDnyiBaq4wz5gE5W9LgnZJUrM2Nuxmbs5yfMcNYZdwWARYWCMay6DboOiO3U0aP7cVTs5BspskYVHcETQu0BkmyjyIZXquY4Bmms2lUL6MGCH4lDmAlnL07QiWghkuOmQo+VK/U46hp3iUKAx5HNKzGWvAH7lgV5v2tUJHzuW7IsFZUVjn/61Q/rKSiLB5jFzDWWTfyK0P91nz2h/VwPcG/Nzkp+yCk43J3lWCcK+AaoNGVw267Ebds6IcG4wNwgN9YnUZfWFNvwwjrRZ06amxHAogGEDKZs5dVpUoj9UMoDOM55gaYGI7CMbclSmE6EMFvs06G5zzDomJ0cGi85FKh9L7AYb25ZOSrF7bDilpGBDXg5gUmXL2aw3d/Z5bohrsJH4rntWumWj6RJSC9hZdISmDBvMQZ714LQYWTpo48JZ50tczq0F1ViyEYiAp282h/nmM5R+sHs3M6XjIcL0OO/zi/Oba8lv7VC2h9KiJUK1f5CGtiNmFQCwuefBM+zRWBq0tM8hLgosD4FolYDGhYMlmhvAEnWgOUB3WaU9Zq7BWODbfsQTdm37zfQeEgkEU6CmfrOXYzbyLCzZ2Yuc0LKOE3mOPftMnRNCw45c0CfoUu0h5ITyjcyUjocIE8aWZS41hl9a1nQN0Jghn1opWRJUqrGNPAPd90u9E8sxZ5/VsehKXkOZG2r345BqidcGZZ/Zs0BP92Pex6KVI1rs0mUMbCtlUYve2qDmuTcJmho1o4UhUD0hu7ff7X1111AbVgI8N+Px/f7lfedOBJrOGy/0ekQdhZkYBhEmDtUha3HMRncMpNPv9E2DbaURS8C+469FEmmxyeZHgtRjtVeMFfPIqWCgr71KJGoD4vgwb7V4zMGvbBYnjIJmQki6TNYZAl07OMaubNAng3hsiNm9/xMOTDnG7J46d9Ayi5YyEN8+DkmZDZwabXk+4gR6yasPa4AINIdUcISo5ibRHdLzT7vjUpnE0rBP3+JqGQeWZHnUyQdFJXlOLB0qhWQlkc35ykYfK9cAlwltOdtsH2M2R3LgxDUjeU4ifVqInFDQz0EFc7aCmhOqM6KYn/q4IQ5Jzv0zvpmHkxIzWzoeMiIEJe/KrP4gKDh8mX96DqM8BbTC8xQze1YGU5vd8drFvy/4WBJKdU8qgeQN00Bc441+RD1c4xiTS+IatMjV6chtoJxjW0lHSZyQ9yj4bIxLnBZySLSTOebsHlGwekgPBWNJRuztftzlMUfYTQx17sqccgIlHQY4PjQz0P0DPMbxVb5pBzlfY9ZHm3Ox6/f23s/HvJkUArLGDVh0OGKfyVCb0BdDr4P9ZqNqLawpqBgCcY1H+IFI6O4xljdixzjRb1cHGJ22XBv0o94gkmeOqK0BKeon/GJLd1JySNw3u0Bpan6sDmmKjBzGAAJNIEI5jGqIli4HpUGv4aFQUPJBM7uN2Sarf6yZi4h4nPUuKIjj8Jm3LLReuOuhR9Ijgqk7hDruY8xi8cxT2Kxa0NzRlYhXLeKPvWDTcVdoPxDjS309KG2/kX+ISzzuvQ+GBghDMeR6Km8kcIJrcNT8MXINxg55bLNZUUcI3GqX2VHet0Ekz2Oc9xAMVYI5oOweBu3WR5jdk7FEcDiYY6yxFIF+kpnd14melmuOFVLKoU6IMcXZsoHwJt5i8Vgz0HJcf99DVmWEqR/vcxhQacj2QBy6ZqGUwWIHPy0meZ45T0udA4wbCSEthw/VqznAPEOgSkNjwqrz0Ot1lcmxgKtAqPDBffyP9Ae/VSNLrjFF9k5kKXtAuovtup3ZpszxmDYQimuwgto2X/o7cqdqiZq6zXxsEMkzN1sDXBNF/WSNi00ICTWHKeCQPnVE9aXa0EAk/OWJMiIie5TD3MWdO1noWsZ4KRDRm0IfRBTInl4rbMw8tjGVXetDnlWT/3oze50HdEsYNxwDQRHP0scZSxZ4ntu7sB9Tm0j06s1LUfKOEAn4vK8eDcle9oGuR+YZ9NlkqnrTsUF/F4gwQaYYmz7kWYhkqyTiys9Q+yHdfY8nQiBsx5II0UoRK/yMH7a8SY6VaKPxQA3IBrOSecJPR/I8hfPeB24CBYV4QsKGKMGckFC/w8yua2YfOBICLTl5zsSDr/F8qpn9oBvGY63z+tBEY6sx5bQ5emVyUqaW/mpG6HMC44rh/WgPG6OxYfzu71mPPmSiNCjD6Ls6KFnghM+be9bu0J2wHB0rmy/qMf9LgEgiySUR2pI6K3LO0fR9ofsSbyhN9Pl+sseQ575L9bq3j1WQB40LHAcMLb2JrUhZScSWHbpvlO5CoCnrBLvkCh9XA9wXiQdk/eN+wa82yTPCWXKzjDKYHD6i5f+1QULNkuj1vEZS5GRN9XVdAQlh2ehNfoSodq9PBS0p4+joI01PbcZzrlY0Agqj/tYloZUYAjEwhbOUjKJnBHnqvKDTIudE6TGVAWZJTwFJ1zFV9pmez3TXWcLhSLIp1LMP2WArWXiJmV3fbCMTcsJdx2VNwF4xb083sw87eVmTXY6EtvT86Fo6XbPP9fReEe+SXTe4Fi8IpDjEEGAP+jzjGLBCDcaMi3SXDfb0LCdpd8hcg+dlr86rzewNTpx37dV4q1cxjBnjLpDMsPJOOc4mG85/JIxs4OM1NFLqAinB+1ZaiyZIqCl1Ibv3BF9WObSyA56TTBVZkHuNqIvbB5VwEJDQHP13nLBD2vlbLYMX55esI9fvm+XoAwUOf2E2eVZERIsaQZbt7xoyj3MEJgpGGFMMZKk5FQHG0RCg78pctEHZv8eY2WMD0ZybgGG4hzrjmMUiQH2FPxdjc0gbCbEVHDONHeHgoJK6WxpvGyC7faFEiDJ4fXRS76U9JuUUpXkDc4lOg746rfdzr30/2xfaW0DZARhrN6S7kHFK8Z7mPvnQSrDQXQIDMvb33BMkxTJSZLfGWCA3L47yp3oSfrLMxR9LbtySgmn5v4+yLg0iJ9QhckQydbtEJcqartkpMS8IM8QZubijOyQFWyWg8aSch57FN/PMIeOJctQg0SilnhslpmG9arzHGsFdRO25hRyQjAzz9kQzu7rZJgMJgVVgUuK5IpAlOQCuifF/QeFuINiw33MD3FYztwsK8PncT5ttThhFBnGKNWSwOXYE5GyUog57jDPWHJApvIGZPdCDYXScv5WWg5Jgzih1YJ5IaBAs0gWipC8rBfnE17jtLUVKmXPsKuSDVY2+gQb3yWcgdZyDwH2WkiG++ytmJ/qw9+UNev8fOzkrdb4Az8+YsrpD8DNGXyPkG1lN+2Ez+3GXb3R3jkTIlIi6C3/C7zN+u7iGEhzIBP6kr43vA80piWX8FtjIk9LdUoTHhU4SU5M/jBsZJ5wadZgliVgtRHJC3e5VzOyZTkzW6JREdACOCMPIUi+Eq6RxFOJ4coz3d5nZI0MttEj01Eaa70PeIXc8NyUqPPdvmdmjnDhN7Yjl7MmGPL6go1fGl/kjw31jb2fHZhSeVTu5ef6+TmkXJEuMG7qAoftZN/6QUmp4p26nx5hyrVea2e93WPbbBhFoft7HWyqSXWO8VE895VhtA3IJaefgBNrojZXBWPbxcDP7Pl8eZcxqBVNTQkE+sk3GmY2y1/SxWqt/0coJ9bm/6yUoQzee7ZJvZInXr3gtfV8CIgIDftm/q8SYizc822yzYj3ED2lM2dyIrS1VvoZ+MaZ07CGpNmXgI9/I99Ol6ru9HE+JkLUFwNE/oLvMLT6XblFd5lhzSnmWylmGdozZpSeywb/kPqv13kSkMT44Ch6OrCNOj40qQ19kTfR9EIWzBUU7JMTTbqgzZae3nDBjyDiMHcuhc7Dvcyg6c8RuUu6Zn2Qqz+MTNMdJPvGaFzKzR3vbHo0pz8Q9Dx1X5oLP81PfScRLtlnN2fXzQeE9XG/MNfV5rkmd8wV9jEvXbSlY1rLlGczs7t5LVM+P8ZG+DpFVyTnfwXcpq0DEfqnGc1LuRFaf9zAPyOA+Od3292hjGNNvm2hMGSvNC0fTs2LGfSogkQwNlYddz8t1NAcEkTHZMRY8F6Qc8PPOLouSA67NMw2dj9Kf0/1pJYDSpIc5gZ5ynOaCiO3pnUxM5YuZF8ZOMkxZ0tjxkn78ouvFVLKD7MM/eHZ4wzlG8gbpMmST4HoKuyM5l//kOwna0SnGpUSJCN8ZfeON/NCxpu4Osd+l9VbyF7kG9/kbzgtBH64h2bu4J32nnFPsn/SEIJZr7fTR+iPLuyquh3nLKYqsSAHbfsqRyRlqUl9utjneeayyLhlxgBHyH/LlmyY5KeFs+wh+JDmRPHJf7HK9WhjkPsI8NZqG4nxmdj8/qEZEX9knKabkD1mNLykDzxs/y+fJ6nEi25nDA8j4yQDSnpDlTc0ljpvvkrNoXk//1nW5Pzl7voNl2QvMpA9xTnEmt/TOBJCQmHXlnvc9Y5RlZa/5Dr4L0kx2U9B19fMaDdLWnEMFGs2fMWiKc8kJgRzrOrWNieMFkWWFjsxgHCuefdt46f532c0oR7xfz/UzBZ5HiM7grGaba7F5LAaoY4LFPjZp13ujveJ9uj86L7A/QoHZ1PM+J2R3sHm0G1SmTkQt2rO2sWPMou5KTzV2EGcRyjEkT98BYSQ710wY7bvPNp1RT3O+i0zk+SfSAT0ndv6l4V6le33vtTmmrKqTlFDwUxKRa5DkIQCmBEfjj/1Ymu5GroENf56vLrfZo66IyQ3Kh5ryp8SMkhExqGjqiN4bfQp6QplPpzmVozi3L1mzwzU6iT7/T/aJHZGcdDVmgNaG6GwZdKJDBIWNd5F89VHavo6ozXjKeUcSx/2wnM/S2+Ua81QjG9oF3EccU/7/qmb2EN/89Dkvu+gqm4wlJIGNntRY6ZRDwHc3nYnGgUwQG+8wvFyz6/Xk+Gh1w/IjbcPm1odmYAIu7PXmZFgJFJpBxq7nhTzSi5hyG8oyWC2Iz9iUJf0bR0ZpBBts+lxP94LBe607j5Jj2sw8nNHMbup6w+5wauSH3P+2MSX4YBxBqSyW0Aym7uRjqswL98izlbZXsk/NYEMdWnQfLNP+vNmGWMZnGEMClwjpCOSIkifq1ZvyEoP4aPOZrxjMygaRxSWpAzoRgo7Q2KMT1PvGOdO1FRzH++R3zfvk/ZRY/IKTUenAFIgyQsKEjizNMVUgHAkX/982pvKf7HkSasph0y/iW0haxEQIMlJad5uBWhvXQCbY+PxQM7tEwz+MGTPpCX6c/VJ0S2rKH/PEOGgsJHdtsodPUXeirXO67YZjTdCZzOw7PULAubJ8wquZkeS7WGZhowaOhB3PRAIQM9VPl6iJWjKatVXn9Swfmd0rm20ClAgmnIBDtVNjwLW1fNQE9aa0hKMFDo4fYdNpPsokTF3zPgVEIpr3hjxS/nARX934Vq+nVW00n2MzAs3m2VAEcYboxVMuVcuEkrWhOZdnN7NLO+GkvOVcodyD7+CaGBD6QnJdygkoC9FxtnIIU9dv94XmW8ZGIIPCStElnaTwfDyzxp7xYAMLAQFjyfMxtjrEAOyTpWgPqH/GvlzR55ExJRsaSTffh34QuLCBg2siw+rnXGNMdT9x3rivs3iZE3LIvetFnTR/43PI6bbe0fwd2UBesJ20bmTPAd+9TSanRNtcXdaDy+9xH4AviEAWmA/VYw4Bz8a1GRdebT4J0kiNPnP9MvcpOnq9bT4OCVFHkCNKAvEfFzXb2Dl+RylkMzilJAr9xNYjU9SUsvpL4AFx0DhPJVvx+5hHkhvUsEKSCHLQZe6Tla4I5hGbAdnDlrDiTckjG2Sx2SV0OuoUCRFWx2gFR2kWJV8aU5XtCdhz7pUxxf6QYCBwZ48MAd/UY9oVbbpL8oLEEKt72FRsdwQ6y9iP0V1hF9fA92HPWEFA/tBjxgooeJvCB0Y9gUTDryhBxn+d5FyL2mred05/dm0qpisTwRp+BC6E7KnN6VbOuovt73J8OAS+NCoe70cp24q2SxXorwVtxEzEhGVgnBTLzZBpJnaKUgnmAkWHaGCEMEwILhk+hETNvqMCMJ9TCHINKBM4ZjONxrlJHLdB2dox19xHKOeExnTM5kGNUddd4FOMKVA3jFrQPPKzqzy02U2BsSeAjfo3R7Jhm3yydH55d8SsUOGQCBCaTnkodHoc9gqnRmBEORU2i6DsxLG4DuZ7jJyuCdvmBEKKTEEA4+Y03q/MHwkCHUgWbX2p5Eibr2eVBuLCfRIkS8YVDGu5PAbeYF9CYyza7pWVMMaU5EEMdNFF7XGoPaZ90DZmJO0obYJQXiZwjWbybiiQNQgoeisSCmEmYOMUQAKNCLXzm5prbNMTyDQyiOzxHpIA8FQlzyDzytRH7OStu8izoOhAke0+gyUH3FwKSZw8cRLupuCw4x1hJjonyweJ5ieTzmcg281yEDIykGQiZEXElIYokpdAN41ndEBxeWONkAxLTvWzCQV6U8jlHNesjbbxbNqLtjEFQ7JZbddrc/AykLpOnM+50JQHoOfRknXXcdFGvq7BRylEu98WHEAuZK8g0dgtCDWOiuwiWdHYIQBnRQCvnu6QYRwWZJkMKbZK9gpn3IT8ytrt1RgMCdgki5FUDdHPPoiy01eORVi7JjTGYuyYKuFUekz7YlciBK6BzsIxCH7RY/6tzh38f7T1zAVcQ+0u0V04BTwDnYVz6PTHNq4ReY/sdUlE+Yv2dx8ke518Shfy3MS+zyxNiJaKZh1jqUwAaAY0cuQ5V4klo83WrFFm99nMiCU+XwxshJL2KiYJNB5TZ6nWjhiw7UINsrIP2xIabXI/p/z3GVP50KWjtu4ukWvsm9eYBOqMPkY9URZtQj4WnSKoRCKR6Im0V4nEOpG6OwH+P/qDVagt267AAAAAAElFTkSuQmCC)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+</style><style>
+:root[lang=ko] [lang=en]{word-break:normal;overflow-wrap:normal}
+:root[lang=ko] .seg .s1,:root[lang=ko] .seg .s2{font-size:20px!important;line-height:inherit!important}
+:root[lang=ko] .seg .s1::after,:root[lang=ko] .seg .s2::after{content:none!important}
+.seg.hasdh{position:relative;margin-top:22px}
+.seg .dh{position:absolute;top:-21px;font:800 12px/1.2 Nunito,"Noto Sans KR",sans-serif;color:var(--mut);text-align:center;letter-spacing:.03em;pointer-events:none;white-space:nowrap}
+.calrow .qhelp{flex:none;width:30px;height:30px;border-radius:50%;border:2px solid var(--ink);background:var(--card);color:var(--ink);font:900 15px/1 Nunito,sans-serif;display:inline-grid;place-items:center;cursor:pointer;padding:0;margin-left:4px;align-self:center}
+.calrow{align-items:center}
+.calrow~.seg.hasdh{margin-top:36px}
+.chk[hidden]{display:none!important}
+.qov{position:fixed;inset:0;z-index:1000;background:rgba(30,22,38,.55);display:grid;place-items:center;padding:20px}
+.qov[hidden]{display:none}
+.qov-in{position:relative;background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:20px;padding:24px 22px 20px;width:min(460px,100%);max-height:100%;overflow:auto;text-align:left}
+.qov-in h3{margin:0 34px 14px 0;font-size:20px}
+.qov-in dl{margin:0}.qov-in dt{font-weight:900;margin-top:12px}.qov-in dd{margin:4px 0 0;color:var(--mut);line-height:1.55}
+.qov-in p{margin:16px 0 0;font-size:14px;color:var(--mut);border-top:1.5px dashed var(--mut);padding-top:12px}
+.qov-x{position:absolute;top:14px;right:14px;width:34px;height:34px;border-radius:50%;border:2px solid var(--ink);background:none;color:var(--ink);font:900 18px/1 Nunito,sans-serif;cursor:pointer;padding:0}
+</style>
+<style>.topbar{display:flex;justify-content:flex-end;margin-bottom:12px}.lang{display:flex;border:2px solid var(--ink);border-radius:99px;overflow:hidden}.lang button{border:0;background:none;color:var(--ink);font-weight:900;font-size:14px;min-height:40px;padding:0 16px;cursor:pointer}.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+:root[lang=ko] body{word-break:keep-all}:root[lang=ko] #by{order:1}:root[lang=ko] .seg .s1{order:2}:root[lang=ko] #bm{order:3}:root[lang=ko] .seg .s2{order:4}:root[lang=ko] #bdd{order:5}:root[lang=ko] .seg .s1,:root[lang=ko] .seg .s2{font-size:0}:root[lang=ko] .seg .s1::after,:root[lang=ko] .seg .s2::after{content:"-";font-size:20px}</style>
+<style>.calrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-bottom:10px}.cal{display:flex;gap:8px}.cal input{position:absolute;opacity:0;width:1px;height:1px;min-height:0}.cal label{min-height:44px;padding:0 16px;border:1.5px solid var(--mut);border-radius:99px;display:flex;align-items:center;font-weight:800;font-size:15px;cursor:pointer}.cal input:checked+label{background:var(--acc);border-color:var(--acc);color:var(--on)}.cal input:focus-visible+label{outline:3px solid var(--acc);outline-offset:2px}.chk input{width:22px;height:22px;min-height:0;accent-color:var(--acc)}</style>
+<style>
+.rmsv{position:fixed;inset:0;z-index:999;background:rgba(31,24,40,.62);display:grid;place-items:center;padding:16px}
+.rmsv[hidden]{display:none}
+.rmsv-in{position:relative;background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:22px;padding:18px;width:min(440px,100%);max-height:100%;overflow:auto;text-align:center}
+.rmsv-in img{display:block;width:100%;height:auto;border-radius:14px;border:2px solid var(--ink);-webkit-touch-callout:default;user-select:auto}
+.rmsv-in h2{font-size:22px;margin:4px 40px 12px;text-transform:none}
+.rmsv-in p{font-size:14px;color:var(--mut);margin:10px 0 14px}
+.rmsv-b{display:flex;gap:10px;flex-wrap:wrap}
+.rmsv-b>*{flex:1 1 140px;min-height:50px;border-radius:99px;border:2px solid var(--ink);display:grid;place-items:center;font:700 17px Fredoka,Nunito,"Noto Sans KR",sans-serif;text-decoration:none;cursor:pointer}
+.rmsv-b>:first-child{background:var(--acc);color:var(--on)}.rmsv-b>:not(:first-child){background:none;color:var(--ink)}
+.rmsv-x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:none;color:var(--ink);font-size:30px;line-height:1;cursor:pointer}
+</style>
+</head>
+<body>
+<header class="rmh"><a class="logo" href="/" aria-label="readle me. home"><span class="lgo" aria-hidden="true"></span></a><nav class="rmn" id="rmn" aria-label="Menu" lang="en"><a href="/2027/">2027 Fortune</a><a href="/card/" aria-current="page">Read Me</a><span title="Coming soon">Riddle Me<i>soon</i></span><span title="Coming soon">Type Me<i>soon</i></span><a href="/match/">Match Me</a></nav><div class="lang" role="group" aria-label="Language"><button type="button" id="len" aria-pressed="true">EN</button><button type="button" id="lko" aria-pressed="false">한국어</button></div><button type="button" class="rmmb" id="rmmb" aria-label="Menu" aria-expanded="false" aria-controls="rmn"><svg class="b" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><svg class="x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button></header>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6.5vw,64px)}
+.lead{font-size:18px;max-width:30em;margin:12px 0 22px}
+.lead b{background:var(--acc2);padding:0 4px;border-radius:6px}
+form{padding:22px 22px 18px;display:grid;gap:14px}
+label{font-weight:900;font-size:15px;display:grid;gap:6px}
+input,select{font:inherit;font-size:17px;padding:10px 12px;border-radius:12px;border:1.5px solid var(--mut);background:var(--bg);color:var(--ink);min-height:48px;width:100%}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{font-weight:900;font-size:15px;padding:0;margin-bottom:6px}
+.seg{display:flex;align-items:center;gap:6px}
+.seg>input{flex:1 1 0;text-align:center;font-size:20px;font-weight:800;padding:10px 4px}
+.seg>input.yr{flex:1.7 1 0}
+.seg>span{color:var(--mut);font-weight:800;font-size:20px}
+.seg input::placeholder{color:var(--mut);opacity:.6;font-weight:700}
+.ap{position:relative;display:flex;flex:1.6 1 0;border:1.5px solid var(--mut);border-radius:12px;overflow:hidden}
+.ap input{position:absolute;left:0;top:0;width:1px;height:1px;min-height:0;opacity:0;pointer-events:none}
+.ap label{flex:1;display:grid;place-items:center;min-height:48px;font-weight:900;font-size:15px;cursor:pointer}
+.ap input:checked+label{background:var(--acc);color:var(--on)}
+.ap input:focus-visible+label{outline:3px solid var(--acc);outline-offset:-3px}
+#tfs:disabled{opacity:.4}
+details summary{cursor:pointer;font-size:15px;color:var(--mut);min-height:32px;display:flex;align-items:center}
+.err{color:#d6336c;font-weight:800;font-size:15px;margin:0;min-height:0}
+.err:empty{display:none}
+.chk{display:flex;align-items:center;gap:10px;font-weight:400;min-height:32px}
+.chk input{width:22px;height:22px;min-height:0;accent-color:var(--acc)}
+.go{background:var(--acc);color:var(--on);border:0;border-radius:14px;min-height:56px;font-weight:900;font-size:19px;transition:transform .12s}
+.go:hover{transform:translateY(-2px)}
+.note{font-size:13px;color:var(--mut);margin:0}
+.wheel{width:100%;max-width:540px;margin:0 auto;display:block;overflow:visible}
+.bob{animation:bob 3.2s ease-in-out infinite;transform-box:fill-box}
+.cap{font-size:15px;color:var(--mut);text-align:center;margin:6px 0 0}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.wheel{max-width:400px}.hero>figure{order:-1}}
+</style>
+<header class="band">
+ <div class="wrap hero">
+  <div>
+   <h1 id="i-h1">What's your saju?</h1>
+   <p class="lead" id="i-lead"><b>Saju</b> (“sah-joo”) is Korea's centuries-old way of reading who you are from the exact moment you were born. Give us your birthday, and we'll turn it into 8 ancient characters and the little creature living inside you. Brutal honesty included.</p>
+   <form id="f" class="sk">
+    <fieldset>
+     <legend id="i-lg1">Birth date</legend>
+     <div class="calrow"><div class="rel cal" role="radiogroup" aria-label="Calendar"><input type="radio" name="cal" id="csol" checked><label for="csol" id="i-sol">Solar</label><input type="radio" name="cal" id="clun"><label for="clun" id="i-lun">Lunar</label></div><label class="chk" for="leap" id="leapw" hidden><input type="checkbox" id="leap"> <span id="i-leap">Leap month</span></label></div>
+     <div class="seg">
+      <input id="bm" inputmode="numeric" maxlength="2" placeholder="MM" aria-label="Month" autocomplete="bday-month" value="03">
+      <span class="s1" aria-hidden="true">/</span>
+      <input id="bdd" inputmode="numeric" maxlength="2" placeholder="DD" aria-label="Day" autocomplete="bday-day" value="21">
+      <span class="s2" aria-hidden="true">/</span>
+      <input id="by" class="yr" inputmode="numeric" maxlength="4" placeholder="YYYY" aria-label="Year" autocomplete="bday-year" value="1998">
+     </div>
+    </fieldset>
+    <fieldset id="tfs">
+     <legend id="i-lg2">Birth time</legend>
+     <div class="seg">
+      <input id="th" inputmode="numeric" maxlength="2" placeholder="HH" aria-label="Hour" value="9">
+      <span aria-hidden="true">:</span>
+      <input id="tm" inputmode="numeric" maxlength="2" placeholder="MM" aria-label="Minute" value="15">
+      <div class="ap" role="radiogroup" aria-label="AM or PM"><input type="radio" name="ap" id="am" checked><label for="am">AM</label><input type="radio" name="ap" id="pm"><label for="pm">PM</label></div>
+     </div>
+    </fieldset>
+    <label class="chk" for="unk"><input type="checkbox" id="unk"> <span id="i-unk">I don't know my birth time</span></label>
+    <details><summary id="i-tzs">Born outside Korea? Pick your birth time zone.</summary><label for="tz" style="margin-top:8px"><span id="i-tzl">Time zone where you were born</span><select id="tz"></select></label></details>
+    <p class="err" id="err" role="alert"></p>
+    <button class="go" id="go" type="submit">Read my saju!</button>
+    <p class="note" id="i-note">The date and time filled in are just an example. Everything is calculated right here in your browser and never saved.</p>
+   </form>
+  </div>
+  <figure style="margin:0">
+   <svg class="wheel" id="wheel" viewBox="0 0 400 400" role="img" aria-label="The five elements, Wood, Fire, Earth, Metal and Water, drawn as cute characters in a circle"></svg>
+   <p class="cap" id="i-cap">Wood → Fire → Earth → Metal → Water → Wood<br>each element feeds the next one</p>
+  </figure>
+ </div>
+</header>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;margin-top:8px}
+.step{padding:16px 18px 18px;animation:up .5s both}
+.step svg{width:100%;height:110px;display:block;margin-bottom:8px}
+.step h3{font-size:19px;margin-bottom:4px}
+.step p{margin:0;font-size:15.5px}
+.yy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:22px}
+.yy div{padding:16px 18px}
+.yy b{font-size:18px;display:block;margin-bottom:2px;text-transform:uppercase}
+.yy p{margin:0;font-size:15.5px}
+@media(max-width:600px){.yy{grid-template-columns:1fr}}
+</style>
+<section class="band" id="how">
+ <div class="wrap">
+  <h2 id="i-howh">New to saju? Here's the 30-second version</h2>
+  <p class="sub" id="i-hows">Think of it as a Korean cousin of astrology, but instead of planets it uses the calendar itself.</p>
+  <div class="steps" id="steps"></div>
+  <div class="yy">
+   <div class="sk"><b id="i-yy1b">Yang = loud energy</b><p id="i-yy1p">Outward, bold, big-picture. A tree, the sun, a mountain, the ocean.</p></div>
+   <div class="sk"><b id="i-yy2b">Yin = quiet energy</b><p id="i-yy2p">Inward, subtle, detail-loving. A vine, a candle, garden soil, rain.</p></div>
+  </div>
+ </div>
+</section>
+
+<style>
+#res{display:none}#res.on{display:block}
+.load{display:none;text-align:center;padding:50px 16px}.load.on{display:block}
+.load b{font-size:clamp(20px,3.5vw,26px);font-weight:900;display:block;min-height:1.3em}
+.load svg{width:110px;height:110px;animation:bob 1s ease-in-out infinite}
+.bar{height:14px;border:2px solid var(--ink);border-radius:99px;max-width:420px;margin:18px auto 0;overflow:hidden;background:var(--card)}
+.bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .4s}
+.card{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,4vw,44px);align-items:center;padding:clamp(20px,4vw,40px);animation:pop .7s cubic-bezier(.2,1.4,.4,1) both}
+.me{width:clamp(150px,24vw,230px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:var(--c)}
+.me svg{width:82%;height:82%}
+.badge{display:inline-block;background:var(--acc);color:var(--on);font-weight:900;font-size:14px;padding:4px 12px;border-radius:99px;margin-bottom:10px}
+.card h3{font-size:clamp(30px,5vw,44px);margin-bottom:6px}
+.who{font-weight:900;margin:0 0 10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;padding:0;list-style:none}
+.tags li{background:var(--c);color:#30263A;padding:2px 12px;border-radius:99px;font-weight:900;font-size:15px}
+.card p{margin:0}
+@media(max-width:620px){.card{grid-template-columns:1fr;justify-items:start}}
+</style>
+<main id="res" aria-live="polite">
+ <section class="band"><div class="wrap">
+  <div class="load" id="load"><svg id="lsv" viewBox="-4 -4 108 108" aria-hidden="true"></svg><b id="lmsg">Aligning heavenly stems…</b><div class="bar"><i id="lbar"></i></div></div>
+  <div id="out"></div>
+ </div></section>
+</main>
+
+<style>
+.sec{margin-top:clamp(40px,6vw,72px)}
+.pal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:640px}
+.pc{display:grid;gap:8px;text-align:center;animation:up .5s both}
+.pz{width:100%;aspect-ratio:1;object-fit:contain;display:block}.pz0{display:grid;place-items:center;border:2px dashed var(--mut);border-radius:50%;color:var(--mut);font-weight:900;font-size:24px}
+.pc em{font-style:normal;font-size:15px;font-weight:800}
+.gl{padding:8px 4px;color:#30263A;display:grid}
+.gl b{font-size:clamp(36px,7vw,52px);line-height:1.1}
+.gl small{font-size:13px;font-weight:900}
+.pc.you .gl:first-of-type{outline:3px solid var(--acc);outline-offset:4px}.pc.you em{color:var(--acc)}
+.empty{border:2px dashed var(--mut);color:var(--mut);border-radius:16px;padding:20px 4px;font-size:14px;font-weight:700}
+.rl{font-size:15px;color:var(--mut);margin:14px 0 18px}
+.dec{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.dc{display:grid;grid-template-columns:60px minmax(0,1fr);gap:12px;align-items:center;padding:12px 14px}
+.dc.you{background:var(--acc2)}.dc.you{border:2px solid var(--acc)}
+.dc .hz{font-size:34px;text-align:center;border-radius:10px;color:#30263A;line-height:1.6}
+.dc b{display:block}
+.dc span{font-size:14.5px;color:var(--mut);display:block}
+</style>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.stat{display:grid;grid-template-columns:2.2em 6.2em minmax(0,1fr) 2.4em;gap:10px;align-items:center;margin-bottom:12px;font-weight:900}
+.stat svg{width:2.2em;height:2.2em}
+.tr{height:16px;border:1.5px solid var(--ink);background:var(--card);border-radius:99px;overflow:hidden}
+.tr i{display:block;height:100%;width:0;transition:width 1.1s cubic-bezier(.2,.9,.3,1)}
+.stat output{text-align:end;font-variant-numeric:tabular-nums}
+.st2{grid-template-columns:7em minmax(0,1fr) 2.4em}
+.st2 small{display:block;font-weight:400;font-size:13px;color:var(--mut);line-height:1.2}
+.quip{font-size:16px;margin:16px 0 0;padding:14px 16px;background:var(--acc2)}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+</style>
+
+<style>
+.roast{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,3vw,36px);align-items:center;padding:clamp(18px,3vw,32px)}
+.roast .mic{display:flex;align-items:flex-end;width:clamp(150px,22vw,210px)}.mic svg{width:62%;height:auto}.mic svg.ic{width:38%;float:none;margin:0}
+.bub{background:var(--bg);padding:12px 16px;margin:0 0 12px;font-size:17px;animation:up .5s both}
+.bub:last-child{margin:0}
+.reads{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px;margin-top:22px}
+.rd{padding:20px 22px 22px}
+.rd .ic{width:72px;height:72px;float:right;margin:-6px -4px 6px 10px}
+.rd h3{font-size:22px;margin-bottom:8px}
+.rd p{margin:0 0 10px}
+.flag{display:flex;gap:8px;align-items:baseline;margin-top:8px;font-size:15.5px}
+.flag i{font-style:normal;font-weight:900;flex:none;border-radius:8px;font-size:13.5px;padding:0 6px;color:#30263A}
+.match{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;padding:20px}
+.match .me{width:110px}
+.acts{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.acts button{min-height:50px;padding:0 22px;border-radius:14px;border:1.5px solid var(--ink);background:var(--card);color:var(--ink);font-weight:900}
+.acts button:first-child{background:var(--acc);border-color:var(--acc);color:var(--on)}
+.fine{font-size:13.5px;color:var(--mut);margin-top:18px;max-width:52em}
+@media(max-width:560px){.roast{grid-template-columns:1fr}}
+</style>
+
+<script>
+{
+const S='甲乙丙丁戊己庚辛壬癸',B='子丑寅卯辰巳午未申酉戌亥';
+const SR=['Gap','Eul','Byeong','Jeong','Mu','Gi','Gyeong','Sin','Im','Gye'],BR=['Ja','Chuk','In','Myo','Jin','Sa','O','Mi','Sin','Yu','Sul','Hae'];
+const EL=['Wood','Fire','Earth','Metal','Water'],EK=['mok','hwa','to','geum','su'],EH='木火土金水',EC=['#CFE7C6','#F6B9AE','#FBE3A0','#ECE8F1','#BFD8F0'];
+const BE=[4,2,0,0,2,1,1,2,3,3,2,4];
+const ANI=['Rat','Ox','Tiger','Rabbit','Dragon','Snake','Horse','Sheep','Monkey','Rooster','Dog','Pig'];
+const PIC=['a tall tree','flowers & vines','the sun','a candle flame','a mountain','garden soil','raw steel','a jewel','the ocean','rain & dew'];
+const se=i=>i>>1;
+const L='#30263A';
+//CALC
+function sunLon(ms){const jd=ms/864e5+2440587.5,T=(jd-2451545)/36525,r=Math.PI/180;
+ const L0=280.46646+36000.76983*T+0.0003032*T*T,M=(357.52911+35999.05029*T-0.0001537*T*T)*r;
+ const C=(1.914602-0.004817*T-0.000014*T*T)*Math.sin(M)+(0.019993-0.000101*T)*Math.sin(2*M)+0.000289*Math.sin(3*M);
+ const l=L0+C-0.00569-0.00478*Math.sin((125.04-1934.136*T)*r);return((l%360)+360)%360}
+function saju(y,m,d,hh,mm,known,utc){
+ const lon=sunLon(utc),mi=Math.floor((((lon-315)%360)+360)%360/30);
+ let sy=y;if(m<=2&&mi>=10)sy--;
+ const ys=((sy-4)%10+10)%10,yb=((sy-4)%12+12)%12,mS=((ys%5)*2+2+mi)%10,mb=(mi+2)%12;
+ const loc=Date.UTC(y,m-1,d,known?hh:12,known?mm:0),H=new Date(loc).getUTCHours();
+ let days=Math.floor(loc/864e5);if(known&&H>=23)days++;
+ const di=(((days-Math.floor(Date.UTC(2000,0,1)/864e5)+54)%60)+60)%60,ds=di%10,db=di%12;
+ let hs=null,hb=null;if(known){hb=Math.floor((H+1)/2)%12;hs=((ds%5)*2+hb)%10}
+ return{ys,yb,ms:mS,mb,ds,db,hs,hb};
+}
+//ENDCALC
+
+/* ---------- drawings ---------- */
+const face=(x,y,s=1,smile=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><circle cx="-9" cy="0" r="4.2" fill="${L}"/><circle cx="9" cy="0" r="4.2" fill="${L}"/>${smile?`<path d="M-5.5 6.5q5.5 5.5 11 0" fill="none" stroke="${L}" stroke-width="3.2" stroke-linecap="round"/>`:''}</g>`;
+const flower=`<g transform="translate(82 16)" stroke="${L}" stroke-width="2">${[0,72,144,216,288].map(a=>`<circle cx="${7*Math.cos(a*Math.PI/180)}" cy="${7*Math.sin(a*Math.PI/180)}" r="5.5" fill="#F9D2DC"/>`).join('')}<circle r="4" fill="#FDEBB0"/></g>`;
+const star=`<path transform="translate(82 15)" d="M0-12C1.5-3.7 3.7-1.5 12 0C3.7 1.5 1.5 3.7 0 12C-1.5 3.7-3.7 1.5-12 0C-3.7-1.5-1.5-3.7 0-12Z" fill="#FDEBB0" stroke="${L}" stroke-width="2.4" stroke-linejoin="round"/>`;
+const BODY=[
+ `<path d="M42 70q-2 16-6 24h28q-4-8-6-24z" fill="#DDB894"/><path d="M50 6c14 0 22 10 20 18 12 2 16 16 8 24 4 12-8 22-20 18-6 8-22 8-28 0-12 4-24-6-20-18-8-8-4-22 8-24-2-8 6-18 20-18z" fill="#CFE7C6"/>`,
+ `<path d="M50 4c10 18 30 28 30 54 0 20-14 36-30 36S20 78 20 58c0-14 8-20 12-30 4 10 8 12 10 12 0-14 4-26 8-36z" fill="#F6B9AE"/><path d="M50 50c6 8 15 13 15 24 0 9-7 15-15 15s-15-6-15-15c0-11 9-16 15-24z" fill="#FDEBB0"/>`,
+ `<path d="M4 92c6-22 20-52 32-64 6-6 10-6 14 0 4-6 10-6 14 2 10 14 24 40 30 62z" fill="#FBE3A0"/><path d="M36 28c6-6 10-6 14 0 4-6 10-6 14 2l-4 10-6-6-6 8-6-8-6 6z" fill="#fff"/>`,
+ `<path d="M28 20h44l20 24-42 50L8 44z" fill="#ECE8F1"/><path d="M8 44h84M28 20l10 24 12-24 12 24 10-24" fill="none" stroke-width="2.2"/><path d="M92 74l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#fff"/>`,
+ `<path d="M50 4c12 22 34 40 34 60 0 18-15 30-34 30S16 82 16 64c0-20 22-38 34-60z" fill="#BFD8F0"/><path d="M28 62q0-11 8-19" fill="none" stroke="#fff" stroke-width="5"/>`
+];
+const FY=[40,66,64,58,64];
+const IMG='/img/',STI=s=>IMG+'stem-'+s+'.webp',GZI=(s,b)=>IMG+'gz-'+s+'-'+b+'.webp';
+const mascot=(e,yin)=>`<image href="${STI(e*2+(yin?1:0))}" x="-6" y="-6" width="112" height="112"/>`;
+const gzsvg=(s,b,lab)=>`<svg viewBox="0 0 100 100"${lab?` role="img" aria-label="${lab}"`:' aria-hidden="true"'}><image href="${GZI(s,b)}" width="100" height="100"/></svg>`;
+const msvg=(e,yin,lab)=>`<svg viewBox="-6 -6 112 112"${lab?` role="img" aria-label="${lab}"`:' aria-hidden="true"'}>${mascot(e,yin)}</svg>`;
+
+const AN=[
+ ['#D9D4E3',`<circle cx="26" cy="30" r="14"/><circle cx="74" cy="30" r="14"/><circle cx="26" cy="30" r="7" fill="#F9D2DC"/><circle cx="74" cy="30" r="7" fill="#F9D2DC"/>`,`<path d="M30 64h-16M30 68l-14 5M70 64h16M70 68l14 5" fill="none" stroke-width="2"/><circle cx="50" cy="62" r="3.5" fill="#F7BFCB"/>`],
+ ['#DDBB98',`<path d="M28 36q-16-4-16-22 8 12 22 12z" fill="#fff3d6"/><path d="M72 36q16-4 16-22-8 12-22 12z" fill="#fff3d6"/>`,`<ellipse cx="50" cy="72" rx="17" ry="11" fill="#f2c9a8"/><circle cx="44" cy="72" r="2.4" fill="${L}"/><circle cx="56" cy="72" r="2.4" fill="${L}"/>`],
+ ['#F9C99A',`<circle cx="28" cy="31" r="11"/><circle cx="72" cy="31" r="11"/>`,`<path d="M50 26v9M41 28l3 7M59 28l-3 7M22 52h8M22 58h8M70 52h8M70 58h8" fill="none" stroke-width="3"/><circle cx="50" cy="63" r="3.5" fill="${L}"/>`],
+ ['#ffffff',`<ellipse cx="38" cy="16" rx="8" ry="22"/><ellipse cx="62" cy="16" rx="8" ry="22"/><ellipse cx="38" cy="17" rx="3.5" ry="14" fill="#F9D2DC" stroke="none"/><ellipse cx="62" cy="17" rx="3.5" ry="14" fill="#F9D2DC" stroke="none"/>`,`<path d="M47 62l3 3 3-3" fill="#F7BFCB"/>`],
+ ['#CFE7C6',`<path d="M36 32l-8-22M31 20l-9-3M64 32l8-22M69 20l9-3" fill="none" stroke-width="4"/>`,`<path d="M30 66q-14 4-22 18M70 66q14 4 22 18" fill="none" stroke-width="2.6"/><path d="M42 30l8-6 8 6" fill="#FDEBB0"/>`],
+ ['#D6EBB4','',`<path d="M50 80v8M50 88l-5 5M50 88l5 5" fill="none" stroke="#F09A9A" stroke-width="2.6"/><path d="M44 34l6-6 6 6-6 6z M36 42l4-4 4 4-4 4zM56 42l4-4 4 4-4 4z" fill="#A9CF8A" stroke-width="1.6"/>`],
+ ['#DDB894',`<path d="M32 34l2-16 12 10z"/><path d="M68 34l-2-16-12 10z"/>`,`<path d="M36 30q2-14 12-8 4-10 12 0 8-4 8 8-14-4-32 0z" fill="#9C7457"/><ellipse cx="50" cy="74" rx="15" ry="10" fill="#e8b98c"/><circle cx="45" cy="74" r="2.2" fill="${L}"/><circle cx="55" cy="74" r="2.2" fill="${L}"/>`],
+ ['#F6E6CC',`${[[30,28],[42,20],[58,20],[70,28],[24,42],[76,42],[50,18]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="12" fill="#fff"/>`).join('')}<ellipse cx="18" cy="52" rx="10" ry="5" fill="#F6E6CC"/><ellipse cx="82" cy="52" rx="10" ry="5" fill="#F6E6CC"/>`,''],
+ ['#D8B08C',`<circle cx="18" cy="55" r="11"/><circle cx="82" cy="55" r="11"/><circle cx="18" cy="55" r="5" fill="#f2d2a9" stroke="none"/><circle cx="82" cy="55" r="5" fill="#f2d2a9" stroke="none"/>`,`<path d="M33 60c0-14 34-14 34 0 0 12-8 20-17 20s-17-8-17-20z" fill="#f2d2a9" fill-opacity=".7" stroke="none"/>`],
+ ['#ffffff',`<circle cx="41" cy="24" r="8" fill="#F09A9A"/><circle cx="50" cy="19" r="9" fill="#F09A9A"/><circle cx="59" cy="24" r="8" fill="#F09A9A"/>`,`<path d="M43 62l7 9 7-9z" fill="#FCDD8A"/><ellipse cx="50" cy="80" rx="5" ry="7" fill="#F09A9A"/>`],
+ ['#F5DDB4','',`<path d="M24 34q-14 8-8 32 10-4 12-18z" fill="#C69C74"/><path d="M76 34q14 8 8 32-10-4-12-18z" fill="#C69C74"/><ellipse cx="50" cy="70" rx="12" ry="8" fill="#fbe3c0"/><ellipse cx="50" cy="66" rx="4.5" ry="3.4" fill="${L}"/>`],
+ ['#F9CFD9',`<path d="M26 36l2-16 14 8z"/><path d="M74 36l-2-16-14 8z"/>`,`<ellipse cx="50" cy="70" rx="12" ry="8.5" fill="#F7BFCB"/><ellipse cx="46" cy="70" rx="2" ry="3" fill="${L}"/><ellipse cx="54" cy="70" rx="2" ry="3" fill="${L}"/>`]
+];
+const animal=(i,lab)=>{const[f,bh,fr]=AN[i];return`<svg viewBox="0 0 100 100" role="img" aria-label="${lab}"><g stroke="${L}" stroke-width="3.6" stroke-linejoin="round" fill="${f}">${bh}<circle cx="50" cy="56" r="30"/></g><path d="M28 50q2-12 13-19" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" opacity=".9"/>${face(50,52,.95,1)}<g stroke="${L}" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">${fr}</g></svg>`};
+
+const DOOD={
+ chili:`<path d="M30 30q-6 30 22 50 16 10 26 4-30-14-30-50z" fill="#F09A9A"/><path d="M30 30q4-10 12-10 4 0 6 4-8 0-10 8z" fill="#CFE7C6"/><path d="M44 18q2-8 10-10" fill="none"/>`,
+ heart:`<path d="M50 84C20 62 12 46 16 34s20-16 34 0c14-16 30-12 34 0s-4 28-34 50z" fill="#F7BFCB"/><path d="M28 38q2-8 10-8" fill="none" stroke="#fff" stroke-width="4"/>`,
+ bag:`<rect x="14" y="34" width="72" height="48" rx="8" fill="#FBE3A0"/><path d="M38 34v-8q0-6 6-6h12q6 0 6 6v8M14 54h72" fill="none"/><rect x="44" y="50" width="12" height="9" rx="2" fill="#fff"/>`,
+ coin:`<ellipse cx="50" cy="72" rx="30" ry="10" fill="#FBE3A0"/><path d="M20 72v-10M80 72v-10" fill="none"/><ellipse cx="50" cy="60" rx="30" ry="10" fill="#FBE3A0"/><ellipse cx="50" cy="46" rx="30" ry="10" fill="#FDEBB0"/><path d="M50 40v12M45 43h8q2 3-3 3t-3 3h9" fill="none" stroke-width="2"/>`,
+ bolt:`<path d="M56 8L22 56h22l-8 36 38-50H50z" fill="#FDEBB0"/>`,
+ clover:`${[[50,30],[30,50],[70,50],[50,70]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="16" fill="#CFE7C6"/>`).join('')}<path d="M54 60q10 18 4 32" fill="none" stroke-width="4"/>`,
+ mic:`<rect x="38" y="10" width="24" height="40" rx="12" fill="#ECE8F1"/><path d="M30 38q0 22 20 22t20-22M50 60v18M36 82h28" fill="none"/>`
+};
+const dood=(k,lab)=>`<svg class="ic" viewBox="0 0 100 100" aria-hidden="true"><g stroke="${L}" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round">${DOOD[k]}</g></svg>`;
+
+/* ---------- copy ---------- */
+const T=[
+ {nick:'The Big Tree',kw:['Natural leader','Stubborn','Straight-shooter','Proud'],core:"You grow in exactly one direction: up. You'd rather build the plan than follow one, and you quietly believe you're the main character. (Honestly? You might be.)",roast:["Saying 'sorry' physically hurts you. You'd rather replant the whole forest.","You give advice nobody asked for, then get offended when nobody takes it.","'Bend, don't break' isn't in your vocabulary. You just break. Loudly."],love:"You fall hard and say it straight, no games. But feel disrespected once, and you're gone before they finish the sentence.",green:"Loyal and protective. Will absolutely fight your ex for you.",red:"Treats every argument like a debate championship final.",work:"Born to run things: founder, manager, team captain, anyone who draws the big picture.",money:"You spend on things that make you look successful. The tree must look tall.",power:"You get weirdly calm in a crisis while everyone else panics."},
+ {nick:'The Vine Flower',kw:['Flexible','Survivor','Socially smart','Charming'],core:"You look soft, but you never snap. When the wind blows you bend, wiggle, and somehow end up exactly where you wanted to be.",roast:["You say 'it's fine' and then remember the incident for seven business years.","Your people-pleasing has its own people-pleaser.","You've climbed three friend groups using nothing but well-timed compliments."],love:"Sweet, attentive and easy to be with. You need someone to lean on, though, and you wilt fast when you're ignored.",green:"Remembers your coffee order forever.",red:"Needs reassurance. Daily. Water accordingly.",work:"Anything that connects people: design, sales, hospitality, community building.",money:"Small treats, big total. 'It was only $6', times forty.",power:"You adapt to any room faster than anyone in it."},
+ {nick:'The Summer Sun',kw:['Passionate','Honest','Life of the party','Dramatic'],core:"Everything you feel shows on your face in 4K. You walk into a room and the temperature goes up.",roast:["You start projects like a rocket and finish them like a forgotten birthday candle.","Inside voice? Never heard of her.","You've overshared with a stranger at least once this week."],love:"Love at first sight, announced to the whole world. You burn bright, and sometimes you burn out just as fast.",green:"Makes every date feel like a festival.",red:"Love-bombing, but sincerely.",work:"Put you on a stage: marketing, teaching, content creation, sales, events.",money:"If it's fun, it's in the cart. Your budget is more of a vibe.",power:"You can revive a dead group chat with one message."},
+ {nick:'The Candle',kw:['Thoughtful','Focused','Warm','Sensitive'],core:"Quiet on the outside, blazing on the inside. When you care about one person or one thing, you burn for it all the way down.",roast:["You replay a conversation from 2017 at 3 a.m. and cringe like it happened today.","You've written the perfect comeback. Four hours too late.","Your 'I'm not mad' has a 98% chance of being false."],love:"Devoted and quietly romantic. You show love with actions, but you store up small hurts and then release them all at once.",green:"Notices your haircut. Every time.",red:"Keeps a silent scorecard.",work:"Deep-focus work: research, writing, counseling, crafting, anything that needs patience.",money:"You rarely spend, but when you do it's on something meaningful and slightly overpriced.",power:"You spot the tiny detail everyone else missed."},
+ {nick:'The Mountain',kw:['Steady','Reliable','Protective','Stubborn'],core:"Few words, huge presence. Chaos hits and you just stand there, unbothered, like a mountain.",roast:["Once you decide not to move, continents would sooner drift.","Your entire texting style: 'ok.'","You've ordered the same thing at the same restaurant since 2015."],love:"Slow to start, loyal to the end. Your feelings are deep; your ability to say them out loud is not.",green:"Your rock. Literally.",red:"Expresses feelings once per fiscal quarter.",work:"Operations, real estate, management, mediation. Anywhere people need a steady hand.",money:"A saver. Your money has money. You still won't buy a new phone.",power:"You can calm any fight just by sitting in the room."},
+ {nick:'The Garden Soil',kw:['Practical','Nurturing','Detail-minded','Humble'],core:"You help people and plans grow. Not flashy, but everything you touch turns out quietly solid.",roast:["You take care of everyone, nobody asks how you are, and you would never tell them anyway.","You've made a spreadsheet for a friend's birthday party. Unprompted.","You say 'I don't mind' but you absolutely have a preference."],love:"You show love with snacks, errands and remembering everything. Just don't give until the soil runs dry.",green:"Packs you lunch.",red:"Quiet martyr with a side of resentment.",work:"Planning, HR, education, finance: places where people and numbers meet.",money:"Coupon champion. Finds the deal, then spends the savings on other people.",power:"You turn small things into big things through sheer patience."},
+ {nick:'The Raw Steel',kw:['Decisive','Loyal','Blunt','Competitive'],core:"If something's wrong, you say so. You make fast decisions and keep iron loyalty: your people are protected for life.",roast:["You deliver facts like a hammer and are genuinely confused when people get hurt.","You've turned a board game night into a blood sport.","Tact is a skill you keep meaning to download."],love:"No games, no mixed signals. You might look tough, but you prove love with action every single day.",green:"Will fix your car, your shelf and your life.",red:"Romance? You sent a calendar invite.",work:"Engineering, law, sports, on-site leadership: jobs that need decisions now.",money:"Buys once, buys quality, uses it for fifteen years.",power:"Life tries to bend you and you just get sharper. Classic late bloomer."},
+ {nick:'The Jewel',kw:['Stylish','Perfectionist','Sharp','Self-respecting'],core:"You know how to shine and you have standards. 'Good enough' is an insult to you.",roast:["One slightly-off comment and you're scratched. You'll act chill. You are not chill.","Your camera roll is 400 photos of the same outfit.","You've returned a gift because the shade was slightly wrong."],love:"Romantic with very high standards. The door only opens for someone who treats you like you're precious.",green:"Makes everyday life feel beautifully curated.",red:"Notices your shoes before your personality.",work:"Design, fashion, beauty, finance, analysis: anything where precision shows.",money:"You'd rather own one perfect thing than ten okay things. The perfect thing costs as much as the ten.",power:"You can make anything look expensive."},
+ {nick:'The Ocean',kw:['Big thinker','Free spirit','Wise','Easygoing'],core:"Your thoughts come in ocean sizes. You hate being boxed in and want to try everything at least once.",roast:["Your plans are galaxy-sized. Your follow-through lives in a folder called 'someday'.","You've vanished from a group chat for three weeks and come back like nothing happened.","Fourteen hobbies. Zero finished projects."],love:"You need a partner who respects your freedom. The moment you feel caged, you slip away like a wave.",green:"Plans spontaneous trips.",red:"Says 'let's not label it' a lot.",work:"Travel, trade, tech, strategy: big moving systems.",money:"Money flows in, money flows out. Like the tide.",power:"You fit in with anyone and somehow know everyone."},
+ {nick:'The Spring Rain',kw:['Intuitive','Sensitive','Imaginative','Kind'],core:"Quiet, but you feel everything. You read moods and rooms like you have a sixth sense.",roast:["You soak up everyone's feelings like a sponge, then wonder why you're so tired.","You've cried at a commercial. Recently.","You knew they'd break up before they did."],love:"You feel your partner's mood before they say a word. Until you're sure of them, though, you can get anxious.",green:"Knows you're sad before you do.",red:"Will reread your 'ok' text thirty times.",work:"Art, psychology, writing, content: work that runs on feeling and intuition.",money:"Mood-based spending. Sad? Candles. Happy? More candles.",power:"Hunches that are annoyingly correct."}
+];
+const ANT=["Clever opportunist. You spot the cheese before anyone else smells it.","Unbreakable grind. You outlast everyone, slowly and steadily.","Brave and restless. Challenges make your heart race.","Quick, cute and social. Soft heart, fast exit.","Big dreams, big plans, slightly big ego.","Strategic and private. Nobody sees your next move coming.","Free spirit. Standing still is your nightmare.","Gentle peacekeeper. Allergic to drama.","Quick learner and natural trickster.","Organized and principled. A little bossy about schedules.","Loyal forever. Trust once, protect always.","Easygoing, generous, and weirdly lucky."];
+const OVER=["Too much Wood: you start twelve things and grow in every direction except 'done'.","Too much Fire: high energy, high drama, low battery by 4 p.m.","Too much Earth: dependable, but changing plans feels like moving a mountain. Because it is.","Too much Metal: your standards are sharp enough to cut yourself.","Too much Water: big brain, overthinking marathon, no finish line."];
+const MISS=["Missing Wood: growth mindset? You're more of a 'stay right here' mindset.","Missing Fire: it takes three coffees to get you excited about anything.","Missing Earth: grounded? You float. Your keys are probably lost right now.","Missing Metal: saying 'no' is your final boss.","Missing Water: 'chill' is not your factory setting."];
+const LUCK=["wear green, keep a plant alive (for real this time), take morning walks","add red accents, get sunlight, go where the people are","wear beige or yellow, build a steady routine, try gardening or pottery","wear white or silver, clean your desk, add a metal accessory","wear navy or black, drink more water, plan a trip to the sea"];
+const MON=["With all that Wood, your money goes into growth: courses, side hustles, and plants you swear you'll keep alive.","All that Fire means 1 a.m. impulse buys. Add-to-cart is your cardio.","Earth-heavy charts love safe bets: savings, property, and a very boring (very healthy) bank account.","Metal-heavy charts budget ruthlessly. You have a spreadsheet for your spreadsheets.","Water-heavy charts spend on experiences. Flights, concerts, and dinners that become stories."];
+const GOD=[['Drive','Self stars: confidence, your crew'],['Expression','Output stars: talking, creating, showing off'],['Money sense','Wealth stars: deals, cash, realism'],['Discipline','Power stars: rules, reputation, duty'],['Intuition','Resource stars: learning, gut feeling']];
+const WEAP=["Main-character energy. You keep pushing after everyone else quits.","Your mouth is a money printer: ideas, jokes and talent turn into results fast.","You can smell an opportunity and turn it into actual cash.","The colleague every boss dreams of: you finish what you start.","You learn absurdly fast, and your gut is rarely wrong."];
+const SPOT={y:"Your roots: family background and the first impression you give.",m:"Your social self: career, ambition and your parents' influence.",dt:"THIS IS YOU. Your Day Master, the core of the whole reading.",db:"Your love spot: your inner self and what you want in a partner.",h:"Your inner world: secret wishes, creativity and later life."};
+
+const STEPS=[
+ ['Your birth moment',"Year, month, day and hour. That's it. No planets required.",`<g stroke="${L}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="40" y="20" width="70" height="66" rx="8" fill="#fff"/><path d="M40 38h70" /><rect x="40" y="20" width="70" height="18" rx="8" fill="#F6B9AE"/><path d="M58 14v12M92 14v12"/><circle cx="140" cy="62" r="30" fill="#BFD8F0"/><path d="M140 44v18l12 8" fill="none"/></g><text x="75" y="72" text-anchor="middle" font-weight="800" font-size="26" fill="${L}">21</text>`],
+ ['Four pillars',"Each of those four becomes a “pillar”. Sa-ju literally means four pillars.",`<g stroke="${L}" stroke-width="3" stroke-linejoin="round">${[0,1,2,3].map(i=>`<rect x="${34+i*36}" y="${26+(i%2)*4}" width="26" height="66" rx="5" fill="${EC[i]}"/><rect x="${30+i*36}" y="${18+(i%2)*4}" width="34" height="10" rx="4" fill="#fff"/>`).join('')}<path d="M20 96h160" stroke="var(--ink)"/></g>`],
+ ['Eight characters',"Every pillar holds 2 Chinese characters: a heavenly stem on top, an earthly branch below. 4 × 2 = 8, called palja.",`<g stroke="${L}" stroke-width="3"><rect x="62" y="8" width="76" height="46" rx="10" fill="#CFE7C6"/><rect x="62" y="58" width="76" height="46" rx="10" fill="#FBE3A0"/></g><text x="100" y="45" text-anchor="middle" class="hz" font-size="36" fill="${L}">甲</text><text x="100" y="95" text-anchor="middle" class="hz" font-size="36" fill="${L}">辰</text>`],
+ ['Five elements',"Each character is Wood, Fire, Earth, Metal or Water. Your mix is your personality.",[0,1,2,3,4].map(e=>`<svg x="${e*38+4}" y="${e%2?40:22}" width="40" height="40" viewBox="-6 -6 112 112">${mascot(e,null)}</svg>`).join('')],
+ ['Meet the real you',"The top character of your Day pillar is you, called your Day Master. Everything else is read from its point of view.",`<svg x="60" y="6" width="80" height="80" viewBox="-6 -6 112 112">${mascot(2,0)}</svg><text x="100" y="104" text-anchor="middle" font-weight="800" font-size="22" fill="var(--ink)">that's you!</text>`]
+];
+
+const $=id=>document.getElementById(id);
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* hero wheel */
+{const D=Math.PI/180,ang=k=>(-90+72*k)*D,pt=(r,t)=>[200+r*Math.cos(t),200+r*Math.sin(t)],f=n=>n.toFixed(1);
+ const RO=196,RI=90,M=74,RM=130;
+ const wedge=k=>{const a1=ang(k)-36*D,a2=ang(k)+36*D,[p,q,r,u]=[pt(RO,a1),pt(RO,a2),pt(RI,a2),pt(RI,a1)];return`<path d="M${f(p[0])} ${f(p[1])}A${RO} ${RO} 0 0 1 ${f(q[0])} ${f(q[1])}L${f(r[0])} ${f(r[1])}A${RI} ${RI} 0 0 0 ${f(u[0])} ${f(u[1])}Z" fill="${EC[k]}" stroke="var(--bg)" stroke-width="6" stroke-linejoin="round"/>`};
+ const lab=k=>{const bot=Math.sin(ang(k))>0.5,r=bot?184:170,a1=ang(k)-30*D,a2=ang(k)+30*D,[p,q]=bot?[pt(r,a2),pt(r,a1)]:[pt(r,a1),pt(r,a2)];return`<path id="lp${k}" d="M${f(p[0])} ${f(p[1])}A${r} ${r} 0 0 ${bot?0:1} ${f(q[0])} ${f(q[1])}" fill="none"/><text font-weight="900" font-size="16" letter-spacing="1.5" fill="#30263A"><textPath href="#lp${k}" startOffset="50%" text-anchor="middle">${EL[k].toUpperCase()}</textPath></text>`};
+ const arrow=k=>{const t=ang(k)+36*D,c=pt(RM+8,t),rot=t/D+90;return`<g transform="translate(${f(c[0])} ${f(c[1])}) rotate(${f(rot)})"><circle r="13" fill="var(--bg)"/><path d="M-3-5L3 0L-3 5" fill="none" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>`};
+ $('wheel').setAttribute('viewBox','0 0 400 400');
+ $('wheel').innerHTML=[0,1,2,3,4].map(wedge).join('')+[0,1,2,3,4].map(lab).join('')+[0,1,2,3,4].map(arrow).join('')
+  +`<circle cx="200" cy="200" r="${RI-8}" fill="var(--acc2)" stroke="var(--ink)" stroke-width="1.5"/><text x="200" y="212" text-anchor="middle" class="hz" font-size="58" fill="var(--ink)">八字</text><text x="200" y="238" text-anchor="middle" font-weight="900" font-size="15" letter-spacing="1" fill="var(--ink)">PALJA</text><text x="200" y="256" text-anchor="middle" font-size="12.5" fill="var(--mut)">8 characters</text>`
+  +[0,1,2,3,4].map(k=>{const c=pt(RM,ang(k));return`<g class="bob" style="animation-delay:${k*.4}s"><svg x="${f(c[0]-M/2)}" y="${f(c[1]-M/2)}" width="${M}" height="${M}" viewBox="-6 -6 112 112">${mascot(k,null)}</svg></g>`}).join('');}
+$('steps').innerHTML=STEPS.map(([h,p,svg],i)=>`<div class="step sk" style="animation-delay:${i*.08}s"><svg viewBox="0 0 200 110" aria-hidden="true">${svg}</svg><h3>${h}</h3><p>${p}</p></div>`).join('');
+$('lsv').innerHTML=mascot(1,null);
+
+/* time zones */
+{const off=[-12,-11,-10,-9.5,-9,-8,-7,-6,-5,-4,-3.5,-3,-2,-1,0,1,2,3,3.5,4,4.5,5,5.5,5.75,6,6.5,7,8,9,9.5,10,10.5,11,12,13,14];
+ const city={'-10':'Hawaii','-8':'Los Angeles, Vancouver','-7':'Denver','-6':'Chicago, Mexico City','-5':'New York, Toronto','-3':'São Paulo, Buenos Aires','0':'London, Lisbon','1':'Paris, Berlin, Lagos','2':'Cairo, Athens','3':'Moscow, Istanbul','5.5':'India','7':'Bangkok, Jakarta','8':'Singapore, Manila, Beijing','9':'Seoul, Tokyo','10':'Sydney, Brisbane','12':'Auckland'};
+ const f=o=>{const s=o<0?'−':'+',a=Math.abs(o),h=Math.floor(a),m=Math.round((a-h)*60);return`UTC${s}${h}${m?':'+String(m).padStart(2,'0'):''}`};
+ $('tz').innerHTML=`<option value="auto">Korea time (KST, default)</option>`+off.map(o=>`<option value="${o}">${f(o)}${city[o]?' · '+city[o]:''}</option>`).join('');}
+$('unk').addEventListener('change',()=>{$('tfs').disabled=$('unk').checked});
+{const order=['bm','bdd','by','th','tm'],first={bm:'1',bdd:'3',th:'1'};
+ order.forEach((id,i)=>{const el=$(id);
+  el.addEventListener('input',()=>{let v=el.value.replace(/\D/g,'');if(first[id]&&v.length==1&&v>first[id])v='0'+v;el.value=v.slice(0,el.maxLength);$('err').textContent='';
+   if(el.value.length==el.maxLength&&order[i+1]){const n=$(order[i+1]);if(!n.disabled){n.focus();n.select()}}});
+  el.addEventListener('keydown',e=>{if(e.key=='Backspace'&&!el.value&&i>0){e.preventDefault();$(order[i-1]).focus()}});
+  el.addEventListener('focus',()=>el.select());
+ });}
+
+function analyze(p){
+ const st=[p.ys,p.ms,p.ds,p.hs].filter(v=>v!==null),br=[p.yb,p.mb,p.db,p.hb].filter(v=>v!==null);
+ const els=[...st.map(se),...br.map(i=>BE[i])],cnt=[0,0,0,0,0];els.forEach(e=>cnt[e]++);
+ const me=se(p.ds),others=[...[p.ys,p.ms,p.hs].filter(v=>v!==null).map(se),...br.map(i=>BE[i])];
+ const g=[0,0,0,0,0];others.forEach(e=>g[(e-me+5)%5]++);
+ const sc=g.map(c=>Math.min(99,Math.round(12+c/others.length*190)));
+ const top=sc.indexOf(Math.max(...sc)),over=cnt.indexOf(Math.max(...cnt)),low=cnt.indexOf(Math.min(...cnt)),miss=cnt.map((c,i)=>c?-1:i).filter(i=>i>=0);
+ return{cnt,total:els.length,sc,top,over,low,miss};
+}
+
+function renderEN(p,a){
+ const t=T[p.ds],me=se(p.ds),yin=p.ds%2,c=EC[me],mt=(p.ds+5)%10,yy=yin?'Yin':'Yang';
+ const col=[['Hour',p.hs,p.hb,'h'],['Day',p.ds,p.db,'d'],['Month',p.ms,p.mb,'m'],['Year',p.ys,p.yb,'y']];
+ const gl=(i,stem)=>`<div class="gl sk" style="background:${stem?EC[se(i)]:EC[BE[i]]}"><b class="hz">${stem?S[i]:B[i]}</b><small>${stem?SR[i]:BR[i]}</small></div>`;
+ const rows=[];
+ [['y','Year'],['m','Month'],['d','Day'],['h','Hour']].forEach(([k,n])=>{const s=k=='y'?p.ys:k=='m'?p.ms:k=='d'?p.ds:p.hs,b=k=='y'?p.yb:k=='m'?p.mb:k=='d'?p.db:p.hb;if(s===null)return;
+  rows.push({h:S[s],bg:EC[se(s)],t:`${SR[s]} · ${s%2?'Yin':'Yang'} ${EL[se(s)]}`,d:`Pictured as ${PIC[s]}. ${n} pillar, top. ${k=='d'?SPOT.dt:SPOT[k]}`,you:k=='d'});
+  rows.push({h:B[b],bg:EC[BE[b]],t:`${BR[b]} · the ${ANI[b]} · ${EL[BE[b]]}`,d:`${n} pillar, bottom. ${k=='d'?SPOT.db:SPOT[k]}${k=='y'?` This is also your Korean zodiac animal.`:''}`});});
+ const lowEl=a.miss.length?a.miss[0]:a.low;
+ $('out').innerHTML=`
+ <div class="card sk" style="--c:${c}">
+  <div class="me">${msvg(me,yin,`${t.nick}, a ${yy} ${EL[me]} character`)}</div>
+  <div>
+   <span class="badge">${SR[p.ds]}-${BR[p.db]} day · 1 in 60 people</span>
+   <h3>You are ${t.nick}</h3>
+   <p class="who"><span class="hz">${S[p.ds]}</span> ${SR[p.ds]} · ${yy} ${EL[me]} (${EK[me]})</p>
+   <ul class="tags">${t.kw.map(k=>`<li>${k}</li>`).join('')}</ul>
+   <p>${t.core}</p>
+  </div>
+ </div>
+
+ <div class="sec">
+  <h2>Your chart, decoded</h2>
+  <p class="sub">This is your man-se-ryeok chart: the eight characters a Korean fortune teller would write down for you. Traditionally it reads right to left, from Year to Hour.</p>
+  <div class="pal">${col.map(([n,s,b],i)=>`<div class="pc${i==1?' you':''}" style="animation-delay:${.1+i*.12}s"><em>${n}</em>${s===null?'<div class="pz pz0">?</div><div class="empty">time<br>unknown</div><div class="empty">?</div>':`<img class="pz chr" src="${GZI(s,b)}" alt="${SR[s]}-${BR[b]}">`+gl(s,1)+gl(b,0)}</div>`).join('')}</div>
+  <p class="rl">Top row = heavenly stems (your outer energy) · bottom row = earthly branches (your inner energy, each one a zodiac animal)</p>
+  <div class="dec">${rows.map(r=>`<div class="dc sk${r.you?' you':''}"><span class="hz" style="background:${r.bg}">${r.h}</span><div><b>${r.t}</b><span>${r.d}</span></div></div>`).join('')}</div>
+ </div>
+
+ <div class="sec two">
+  <div>
+   <h2>Your five-element mix</h2>
+   <p class="sub">Count how many of your ${a.total} characters belong to each element.</p>
+   ${a.cnt.map((n,i)=>`<div class="stat"><span>${msvg(i,null)}</span><span>${EL[i]} <span class="hz">${EH[i]}</span></span><span class="tr"><i data-w="${n/a.total*100}" style="background:${EC[i]}"></i></span><output>${n}</output></div>`).join('')}
+   <p class="quip sk">${OVER[a.over]}${a.miss.length?'<br>'+a.miss.map(i=>MISS[i]).join('<br>'):''}</p>
+  </div>
+  <div>
+   <h2>Character stats</h2>
+   <p class="sub">Saju sorts your other characters by how they treat your Day Master: helping you, draining you, or bossing you around. These are called the ten gods.</p>
+   ${a.sc.map((v,i)=>`<div class="stat st2"><span>${GOD[i][0]}<small>${GOD[i][1]}</small></span><span class="tr"><i data-w="${v}" style="background:${i==a.top?'var(--acc)':'#c9b8d8'}"></i></span><output data-n="${v}">0</output></div>`).join('')}
+  </div>
+ </div>
+
+ <div class="sec">
+  <h2>The roast</h2>
+  <div class="roast sk">
+   <div class="mic"><svg viewBox="-6 -6 112 112" aria-hidden="true">${mascot(me,yin)}</svg>${dood('mic')}</div>
+   <div>${t.roast.map((r,i)=>`<p class="bub sk" style="animation-delay:${.15+i*.2}s">${r}</p>`).join('')}</div>
+  </div>
+  <div class="reads">
+   <article class="rd sk">${dood('heart')}<h3>In love</h3><p>${t.love}</p><div class="flag"><i style="background:#CFE7C6">green flag</i><span>${t.green}</span></div><div class="flag"><i style="background:#F6B9AE">red flag</i><span>${t.red}</span></div></article>
+   <article class="rd sk">${dood('bag')}<h3>At work</h3><p>${t.work}</p><p><b>Your stat superpower:</b> ${GOD[a.top][0]} (${a.sc[a.top]}). ${WEAP[a.top]}</p></article>
+   <article class="rd sk">${dood('coin')}<h3>With money</h3><p>${t.money}</p><p>${MON[a.over]}</p></article>
+   <article class="rd sk">${dood('bolt')}<h3>Secret power</h3><p>${t.power}</p><p>Most people won't notice it until they really need you.</p></article>
+   <article class="rd sk"><svg class="ic" viewBox="0 0 100 100" aria-hidden="true"><image href="${GZI(p.ds,p.db)}" width="100" height="100"/></svg><h3>Your inner animal: the ${ANI[p.db]}</h3><p>Your Day pillar's bottom character is <span class="hz">${B[p.db]}</span> (${BR[p.db]}), the ${ANI[p.db]}. ${ANT[p.db]}</p><p>Your year animal (the one people usually ask about) is the ${ANI[p.yb]}, but the day animal says more about the private you.</p></article>
+   <article class="rd sk">${dood('clover')}<h3>Your lucky fix</h3><p>${a.miss.length?`You have zero ${a.miss.map(i=>EL[i]).join(' and zero ')} in your chart.`:`Your weakest element is ${EL[lowEl]}.`} Saju says you balance yourself by borrowing it from the world.</p><p><b>Try this:</b> ${LUCK[lowEl]}.</p></article>
+  </div>
+ </div>
+
+ <div class="sec">
+  <h2>Your soulmate stem</h2>
+  <div class="match sk"><div class="me" style="background:${EC[se(mt)]}">${msvg(se(mt),mt%2,T[mt].nick)}</div><div><h3 style="font-size:22px">${SR[mt]} ${mt%2?'Yin':'Yang'} ${EL[se(mt)]}: ${T[mt].nick}</h3><p style="margin:6px 0 0"><span class="hz">${S[p.ds]}</span> + <span class="hz">${S[mt]}</span> is a classic “stem combo”: two characters that pull toward each other. Ask your crush for their birthday. For science.</p></div></div>
+ </div>
+
+ <div class="acts"><button type="button" id="sv">Save as image</button><button type="button" id="cp">Copy my result</button><button type="button" id="again">Try another birthday</button></div>
+ <p class="fine" id="cpm" role="status"></p>
+ <p class="fine">Just for fun. Season changes follow the real solar terms (like the start of spring around Feb 4, which is when the saju year begins), calculated astronomically to within a few minutes. If you were born right on one of those days, a full almanac could differ. Hour pillars use the clock time you enter.</p>`;
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{
+  document.querySelectorAll('.tr i').forEach(i=>i.style.width=i.dataset.w+'%');
+  document.querySelectorAll('output[data-n]').forEach(o=>{const n=+o.dataset.n;if(reduce){o.textContent=n;return}const t0=performance.now(),step=now=>{const k=Math.min(1,(now-t0)/1100);o.textContent=Math.round(n*(1-(1-k)**3));if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)});
+ }));
+ const txt=`My saju character: ${t.nick} (${SR[p.ds]} ${yy} ${EL[me]}, ${SR[p.ds]}-${BR[p.db]} day)\n${t.kw.join(' · ')}\nRoast: ${t.roast[0]}\nTop stat: ${GOD[a.top][0]} ${a.sc[a.top]}\nInner animal: ${ANI[p.db]}`;
+ $('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(txt);$('cpm').textContent='Copied! Paste it into your group chat.'}catch(e){$('cpm').textContent=txt}});
+ $('sv').addEventListener('click',()=>rmSave({name:'readle-me-saju-card.png',kicker:'My saju character',color:c,discs:['#FFFCF6',EC[BE[p.db]]],join:'+',svgs:[STI(p.ds),GZI(p.ds,p.db)],tag:`${SR[p.ds]}-${BR[p.db]} day · 1 in 60 people`,title:`You are ${t.nick}`,sub:t.kw.join(' · '),score:a.sc[a.top],scoreLabel:`Top stat: ${GOD[a.top][0]}`,quoteLabel:'The roast',quote:t.roast[0]}));
+ $('again').addEventListener('click',()=>{$('res').classList.remove('on');scrollTo({top:0,behavior:reduce?'auto':'smooth'});$('bm').focus()});
+}
+
+/* ---------- Korean version ---------- */
+const jong=w=>{const c=w.charCodeAt(w.length-1);return c>=0xAC00&&c<=0xD7A3&&(c-0xAC00)%28!==0};
+const ieyo=w=>w+(jong(w)?'이에요':'예요'),iga=w=>w+(jong(w)?'이':'가'),eunneun=w=>w+(jong(w)?'은':'는');
+const SKN=['갑목','을목','병화','정화','무토','기토','경금','신금','임수','계수'],SKR='갑을병정무기경신임계',BKR='자축인묘진사오미신유술해';
+const ELK=['나무','불','흙','쇠','물'],ANIK=['쥐','소','호랑이','토끼','용','뱀','말','양','원숭이','닭','개','돼지'];
+const PICK=['큰 나무','꽃과 덩굴','태양','촛불','큰 산','텃밭 흙','무쇠','보석','바다','봄비와 이슬'];
+const TK=[
+ {nick:'큰 나무',kw:['타고난 리더','고집쟁이','직진형','자존심 강함'],core:"한 방향으로만 자라요. 위로요. 남이 짠 계획을 따르느니 내가 판을 짜는 게 편하고, 속으로는 내가 주인공이라고 생각하죠. (솔직히 맞을 수도 있어요.)",roast:["'미안해' 한마디가 그렇게 어려워요? 사과할 바엔 숲을 통째로 다시 심을 사람이에요.","아무도 안 물어본 조언을 해 놓고, 안 들어주면 서운해하잖아요.","'굽혀야 안 부러진다'는 말 들어는 봤죠? 근데 그냥 부러지는 쪽이에요. 아주 요란하게."],love:"좋아하면 돌려 말하지 않고 직진해요. 밀당은 몰라요. 대신 무시당했다 싶으면 상대가 말을 끝내기도 전에 마음이 떠나요.",green:"의리 있고 든든해요. 내 전 애인이랑 대신 싸워 줄 사람이에요.",red:"말다툼을 토론 대회 결승전처럼 해요.",work:"판을 짜는 자리가 맞아요. 창업, 팀장, 주장처럼 큰 그림을 그리는 역할이요.",money:"잘나가 보이는 데 돈을 써요. 나무는 커 보여야 하니까요.",power:"다들 패닉일 때 이상하게 혼자 차분해져요."},
+ {nick:'덩굴꽃',kw:['유연함','끈질긴 생존력','눈치 백단','매력쟁이'],core:"여려 보이지만 절대 안 꺾여요. 바람이 불면 휘고 흔들리다가, 결국 원하던 자리에 가 있죠.",roast:["'괜찮아'라고 해 놓고 그 일을 7년은 기억해요.","남 비위 맞추는 게 습관이라, 이젠 그걸 맞춰 주는 사람까지 생길 판이에요.","타이밍 좋은 칭찬 몇 마디로 모임 세 군데에 자리 잡았죠?"],love:"다정하고 세심해서 같이 있으면 편한 사람이에요. 대신 기댈 데가 꼭 필요하고, 연락이 뜸해지면 금방 시들어요.",green:"내 커피 취향을 평생 기억해요.",red:"확인받고 싶어 해요. 매일요. 화분에 물 주듯 챙겨 주세요.",work:"사람을 잇는 일이 맞아요. 디자인, 영업, 서비스, 커뮤니티 운영 같은 거요.",money:"소소하게 자주 써요. '겨우 육천 원'이 마흔 번 모이면 얼마일까요?",power:"어디에 가도 누구보다 빨리 적응해요."},
+ {nick:'한여름 태양',kw:['열정','솔직함','분위기 메이커','리액션 부자'],core:"감정이 얼굴에 4K 화질로 다 보여요. 들어오는 순간 방 안 온도가 올라가요.",roast:["시작은 로켓처럼 하는데, 끝은 케이크에 꽂아 두고 잊어버린 초처럼 흐지부지돼요.","'목소리 좀 줄여'라는 말, 이번 주에만 몇 번 들었어요?","이번 주에도 처음 본 사람한테 TMI 대방출했죠?"],love:"첫눈에 반하면 온 동네에 소문내요. 뜨겁게 타오르는 만큼 식는 것도 빨라요.",green:"데이트를 매번 축제로 만들어요.",red:"진심으로 하는 러브바밍이에요.",work:"무대에 세워야 해요. 마케팅, 강의, 콘텐츠, 영업, 행사 쪽이요.",money:"재밌으면 일단 장바구니에 넣어요. 예산은 그냥 그날 기분이에요.",power:"죽은 단톡방도 메시지 하나로 살려 내요."},
+ {nick:'촛불',kw:['생각 많음','집중력','다정함','예민함'],core:"겉은 조용한데 속은 활활 타요. 한 사람이나 한 가지 일에 마음을 주면 끝까지 다 태워요.",roast:["새벽 3시에 2017년 대화를 다시 떠올리고 이불 차요.","완벽한 받아치기 멘트가 떠올랐어요. 네 시간 늦게요.","당신의 '나 화 안 났어'는 98% 확률로 거짓말이에요."],love:"한결같고 조용히 로맨틱해요. 말보다 행동으로 사랑하는데, 서운한 걸 쌓아 뒀다가 한 번에 터뜨려요.",green:"머리 자른 걸 매번 알아봐요.",red:"속으로 점수표를 매기고 있어요.",work:"깊게 파고드는 일이 맞아요. 연구, 글쓰기, 상담, 공예처럼 끈기가 필요한 일이요.",money:"돈을 잘 안 쓰는데, 쓸 땐 의미 있는 물건에 써요. 살짝 비싼 걸로요.",power:"남들이 다 놓친 작은 디테일을 혼자 잡아내요."},
+ {nick:'큰 산',kw:['든든함','믿음직함','보호 본능','고집'],core:"말은 적은데 존재감은 커요. 주변이 난리가 나도 산처럼 꿈쩍 안 하고 그 자리에 있어요.",roast:["안 움직이겠다고 마음먹으면 대륙이 먼저 움직일걸요.","카톡 답장 스타일: 'ㅇㅇ'.","2015년부터 같은 식당에서 같은 메뉴만 시켜요."],love:"시작은 느린데 한번 마음 주면 끝까지 가요. 감정은 깊은데, 그걸 말로 하는 능력은… 없어요.",green:"말 그대로 바위처럼 든든해요.",red:"감정 표현은 분기에 한 번이에요.",work:"운영, 부동산, 관리, 중재처럼 묵직하게 버텨 줄 사람이 필요한 자리요.",money:"저축왕이에요. 통장에 돈이 쌓이는데 폰은 절대 안 바꿔요.",power:"그 자리에 앉아 있기만 해도 싸움이 가라앉아요."},
+ {nick:'텃밭 흙',kw:['현실적','잘 챙김','꼼꼼함','겸손함'],core:"사람도 계획도 키워 내는 타입이에요. 화려하진 않은데, 손대는 건 다 조용히 단단하게 굴러가요.",roast:["다들 챙겨 주는데 정작 나한테 괜찮냐고 묻는 사람은 없죠. 물어봐도 말 안 하겠지만요.","친구 생일 파티 준비하면서 엑셀 표 만들었죠? 아무도 안 시켰는데.","'난 아무거나 괜찮아'라고 하지만, 사실 먹고 싶은 거 확실히 있잖아요."],love:"간식 챙기고 심부름 해 주고 사소한 것까지 기억하는 걸로 사랑을 표현해요. 다만 흙이 바싹 마를 때까지 퍼 주진 마세요.",green:"도시락 싸 주는 사람이에요.",red:"말없이 희생하고, 속으로 서운함을 쌓아요.",work:"기획, 인사, 교육, 재무처럼 사람과 숫자를 같이 다루는 일이요.",money:"할인 쿠폰 챔피언이에요. 아낀 돈은 결국 남한테 써요.",power:"작은 걸 꾸준함 하나로 크게 키워 내요."},
+ {nick:'무쇠',kw:['결단력','의리','직설','승부욕'],core:"아닌 건 아니라고 말해요. 결정은 빠르고 의리는 강철 같아서, 내 사람은 평생 지켜요.",roast:["팩트를 망치처럼 휘둘러 놓고, 상대가 상처받으면 진심으로 당황해요.","보드게임 하다가 분위기를 전쟁터로 만든 적 있죠?","눈치라는 앱, 깔아야지 해 놓고 아직도 안 깔았어요."],love:"밀당도 없고 헷갈리게 하는 것도 없어요. 무뚝뚝해 보여도 매일 행동으로 사랑을 증명해요.",green:"차도, 선반도, 인생도 고쳐 줘요.",red:"로맨스요? 캘린더 초대장을 보냈네요.",work:"엔지니어, 법조계, 스포츠, 현장 리더처럼 바로 결정해야 하는 일이요.",money:"살 때 제대로 하나 사서 15년 써요.",power:"세상이 꺾으려 할수록 더 단단해져요. 전형적인 대기만성형이에요."},
+ {nick:'보석',kw:['감각적','완벽주의','예리함','자존감'],core:"빛나는 법을 알고, 기준이 확실해요. '이 정도면 됐지'는 당신한테 모욕이에요.",roast:["살짝 거슬리는 말 한마디에 바로 흠집 나요. 괜찮은 척하지만 전혀 안 괜찮죠.","사진첩에 같은 옷 입고 찍은 사진이 400장이에요.","선물 색감이 미묘하게 달라서 교환한 적 있죠?"],love:"로맨틱한데 기준이 엄청 높아요. 나를 귀하게 대해 주는 사람한테만 문이 열려요.",green:"평범한 일상도 감각 있게 꾸며 줘요.",red:"성격보다 신발을 먼저 봐요.",work:"디자인, 패션, 뷰티, 금융, 분석처럼 정교함이 드러나는 일이요.",money:"적당한 거 열 개보다 완벽한 거 하나를 사요. 근데 그 하나가 열 개 값이에요.",power:"뭘 갖다 놔도 비싸 보이게 만들어요."},
+ {nick:'바다',kw:['스케일 큼','자유로운 영혼','지혜','느긋함'],core:"생각의 크기가 바다만 해요. 틀에 갇히는 걸 싫어하고, 뭐든 한 번은 해 봐야 직성이 풀려요.",roast:["계획은 우주급인데, 실행은 '언젠가' 폴더에 들어가 있어요.","단톡방에서 3주 잠수 타다가 아무 일 없었다는 듯 돌아와요.","취미는 열네 개, 끝낸 건 0개예요."],love:"내 자유를 존중해 주는 사람이 필요해요. 갇혔다 싶은 순간 파도처럼 빠져나가요.",green:"즉흥 여행을 기가 막히게 짜요.",red:"'우리 관계에 이름 붙이지 말자'는 말을 자주 해요.",work:"여행, 무역, IT, 전략처럼 크게 움직이는 판이요.",money:"돈이 밀물처럼 들어오고 썰물처럼 나가요.",power:"누구랑도 잘 어울리고, 어쩐지 다 아는 사이예요."},
+ {nick:'봄비',kw:['직감','섬세함','상상력','다정함'],core:"조용한데 다 느껴요. 분위기와 사람 마음을 육감처럼 읽어 내요.",roast:["남의 감정을 스펀지처럼 다 빨아들여 놓고, 왜 이렇게 피곤한지 모르겠대요.","최근에도 광고 보다가 울었죠?","그 커플 헤어질 거, 본인들보다 먼저 알았잖아요."],love:"말하기도 전에 상대 기분을 알아채요. 대신 확신이 들기 전까지는 불안해하기 쉬워요.",green:"내가 슬픈 걸 나보다 먼저 알아요.",red:"'응' 한 글자 답장을 서른 번 다시 읽어요.",work:"예술, 심리, 글쓰기, 콘텐츠처럼 감과 직관으로 하는 일이요.",money:"기분 따라 써요. 우울하면 향초, 기분 좋으면 향초 하나 더.",power:"짜증 날 만큼 잘 맞는 촉이 있어요."}
+];
+const ANTK=["기회를 잘 잡는 영리한 타입이에요. 남들이 냄새 맡기도 전에 치즈를 찾아내요.","지치지 않는 끈기형이에요. 느려도 결국 끝까지 남는 건 당신이에요.","용감하고 가만히 못 있어요. 도전 앞에서 심장이 뛰어요.","재빠르고 귀엽고 사교적이에요. 마음은 여린데 손절은 빨라요.","꿈도 크고 계획도 크고, 자존심도 살짝 커요.","전략가인데 속을 잘 안 보여요. 다음 수를 아무도 몰라요.","자유로운 영혼이에요. 가만히 있는 게 제일 괴로워요.","평화주의자예요. 드라마 알레르기가 있어요.","눈치 빠르고 배우는 속도도 빨라요. 타고난 장난꾸러기예요.","계획적이고 원칙이 확실해요. 일정 관리엔 살짝 잔소리꾼이에요.","평생 의리파예요. 한번 믿으면 끝까지 지켜요.","느긋하고 베풀 줄 알고, 이상하게 운이 좋아요."];
+const OVERK=["나무가 너무 많아요. 일을 열두 개 벌이고, '마무리' 빼고 모든 방향으로 자라요.","불이 너무 많아요. 에너지도 드라마도 넘치는데, 오후 4시면 배터리가 바닥나요.","흙이 너무 많아요. 믿음직한데, 계획 하나 바꾸는 게 산 옮기는 일이에요. 진짜 산이라서요.","쇠가 너무 많아요. 기준이 너무 날카로워서 본인도 베여요.","물이 너무 많아요. 생각은 많은데 결승선 없는 고민 마라톤 중이에요."];
+const MISSK=["나무가 없어요. 성장 마인드요? '그냥 여기 있을래' 마인드에 가까워요.","불이 없어요. 뭔가에 신나려면 커피 세 잔은 필요해요.","흙이 없어요. 붕 떠 있어요. 지금도 열쇠 어디 뒀는지 모르죠?","쇠가 없어요. '싫어'라고 말하기가 최종 보스예요.","물이 없어요. '여유'가 기본 설정에 없어요."];
+const LUCKK=["초록색 옷 입기, 식물 하나 키우기(이번엔 진짜 살리기), 아침 산책","빨간색 포인트 주기, 햇볕 많이 쬐기, 사람 많은 곳에 가기","베이지나 노란색 입기, 규칙적인 루틴 만들기, 텃밭이나 도자기 해 보기","흰색이나 은색 입기, 책상 정리하기, 금속 액세서리 하나 하기","남색이나 검은색 입기, 물 많이 마시기, 바다 여행 계획하기"];
+const MONK=["나무가 많아서 돈이 성장에 들어가요. 강의, 부업, 그리고 이번엔 꼭 살리겠다는 화분이요.","불이 많아서 새벽 1시 충동구매가 일상이에요. 장바구니 담기가 유산소 운동이에요.","흙이 많으면 안전한 데 걸어요. 적금, 부동산, 그리고 지루하지만 아주 건강한 통장이요.","쇠가 많으면 가계부를 칼같이 써요. 엑셀을 관리하는 엑셀이 따로 있을 정도예요.","물이 많으면 경험에 돈을 써요. 비행기표, 콘서트, 그리고 두고두고 얘기할 저녁 한 끼요."];
+const GODK=[['추진력','비겁: 자신감, 내 사람들'],['표현력','식상: 말, 창작, 자기 어필'],['돈 감각','재성: 거래, 현금, 현실 감각'],['자기 관리','관성: 규칙, 평판, 책임감'],['직감','인성: 배움, 촉']];
+const WEAPK=["주인공 에너지예요. 다들 포기할 때 혼자 계속 밀고 나가요.","입이 돈을 벌어요. 아이디어, 드립, 재능이 빠르게 결과로 바뀌어요.","기회 냄새를 맡고, 그걸 진짜 현금으로 바꿔요.","모든 상사가 꿈꾸는 동료예요. 시작한 건 끝내요.","배우는 속도가 말도 안 되게 빠르고, 촉이 거의 안 틀려요."];
+const SPOTK={y:"내 뿌리예요. 집안 분위기와 첫인상을 보여 줘요.",m:"사회 속의 나예요. 일, 야망, 부모님의 영향을 보여 줘요.",dt:"이게 바로 당신이에요. 일간이라고 부르고, 사주 풀이 전체의 중심이에요.",db:"연애 자리예요. 속마음과 내가 바라는 배우자를 보여 줘요.",h:"내면의 세계예요. 숨은 바람, 창의력, 그리고 노년을 보여 줘요."};
+const STEPSK=[['태어난 순간','태어난 연, 월, 일, 시. 그거면 돼요. 행성 같은 건 필요 없어요.'],['네 개의 기둥','네 가지가 각각 하나의 기둥이 돼요. 그래서 이름이 사주(四柱), 네 기둥이에요.'],['여덟 글자','기둥마다 글자가 두 개씩 있어요. 위는 천간, 아래는 지지. 4 × 2 = 8, 그래서 팔자예요.'],['다섯 가지 기운','글자마다 나무, 불, 흙, 쇠, 물 중 하나예요. 이 비율이 곧 내 성격이에요.'],['진짜 나 만나기','태어난 날 기둥(일주)의 윗글자가 바로 나, 일간이에요. 나머지는 전부 이 글자 입장에서 읽어요.']];
+const UC={
+ en:{sol:"Solar",lun:"Lunar",leap:"Leap month",eLen:(y,m,L)=>`Lunar month ${m} of ${y} only has ${L} days.`,eLeap:(y,m)=>`Lunar year ${y} has no leap month ${m}.`,h1:"What's your saju?",lead:document.getElementById('i-lead').innerHTML,lg1:'Birth date',lg2:'Birth time',unk:"I don't know my birth time",tzs:'Born outside Korea? Pick your birth time zone.',tzl:'Time zone where you were born',tza:'Korea time (KST, default)',go:'Read my saju!',note:'The date and time filled in are just an example. Everything is calculated right here in your browser and never saved.',cap:'Wood → Fire → Earth → Metal → Water → Wood<br>each element feeds the next one',howh:"New to saju? Here's the 30-second version",hows:'Think of it as a Korean cousin of astrology, but instead of planets it uses the calendar itself.',yy1b:'Yang = loud energy',yy1p:'Outward, bold, big-picture. A tree, the sun, a mountain, the ocean.',yy2b:'Yin = quiet energy',yy2p:'Inward, subtle, detail-loving. A vine, a candle, garden soil, rain.',am:'AM',pm:'PM',ph:{bm:'MM',bdd:'DD',by:'YYYY',th:'HH',tm:'MM'},ar:{bm:'Month',bdd:'Day',by:'Year',th:'Hour',tm:'Minute'},
+  el:['WOOD','FIRE','EARTH','METAL','WATER'],pj:'PALJA',c8:'8 characters',you:"that's you!",
+  eY:'Please enter a year between 1900 and 2099.',eM:'Month should be 1 to 12.',eD:n=>`That month only has ${n} days.`,eH:"Hour should be 1 to 12. Or tick “I don't know my birth time”.",eMin:'Minutes should be 0 to 59.',load:['Aligning heavenly stems…','Summoning earthly branches…','Weighing your five elements…','Sharpening the roasts…']},
+ ko:{sol:'양력',lun:'음력',leap:'윤달이에요',eLen:(y,m,L)=>`음력 ${y}년 ${m}월은 ${L}일까지밖에 없어요.`,eLeap:(y,m)=>`음력 ${y}년에는 윤${m}월이 없어요.`,h1:'내 사주, 한번 볼까요?',lead:'<b>사주</b>는 태어난 순간으로 나를 읽는 한국의 오래된 방법이에요. 생일을 넣으면 여덟 글자로 바꿔서, 내 안에 사는 캐릭터를 찾아 드려요. 매운맛 팩트 체크는 기본이에요.',lg1:'생년월일',lg2:'태어난 시간',unk:'태어난 시간을 몰라요',tzs:'한국이 아닌 곳에서 태어났나요?',tzl:'태어난 곳의 시간대',tza:'한국 시간 (기본)',go:'내 사주 보기!',note:'미리 채워 둔 날짜와 시간은 예시예요. 모든 계산은 이 브라우저 안에서만 하고, 어디에도 저장하지 않아요.',cap:'나무 → 불 → 흙 → 쇠 → 물 → 나무<br>각 기운이 다음 기운을 키워 줘요',howh:'사주가 처음이라면? 30초 요약',hows:'별자리의 한국 사촌쯤으로 생각하면 돼요. 다만 행성 대신 달력을 써요.',yy1b:'양 = 밖으로 뻗는 에너지',yy1p:'대담하고 시원시원하고 큰 그림을 봐요. 큰 나무, 태양, 산, 바다가 여기에 속해요.',yy2b:'음 = 안으로 모이는 에너지',yy2p:'섬세하고 꼼꼼하고 디테일에 강해요. 덩굴, 촛불, 텃밭 흙, 봄비가 여기에 속해요.',am:'오전',pm:'오후',ph:{bm:'월',bdd:'일',by:'연도',th:'시',tm:'분'},ar:{bm:'월',bdd:'일',by:'연도',th:'시',tm:'분'},
+  el:ELK,pj:'팔자',c8:'여덟 글자',you:'이게 나!',
+  eY:'연도는 1900~2099 사이로 입력해 주세요.',eM:'월은 1~12까지만 있어요.',eD:n=>`그 달은 ${n}일까지만 있어요.`,eH:"시는 1~12 사이로 입력해 주세요. 모르면 '태어난 시간을 몰라요'를 체크하세요.",eMin:'분은 0~59 사이로 입력해 주세요.',load:['천간 줄 세우는 중…','지지 불러오는 중…','오행 무게 다는 중…','매운맛 팩트 체크 준비 중…']}
+};
+let LANG='en';try{LANG=localStorage.getItem('saju-lang')||(/^ko/i.test(navigator.language)?'ko':'en')}catch(e){LANG=/^ko/i.test(navigator.language||'')?'ko':'en'}
+const LT='3k8bi,154q9,2aa7a,22o9o,tqni,1ni1u,3bvvc,u2i3,1ro68,3n15h,154q0,3m1st,1qm9c,1lu04,2wjmh,1nzfw,uf4y,1s42e,1tijt,49ihr,248xe,21usm,43s63,1ggfi,f7kz,3dslz,12d63,24r34,4m5cm,29v6w,21vvh,sy7j,1m3hg,2x4yh,1oyzw,12d5u,2adhz,14xm1,3iuhq,1newh,t1d2,1m6xm,1gylp,1s4rn,49jx5,1teln,1reow,45bbp,1ngh4,3ay1o,t2y7,1nzfo,3cbq2,24y7g,24n4y,4kjpz,22o16,45d7i,1nh9t,tzc6,1o61n,1ov1p,12bkz,2aae0,2aa7f,28aao,1ypxx,1nl7r,3bw0t,uf5b,1rrc4,3n1ay,154q5,1455t,3h9g6,1lu09,2wwf2,f19s,ufxh,1s49n,24r3i,248wz,48is8,21usr,43sf4,1m2pe,f8dj,3dspo,12d68,24r38,4m5i2,29v71,21vky,1m2ty,1m3hk,2x53y,1rs4x,12d5y,2b2vv,14xm6,10xsz,3auqf,t1d6,1m6n3,3byxh,j6lj,49kv0,1tels,1rep1,45bh5,1ngh8,t2xt,1m8d2,1nzfs,3dqhq,wpbl,24nxi,4kkm3,22o1a,1nggz,3azh4,tzca,1o5r3,3dq51,12bl4,2aaho,2aa7j,28aat,1yq1m,1ytrf,u2ht,1ov6e,1s3zd,3n1lq,154q9,1qm92,3h9jv,1lu0d,q882,u3iv,uhii,1s3z3,49i8l,248x4,4jrh9,21usv,1lvl0,386e1,f8do,w2e8,24r86,2add5,4m5nj,29v75,21vl2,1m2zf,1m3hp,r676,11ouv,12dyi,2b2n4,29vbp,10xt3,3ay1o,t1db,1m6n7,3bz2x,uf58,1ro69,3mu52,1rep5,45bmm,1nghd,t2xx,1nzq2,1o5rh,vtpf,1tfkn,24nxm,22o0w,45cyd,1yp0n,3b0f0,tzcf,1o5r8,3dwm1,12bl8,2aa75,4q6tz,zc4p,1yqzh,1z6eo,u2hy,1ovbu,1s3zh,154pv,3j8k8,1qm96,zcwv,37owk,q887'.split(',');
+function lun2sol(Y,m,d,leap){if(Y<1900||Y>2100)return{err:'range'};const v=parseInt(LT[Y-1900],36),ny=v&63,lm=(v>>6)&15,bits=v>>10,o=[];
+ for(let mm=1;mm<=12;mm++){o.push([mm,false]);if(mm==lm)o.push([mm,true])}
+ let days=0;for(let i=0;i<o.length;i++){const L=(bits>>i)&1?30:29;if(o[i][0]==m&&o[i][1]==!!leap){if(d<1||d>L)return{err:'len',L};const D=new Date(Date.UTC(Y,0,1)+(ny+days+d-1)*864e5);return{y:D.getUTCFullYear(),m:D.getUTCMonth()+1,d:D.getUTCDate()}}days+=L}
+ return{err:'leap'}}
+const UL=()=>UC[LANG];
+let LAST=null;
+function render(p,a){LAST=[p,a];(LANG=='ko'?renderKO:renderEN)(p,a)}
+function drawSteps(){const u=UL();$('steps').innerHTML=STEPS.map(([h,pp,svg],i)=>{const k=LANG=='ko'?STEPSK[i]:[h,pp];return`<div class="step sk" style="animation-delay:${i*.08}s"><svg viewBox="0 0 200 110" aria-hidden="true">${svg.replace("that's you!",u.you)}</svg><h3>${k[0]}</h3><p>${k[1]}</p></div>`}).join('')}
+const W8={tp:[...document.querySelectorAll('#wheel textPath')],tx:[...document.querySelectorAll('#wheel text')]};
+const W8pj=W8.tx.find(t=>t.textContent=='PALJA'),W8c8=W8.tx.find(t=>t.textContent=='8 characters');
+function applyLang(){
+ const u=UL();document.documentElement.lang=LANG;
+ ['h1','lead','lg1','lg2','unk','tzs','tzl','go','note','cap','howh','hows','yy1b','yy1p','yy2b','yy2p'].forEach(k=>{const e=$('i-'+k)||(k=='go'?$('go'):null);if(e)e.innerHTML=u[k]});
+ document.querySelector('label[for=am]').textContent=u.am;document.querySelector('label[for=pm]').textContent=u.pm;
+ for(const k in u.ph){$(k).placeholder=u.ph[k];$(k).setAttribute('aria-label',u.ar[k])}
+ $('tz').options[0].textContent=u.tza;
+ ['sol','lun','leap'].forEach(k=>{const e=$('i-'+k);if(e)e.textContent=u[k]});
+ W8.tp.forEach((t,i)=>t.textContent=u.el[i]);if(W8pj)W8pj.textContent=u.pj;if(W8c8)W8c8.textContent=u.c8;
+ drawSteps();
+ $('len').setAttribute('aria-pressed',LANG=='en');$('lko').setAttribute('aria-pressed',LANG=='ko');
+ $('err').textContent='';
+ if(LAST)render(LAST[0],LAST[1]);
+}
+$('len').addEventListener('click',()=>{LANG='en';try{localStorage.setItem('saju-lang','en')}catch(e){}applyLang()});
+$('lko').addEventListener('click',()=>{LANG='ko';try{localStorage.setItem('saju-lang','ko')}catch(e){}applyLang()});
+
+function renderKO(p,a){
+ const t=TK[p.ds],me=se(p.ds),yin=p.ds%2,c=EC[me],mt=(p.ds+5)%10,yy=yin?'음':'양';
+ const ilju=SKR[p.ds]+BKR[p.db];
+ const col=[['시주',p.hs,p.hb,'h'],['일주',p.ds,p.db,'d'],['월주',p.ms,p.mb,'m'],['연주',p.ys,p.yb,'y']];
+ const gl=(i,stem)=>`<div class="gl sk" style="background:${stem?EC[se(i)]:EC[BE[i]]}"><b class="hz">${stem?S[i]:B[i]}</b><small>${stem?SKR[i]:BKR[i]}</small></div>`;
+ const rows=[];
+ [['y','연주'],['m','월주'],['d','일주'],['h','시주']].forEach(([k,n])=>{const s=k=='y'?p.ys:k=='m'?p.ms:k=='d'?p.ds:p.hs,b=k=='y'?p.yb:k=='m'?p.mb:k=='d'?p.db:p.hb;if(s===null)return;
+  rows.push({h:S[s],bg:EC[se(s)],t:`${SKN[s]} · ${s%2?'음':'양'}의 ${ELK[se(s)]}`,d:`${n}의 윗글자로, ${PICK[s]+(jong(PICK[s])?'을':'를')} 닮았어요. ${k=='d'?SPOTK.dt:SPOTK[k]}`,you:k=='d'});
+  rows.push({h:B[b],bg:EC[BE[b]],t:`${BKR[b]} · ${ANIK[b]} · ${ELK[BE[b]]}`,d:`${n}의 아랫글자예요. ${k=='d'?SPOTK.db:SPOTK[k]}${k=='y'?' 흔히 말하는 내 띠도 이 글자예요.':''}`});});
+ const lowEl=a.miss.length?a.miss[0]:a.low;
+ const missTxt=a.miss.length>1?`내 사주엔 ${a.miss.map(i=>ELK[i]+'도').join(', ')} 하나도 없어요.`:a.miss.length?`내 사주엔 ${iga(ELK[a.miss[0]])} 하나도 없어요.`:`가장 약한 기운은 ${ieyo(ELK[lowEl])}.`;
+ $('out').innerHTML=`
+ <div class="card sk" style="--c:${c}">
+  <div class="me">${msvg(me,yin,`${t.nick}, ${yy}의 ${ELK[me]} 캐릭터`)}</div>
+  <div>
+   <span class="badge">${ilju}일주 · 60명 중 1명</span>
+   <h3>당신은 ${ieyo(t.nick)}</h3>
+   <p class="who"><span class="hz">${S[p.ds]}</span> ${SKN[p.ds]} · ${yy}의 ${ELK[me]}</p>
+   <ul class="tags">${t.kw.map(k=>`<li>${k}</li>`).join('')}</ul>
+   <p>${t.core}</p>
+  </div>
+ </div>
+
+ <div class="sec">
+  <h2>내 사주 풀이</h2>
+  <p class="sub">이게 당신의 만세력이에요. 사주를 볼 때 제일 먼저 적는 여덟 글자죠. 원래는 오른쪽에서 왼쪽으로, 연주부터 시주 순서로 읽어요.</p>
+  <div class="pal">${col.map(([n,s,b],i)=>`<div class="pc${i==1?' you':''}" style="animation-delay:${.1+i*.12}s"><em>${n}</em>${s===null?'<div class="pz pz0">?</div><div class="empty">시간<br>모름</div><div class="empty">?</div>':`<img class="pz chr" src="${GZI(s,b)}" alt="${SKR[s]}${BKR[b]}">`+gl(s,1)+gl(b,0)}</div>`).join('')}</div>
+  <p class="rl">윗줄은 천간(겉으로 드러나는 기운), 아랫줄은 지지(속에 숨은 기운)예요. 지지 글자마다 띠 동물이 하나씩 있어요.</p>
+  <div class="dec">${rows.map(r=>`<div class="dc sk${r.you?' you':''}"><span class="hz" style="background:${r.bg}">${r.h}</span><div><b>${r.t}</b><span>${r.d}</span></div></div>`).join('')}</div>
+ </div>
+
+ <div class="sec two">
+  <div>
+   <h2>내 오행 비율</h2>
+   <p class="sub">글자 ${a.total}개 중 몇 개가 어떤 기운인지 세어 봤어요.</p>
+   ${a.cnt.map((n,i)=>`<div class="stat"><span>${msvg(i,null)}</span><span>${ELK[i]} <span class="hz">${EH[i]}</span></span><span class="tr"><i data-w="${n/a.total*100}" style="background:${EC[i]}"></i></span><output>${n}</output></div>`).join('')}
+   <p class="quip sk">${OVERK[a.over]}${a.miss.length?'<br>'+a.miss.map(i=>MISSK[i]).join('<br>'):''}</p>
+  </div>
+  <div>
+   <h2>캐릭터 스탯</h2>
+   <p class="sub">나머지 글자들이 일간인 나를 어떻게 대하는지로 나눠요. 도와주는지, 기운을 빼는지, 휘어잡는지요. 이걸 십성이라고 해요.</p>
+   ${a.sc.map((v,i)=>`<div class="stat st2"><span>${GODK[i][0]}<small>${GODK[i][1]}</small></span><span class="tr"><i data-w="${v}" style="background:${i==a.top?'var(--acc)':'#c9b8d8'}"></i></span><output data-n="${v}">0</output></div>`).join('')}
+  </div>
+ </div>
+
+ <div class="sec">
+  <h2>살짝 매운맛 팩트 체크!</h2>
+  <div class="roast sk">
+   <div class="mic"><svg viewBox="-6 -6 112 112" aria-hidden="true">${mascot(me,yin)}</svg>${dood('mic')}</div>
+   <div>${t.roast.map((r,i)=>`<p class="bub sk" style="animation-delay:${.15+i*.2}s">${r}</p>`).join('')}</div>
+  </div>
+  <div class="reads">
+   <article class="rd sk">${dood('heart')}<h3>연애할 때</h3><p>${t.love}</p><div class="flag"><i style="background:#CFE7C6">그린 플래그</i><span>${t.green}</span></div><div class="flag"><i style="background:#F6B9AE">레드 플래그</i><span>${t.red}</span></div></article>
+   <article class="rd sk">${dood('bag')}<h3>일할 때</h3><p>${t.work}</p><p><b>내 최고 스탯:</b> ${GODK[a.top][0]} (${a.sc[a.top]}). ${WEAPK[a.top]}</p></article>
+   <article class="rd sk">${dood('coin')}<h3>돈 쓸 때</h3><p>${t.money}</p><p>${MONK[a.over]}</p></article>
+   <article class="rd sk">${dood('bolt')}<h3>숨은 능력</h3><p>${t.power}</p><p>막상 필요해지기 전까지는 아무도 몰라요.</p></article>
+   <article class="rd sk"><svg class="ic" viewBox="0 0 100 100" aria-hidden="true"><image href="${GZI(p.ds,p.db)}" width="100" height="100"/></svg><h3>내 일주 동물: ${ANIK[p.db]}</h3><p>일주의 아랫글자 <span class="hz">${B[p.db]}</span>(${BKR[p.db]})${jong(BKR[p.db])?'은':'는'} ${ieyo(ANIK[p.db])}. ${ANTK[p.db]}</p><p>보통 띠라고 하면 태어난 해의 동물(${ANIK[p.yb]})을 말하지만, 진짜 속마음은 일주 동물이 더 잘 보여 줘요.</p></article>
+   <article class="rd sk">${dood('clover')}<h3>행운 처방</h3><p>${missTxt} 사주에서는 부족한 기운을 바깥에서 빌려 와서 균형을 맞춘다고 해요.</p><p><b>이렇게 해 보세요:</b> ${LUCKK[lowEl]}.</p></article>
+  </div>
+ </div>
+
+ <div class="sec">
+  <h2>운명의 짝 천간</h2>
+  <div class="match sk"><div class="me" style="background:${EC[se(mt)]}">${msvg(se(mt),mt%2,TK[mt].nick)}</div><div><h3 style="font-size:22px">${SKN[mt]} · ${mt%2?'음':'양'}의 ${ELK[se(mt)]}: ${TK[mt].nick}</h3><p style="margin:6px 0 0"><span class="hz">${S[p.ds]}</span> + <span class="hz">${S[mt]}</span>, 서로 끌어당기는 ‘천간합’ 조합이에요. 썸 타는 사람한테 생일 한번 물어보세요. 순전히 과학적인 목적으로요.</p></div></div>
+ </div>
+
+ <div class="acts"><button type="button" id="sv">이미지로 저장</button><button type="button" id="cp">결과 복사하기</button><button type="button" id="again">다른 생일로 보기</button></div>
+ <p class="fine" id="cpm" role="status"></p>
+ <p class="fine">재미로 보는 콘텐츠예요. 계절이 바뀌는 기준은 실제 절기(사주의 한 해가 시작되는 입춘, 2월 4일경 등)를 천문 계산으로 몇 분 단위까지 맞췄어요. 절기 당일에 태어났다면 만세력에 따라 결과가 다를 수 있어요. 시주는 입력한 시각을 기준으로 해요.</p>`;
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{
+  document.querySelectorAll('.tr i').forEach(i=>i.style.width=i.dataset.w+'%');
+  document.querySelectorAll('output[data-n]').forEach(o=>{const n=+o.dataset.n;if(reduce){o.textContent=n;return}const t0=performance.now(),step=now=>{const k=Math.min(1,(now-t0)/1100);o.textContent=Math.round(n*(1-(1-k)**3));if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)});
+ }));
+ const txt=`내 사주 캐릭터: ${t.nick} (${SKN[p.ds]}, ${ilju}일주)\n${t.kw.join(' · ')}\n팩트 체크: ${t.roast[0]}\n최고 스탯: ${GODK[a.top][0]} ${a.sc[a.top]}\n일주 동물: ${ANIK[p.db]}`;
+ $('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(txt);$('cpm').textContent='복사했어요! 단톡방에 공유해 보세요.'}catch(e){$('cpm').textContent=txt}});
+ $('sv').addEventListener('click',()=>rmSave({name:'readle-me-saju-card.png',kicker:'내 사주 캐릭터',color:c,discs:['#FFFCF6',EC[BE[p.db]]],join:'+',svgs:[STI(p.ds),GZI(p.ds,p.db)],tag:`${ilju}일주 · 60명 중 1명`,title:`당신은 ${ieyo(t.nick)}`,sub:t.kw.join(' · '),score:a.sc[a.top],scoreLabel:`최고 스탯: ${GODK[a.top][0]}`,quoteLabel:'살짝 매운맛 팩트 체크!',quote:t.roast[0]}));
+ $('again').addEventListener('click',()=>{LAST=null;$('res').classList.remove('on');scrollTo({top:0,behavior:reduce?'auto':'smooth'});$('by').focus()});
+}
+applyLang();
+
+['csol','clun','leap'].forEach(i=>$(i).addEventListener('change',()=>{$('leapw').hidden=!$('clun').checked;$('err').textContent=''}));
+$('f').addEventListener('submit',e=>{
+ e.preventDefault();
+ const n=id=>+$(id).value,err=t=>{$('err').textContent=t};
+ let y=n('by'),m=n('bm'),d=n('bdd');
+ if(!$('by').value||y<1900||y>2099)return err(UL().eY);
+ if(m<1||m>12)return err(UL().eM);
+ if($('clun').checked){if(d<1||d>30)return err(UL().eD(30));const r=lun2sol(y,m,d,$('leap').checked);if(r.err=='len')return err(UL().eLen(y,m,r.L));if(r.err)return err(UL().eLeap(y,m));({y,m,d}=r)}
+ else if(d<1||d>new Date(Date.UTC(y,m,0)).getUTCDate())return err(UL().eD(new Date(Date.UTC(y,m,0)).getUTCDate()));
+ const known=!$('unk').checked;let hh=12,mm=0;
+ if(known){const h=n('th');mm=$('tm').value?n('tm'):0;
+  if(!$('th').value||h<1||h>12)return err(UL().eH);
+  if(mm>59)return err(UL().eMin);
+  hh=h%12+($('pm').checked?12:0);}
+ err('');
+ const z=$('tz').value;
+ const utc=z==='auto'?KTZ(y,m,d,hh,mm):Date.UTC(y,m-1,d,hh,mm)-(+z)*36e5;
+ const p=saju(y,m,d,hh,mm,known,utc),a=analyze(p);
+ $('res').classList.add('on');$('out').innerHTML='';$('load').classList.add('on');
+ $('res').scrollIntoView({behavior:reduce?'auto':'smooth'});
+ const msgs=UL().load;
+ let i=0;const tick=()=>{if(i<msgs.length){$('lmsg').textContent=msgs[i];$('lsv').innerHTML=mascot(i%5,null);$('lbar').style.width=((i+1)/msgs.length*100)+'%';i++;setTimeout(tick,reduce?0:500)}else{$('load').classList.remove('on');$('lbar').style.width='0';render(p,a)}};
+ tick();
+});
+}
+</script>
+<footer class="rmf"><a class="logo" href="/" aria-label="readle me. home"><span class="lgo" aria-hidden="true"></span></a><nav aria-label="Footer"><a href="/en/learn/" data-ko-href="/learn/" data-en="Saju 101" data-ko="사주 기초">Saju 101</a><a href="/about/" data-en="About" data-ko="소개">About</a><a href="/privacy/" data-en="Privacy" data-ko="개인정보처리방침">Privacy</a></nav><p data-en="No account needed. Your birthday is read only inside your browser and never saved." data-ko="가입 없이 쓸 수 있어요. 생일은 내 기기에서만 계산하고, 저장하지 않아요.">No account needed. Your birthday is read only inside your browser and never saved.</p></footer>
+<script>(function(){var d=document.documentElement,h=document.querySelector('.rmh'),b=document.getElementById('rmmb');if(b){b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o)});document.addEventListener('keydown',function(e){if(e.key=='Escape'&&h.classList.contains('open')){h.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus()}});document.querySelectorAll('.rmn a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('open');b.setAttribute('aria-expanded','false')})})}function ft(){var ko=/^ko/.test(d.lang);document.querySelectorAll('.rmf [data-en]').forEach(function(e){e.textContent=ko?e.dataset.ko:e.dataset.en;if(e.dataset.koHref)e.setAttribute('href',ko?e.dataset.koHref:'/en/learn/')})}ft();new MutationObserver(ft).observe(d,{attributes:true,attributeFilter:['lang']})})()</script><script>(function(){var d=document.documentElement;
+var L={en:{m:'Month',d:'Day',y:'Year',q:'What do solar, lunar and leap month mean?',x:'Close',t:'Solar, lunar & leap month',
+ i:[['Solar','The regular calendar on your phone. Most birthdays are solar, so pick this if you are not sure.'],['Lunar','The traditional calendar that follows the moon. Pick this if your family celebrates your birthday on a lunar date.'],['Leap month','Every 2–3 years the lunar calendar repeats a month to stay in step with the seasons. Tick this only if you were born in that extra month. Not sure? Leave it off.']],
+ n:'Whichever you choose, we convert it to the solar date and read your chart the same way.'},
+ ko:{m:'월',d:'일',y:'연도',q:'양력, 음력, 윤달이 뭐예요?',x:'닫기',t:'양력 · 음력 · 윤달이 뭐예요?',
+ i:[['양력','평소에 쓰는 달력이에요. 대부분의 생일은 양력이라, 잘 모르겠으면 양력을 고르면 돼요.'],['음력','달의 모양을 기준으로 한 전통 달력이에요. 집에서 음력으로 생일을 챙긴다면 음력을 골라 주세요.'],['윤달','음력은 계절과 날짜가 어긋나지 않게 2~3년에 한 번 같은 달을 한 번 더 넣어요. 그렇게 더 들어간 달에 태어났을 때만 체크하세요. 잘 모르겠으면 체크하지 않아도 돼요.']],
+ n:'어떤 달력을 고르든 양력 날짜로 바꿔서 똑같이 사주를 풀어요.'}};
+function T(){return /^ko/.test(d.lang)?L.ko:L.en}
+function kind(i){var c=i.className||'',id=i.id||'',p=(i.placeholder||'').toUpperCase();if(/\byr\b/.test(c)||/y$/.test(id)&&i.maxLength==4)return'y';if(/^(bdd|fd)$|d$/.test(id)&&!/mi$/.test(id)||p=='DD'||p=='일')return'd';return'm'}
+function place(s){var t=T();s.querySelectorAll('.dh').forEach(function(e){e.remove()});s.querySelectorAll(':scope>input').forEach(function(i){var e=document.createElement('span');e.className='dh';e.setAttribute('aria-hidden','true');e.textContent=t[kind(i)];e.style.left=i.offsetLeft+'px';e.style.width=i.offsetWidth+'px';s.appendChild(e)})}
+var ro=window.ResizeObserver?new ResizeObserver(function(es){es.forEach(function(e){place(e.target)})}):null;
+function scan(){document.querySelectorAll('.seg').forEach(function(s){if(!s.querySelector(':scope>input.yr')||s.classList.contains('hasdh'))return;s.classList.add('hasdh');place(s);if(ro)ro.observe(s)});
+ document.querySelectorAll('.calrow').forEach(function(c){if(c.querySelector('.qhelp'))return;var b=document.createElement('button');b.type='button';b.className='qhelp';b.textContent='?';b.setAttribute('aria-label',T().q);b.setAttribute('aria-haspopup','dialog');var g=c.querySelector('.cal');if(g)g.after(b);else c.appendChild(b)})}
+var ov,last;function open(){var t=T();if(!ov){ov=document.createElement('div');ov.className='qov';ov.hidden=true;ov.addEventListener('click',function(e){if(e.target==ov||e.target.closest('.qov-x'))close()});document.body.appendChild(ov)}
+ ov.innerHTML='<div class="qov-in" role="dialog" aria-modal="true" aria-labelledby="qovt"><button type="button" class="qov-x" aria-label="'+t.x+'">✕</button><h3 id="qovt">'+t.t+'</h3><dl>'+t.i.map(function(r){return'<dt>'+r[0]+'</dt><dd>'+r[1]+'</dd>'}).join('')+'</dl><p>'+t.n+'</p></div>';ov.hidden=false;ov.querySelector('.qov-x').focus()}
+function close(){if(ov)ov.hidden=true;if(last)last.focus()}
+document.addEventListener('click',function(e){var b=e.target.closest('.qhelp');if(b){e.preventDefault();last=b;open()}});
+document.addEventListener('keydown',function(e){if(e.key=='Escape'&&ov&&!ov.hidden)close()});
+function relang(){document.querySelectorAll('.seg.hasdh').forEach(place);document.querySelectorAll('.qhelp').forEach(function(b){b.setAttribute('aria-label',T().q)})}
+new MutationObserver(function(){scan()}).observe(document.body,{childList:true,subtree:true});
+new MutationObserver(function(){requestAnimationFrame(relang)}).observe(d,{attributes:true,attributeFilter:['lang']});
+if(document.readyState=='loading')document.addEventListener('DOMContentLoaded',scan);else scan();
+window.addEventListener('load',function(){document.querySelectorAll('.seg.hasdh').forEach(place)});
+})()</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+<script>
+const LOGO=getComputedStyle(document.documentElement).getPropertyValue('--lgo').replace(/^.*base64,|\).*$/g,'').trim();
+window.rmSave=async function(o){
+ const W=1080,H0=1350,LK=(o.lucky||[]).length,H=(LK||o.note)?2400:H0,P='#30263A',M='#FFFCF6',MU='#6E6478',FD='Fredoka, Nunito, "Noto Sans KR", sans-serif',NU='Nunito, "Noto Sans KR", sans-serif';
+ const ko=/^ko/.test(document.documentElement.lang);
+ const L=ko?{h:'이미지로 저장',s:'저장 · 공유하기',d:'다운로드',hint:'휴대폰에서는 이미지를 길게 눌러서 사진첩에 저장할 수도 있어요.',x:'닫기',foot:'나도 읽어 보기 · readle-me.com'}
+          :{h:'Save as image',s:'Save · Share',d:'Download',hint:'On your phone, you can also press and hold the image to save it to your photos.',x:'Close',foot:'Get your own read · readle-me.com'};
+ try{await Promise.all(['700 70px Fredoka','800 30px Nunito','700 30px "Noto Sans KR"','900 30px "Noto Sans KR"'].map(f=>document.fonts.load(f)))}catch(e){}
+ const c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
+ const txt=h=>{const d=document.createElement('div');d.innerHTML=h||'';return d.textContent.replace(/\s+/g,' ').trim()};
+ const rr=(X,Y,w,h,r)=>{x.beginPath();if(x.roundRect)x.roundRect(X,Y,w,h,r);else x.rect(X,Y,w,h)};
+ const cut=(a,k)=>{if(a.length<=k)return a;const r=a.slice(0,k);r[k-1]=r[k-1].replace(/\s*\S?$/,'')+'…';return r};
+ const wrap=(s,max)=>{const out=[];let line='';for(const w of s.split(' ')){const t=line?line+' '+w:w;if(!line||x.measureText(t).width<=max)line=t;else{out.push(line);line=w}}if(line)out.push(line);
+   return out.flatMap(l=>{if(x.measureText(l).width<=max)return[l];const r=[];let b='';for(const ch of l){if(x.measureText(b+ch).width>max){r.push(b);b=ch}else b+=ch}r.push(b);return r})};
+ const load=s=>new Promise(r=>{if(!/^\s*</.test(s)){const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=s;return}let v=s.replace(/var\(--(shd|ink|plum)\)/g,P).replace(/var\(--(bg|milk|card)\)/g,M).replace(/var\(--[\w-]+\)/g,'#FCEDB6');
+   if(!/xmlns=/.test(v))v=v.replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"');
+   v=v.replace(/<svg([^>]*)>/,(m,a)=>'<svg'+a.replace(/\s(width|height)="[^"]*"/g,'')+' width="600" height="600"><style>.spk{fill:'+P+'}.hz{font-family:sans-serif;font-weight:900}</style>');
+   const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(v)});
+ const spk=(cx,cy,s)=>{x.save();x.translate(cx,cy);x.scale(s,s);x.beginPath();x.moveTo(0,-13);x.bezierCurveTo(1.6,-4,4,-1.6,13,0);x.bezierCurveTo(4,1.6,1.6,4,0,13);x.bezierCurveTo(-1.6,4,-4,1.6,-13,0);x.bezierCurveTo(-4,-1.6,-1.6,-4,0,-13);x.fillStyle=P;x.fill();x.restore()};
+ x.fillStyle=M;x.fillRect(0,0,W,H);
+ x.textBaseline='alphabetic';x.fillStyle=P;
+ const lg=await new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src='data:image/png;base64,'+LOGO});
+ if(lg){const lh=60,lw=lg.width*lh/lg.height,t=document.createElement('canvas');t.width=lw*2;t.height=lh*2;const tx=t.getContext('2d');tx.drawImage(lg,0,0,t.width,t.height);tx.globalCompositeOperation='source-in';tx.fillStyle=P;tx.fillRect(0,0,t.width,t.height);x.drawImage(t,80,76,lw,lh)}else{x.font='700 54px '+FD;x.fillText('readle me.',80,128)}
+ if(o.kicker){x.font='800 28px '+NU;x.textAlign='right';x.fillText(txt(o.kicker),W-80,120);x.textAlign='left'}
+ const ay=168,ah=480;x.fillStyle=o.color||'#FCEDB6';rr(80,ay,W-160,ah,44);x.fill();x.lineWidth=5;x.stroke();
+ spk(152,ay+76,2.3);spk(W-150,ay+ah-74,1.9);spk(W-196,ay+70,1.2);spk(196,ay+ah-60,1);
+ const ims=await Promise.all((o.svgs||[]).map(load)),n=ims.length,sz=n>1?290:360,gap=n>1?150:0;let sx=(W-(n*sz+(n-1)*gap))/2;
+ ims.forEach((im,i)=>{const X=sx+i*(sz+gap),Y=ay+(ah-sz)/2;if(o.discs){x.fillStyle=o.discs[i]||M;x.beginPath();x.arc(X+sz/2,Y+sz/2,sz/2,0,Math.PI*2);x.fill();x.lineWidth=5;x.stroke()}if(im)x.drawImage(im,X+sz*.08,Y+sz*.08,sz*.84,sz*.84)});
+ if(n>1&&o.join){x.fillStyle=P;x.font='700 76px '+FD;x.textAlign='center';x.fillText(o.join,W/2,ay+ah/2+26);x.textAlign='left'}
+ let y=ay+ah+66;const hasS=o.score!=null,tmax=W-160-(hasS?250:0);
+ if(o.tag){x.font='800 27px '+NU;const t=txt(o.tag);let tw=Math.min(x.measureText(t).width,tmax-44);rr(80,y-38,tw+44,52,26);x.fillStyle=P;x.fill();x.fillStyle=M;x.fillText(t,102,y-3,tmax-44);y+=74}
+ if(hasS){const cx=W-80-108,cy=ay+ah+150;x.fillStyle='#FCEDB6';x.beginPath();x.arc(cx,cy,104,0,Math.PI*2);x.fill();x.strokeStyle=P;x.lineWidth=5;x.stroke();
+   x.fillStyle=P;x.textAlign='center';x.font='700 96px '+FD;x.fillText(String(o.score),cx,cy+20);x.font='800 22px '+NU;wrap(txt(o.scoreLabel||''),170).slice(0,2).forEach((l,i)=>x.fillText(l,cx,cy+54+i*26));x.textAlign='left'}
+ x.fillStyle=P;x.font='700 66px '+FD;const tl=cut(wrap(txt(o.title),tmax),3);tl.forEach((l,i)=>x.fillText(l,80,y+i*74));y+=tl.length*74-8;
+ if(o.sub){x.font='700 31px '+NU;x.fillStyle=MU;cut(wrap(txt(o.sub),tmax),2).forEach(l=>{y+=44;x.fillText(l,80,y)})}
+ y=Math.max(y,hasS?ay+ah+262:0)+40;
+ if(o.quote){x.font='700 32px '+NU;const room=H0-140-y-86,ql=cut(wrap(txt(o.quote),W-160-72),Math.max(1,Math.floor(room/46)));const bh=86+ql.length*46;
+   rr(80,y,W-160,bh,34);x.fillStyle='#FCF1CB';x.fill();x.strokeStyle=P;x.lineWidth=4;x.stroke();
+   x.fillStyle=P;x.font='800 24px '+NU;x.fillText(txt(o.quoteLabel||'').toUpperCase(),116,y+50);x.font='700 32px '+NU;ql.forEach((l,i)=>x.fillText(l,116,y+98+i*46));y+=bh}
+ let FH=H0;
+ if(o.note){y+=28;x.font='700 32px '+NU;const nl=cut(wrap(txt(o.note),W-160-72),5),nh=86+nl.length*46;
+   rr(80,y,W-160,nh,34);x.fillStyle='#DCEFD6';x.fill();x.strokeStyle=P;x.lineWidth=4;x.stroke();
+   x.fillStyle=P;x.font='800 24px '+NU;x.fillText(txt(o.noteLabel||'').toUpperCase(),116,y+50);x.font='700 32px '+NU;nl.forEach((l,i)=>x.fillText(l,116,y+98+i*46));y+=nh;FH=Math.max(H0,y+150)}
+ if(LK){y+=58;x.fillStyle=P;x.font='800 26px '+NU;x.fillText(txt(o.luckyLabel||'Lucky charms').toUpperCase(),84,y);y+=26;
+   const cw=(W-160-2*20)/3;let rowY=y;
+   for(let r=0;r<Math.ceil(LK/3);r++){const items=o.lucky.slice(r*3,r*3+3);const fit=s=>{for(const z of [30,27,24]){x.font='800 '+z+'px '+NU;const l=wrap(txt(s),cw-36);if(l.length<=3||z==24)return{z,l}}};
+     const fits=items.map(it=>fit(it[1])),lines=fits.map(f=>f.l);const ch=78+Math.max(...fits.map(f=>f.l.length*Math.round(f.z*1.27)));
+     items.forEach((it,i)=>{const X=80+i*(cw+20);rr(X,rowY,cw,ch,26);x.fillStyle='#FFFFFF';x.fill();x.strokeStyle=P;x.lineWidth=4;x.stroke();
+       x.fillStyle=MU;x.font='800 21px '+NU;x.textAlign='center';x.fillText(txt(it[0]).toUpperCase(),X+cw/2,rowY+42);
+       x.fillStyle=P;const fz=fits[i].z,lh=Math.round(fz*1.27);x.font='800 '+fz+'px '+NU;let ls=lines[i];
+       if(r==0&&i==0&&o.luckySwatch){const tw=x.measureText(ls[0]).width,sx2=X+cw/2-(tw+40)/2;x.beginPath();x.arc(sx2+14,rowY+84,14,0,Math.PI*2);x.fillStyle=o.luckySwatch;x.fill();x.lineWidth=3;x.strokeStyle=P;x.stroke();x.fillStyle=P;x.textAlign='left';x.fillText(ls[0],sx2+40,rowY+95)}
+       else ls.forEach((l,k)=>x.fillText(l,X+cw/2,rowY+95+k*lh));x.textAlign='left'});
+     rowY+=ch+20}
+   FH=Math.max(H0,rowY-20+150)}
+ const c2=document.createElement('canvas');c2.width=W;c2.height=FH;const x2=c2.getContext('2d');x2.drawImage(c,0,0);
+ x2.strokeStyle=P;x2.lineWidth=6;x2.beginPath();if(x2.roundRect)x2.roundRect(28,28,W-56,FH-56,52);else x2.rect(28,28,W-56,FH-56);x2.stroke();
+ x2.fillStyle=P;x2.font='600 30px '+FD;x2.textAlign='center';x2.fillText(L.foot,W/2,FH-78);
+ const blob=await new Promise(r=>c2.toBlob(r,'image/png'));const name=o.name||'readle-me.png',url=URL.createObjectURL(blob);
+ let file=null;try{file=new File([blob],name,{type:'image/png'})}catch(e){}
+ const share=!!(file&&navigator.canShare&&navigator.canShare({files:[file]}));
+ let d=document.getElementById('rmsv');if(!d){d=document.createElement('div');d.id='rmsv';d.className='rmsv';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');d.setAttribute('aria-labelledby','rmsvh');document.body.appendChild(d)}
+ const back=document.activeElement;
+ d.innerHTML=`<div class="rmsv-in"><button type="button" class="rmsv-x" aria-label="${L.x}">×</button><h2 id="rmsvh">${L.h}</h2><img src="${url}" alt="${txt(o.title)}"><p>${L.hint}</p><div class="rmsv-b">${share?`<button type="button" class="rmsv-s">${L.s}</button>`:''}<a href="${url}" download="${name}">${L.d}</a></div></div>`;
+ d.hidden=false;const close=()=>{d.hidden=true;document.removeEventListener('keydown',esc);back&&back.focus&&back.focus()};const esc=e=>{if(e.key=='Escape')close()};
+ document.addEventListener('keydown',esc);d.onclick=e=>{if(e.target==d)close()};d.querySelector('.rmsv-x').onclick=close;
+ const sb=d.querySelector('.rmsv-s');if(sb)sb.onclick=()=>navigator.share({files:[file]}).catch(()=>{});
+ (sb||d.querySelector('.rmsv-x')).focus();
+};
+</script>
+</body>
+</html>
