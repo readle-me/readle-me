@@ -249,19 +249,19 @@ details summary{cursor:pointer;font-size:15px;color:var(--mut);min-height:32px;d
      <legend data-i="ld">Birth date</legend>
      <div class="calrow"><div class="rel cal" role="radiogroup" aria-label="Calendar"><input type="radio" name="cal" id="csol" checked><label for="csol" data-i="sol">Solar</label><input type="radio" name="cal" id="clun"><label for="clun" data-i="lun">Lunar</label></div><label class="chk" for="leap" id="leapw" hidden><input type="checkbox" id="leap"> <span data-i="leap">Leap month</span></label></div>
      <div class="seg">
-      <input id="bm" inputmode="numeric" maxlength="2" placeholder="MM" aria-label="Month" autocomplete="bday-month" value="03">
+      <input id="bm" inputmode="numeric" maxlength="2" placeholder="MM" aria-label="Month" autocomplete="bday-month" value="">
       <span class="s1" aria-hidden="true">/</span>
-      <input id="bdd" inputmode="numeric" maxlength="2" placeholder="DD" aria-label="Day" autocomplete="bday-day" value="21">
+      <input id="bdd" inputmode="numeric" maxlength="2" placeholder="DD" aria-label="Day" autocomplete="bday-day" value="">
       <span class="s2" aria-hidden="true">/</span>
-      <input id="by" class="yr" inputmode="numeric" maxlength="4" placeholder="YYYY" aria-label="Year" autocomplete="bday-year" value="1998">
+      <input id="by" class="yr" inputmode="numeric" maxlength="4" placeholder="YYYY" aria-label="Year" autocomplete="bday-year" value="">
      </div>
     </fieldset>
     <fieldset id="tfs">
      <legend data-i="lt">Birth time</legend>
      <div class="seg">
-      <input id="th" inputmode="numeric" maxlength="2" placeholder="HH" aria-label="Hour" value="9">
+      <input id="th" inputmode="numeric" maxlength="2" placeholder="HH" aria-label="Hour" value="">
       <span aria-hidden="true">:</span>
-      <input id="tm" inputmode="numeric" maxlength="2" placeholder="MM" aria-label="Minute" value="15">
+      <input id="tm" inputmode="numeric" maxlength="2" placeholder="MM" aria-label="Minute" value="">
       <div class="ap" role="radiogroup" aria-label="AM or PM"><input type="radio" name="ap" id="am" checked><label for="am" data-i="am">AM</label><input type="radio" name="ap" id="pm"><label for="pm" data-i="pm">PM</label></div>
      </div>
     </fieldset>
@@ -269,7 +269,7 @@ details summary{cursor:pointer;font-size:15px;color:var(--mut);min-height:32px;d
     <details><summary data-i="sum">Born outside Korea? Pick your birth time zone.</summary><label for="tz" style="margin-top:8px"><span data-i="tzl">Time zone where you were born</span><select id="tz"></select></label></details>
     <p class="err" id="err" role="alert"></p>
     <button class="go" id="go" type="submit" data-i="go">Reveal my 2027</button>
-    <p class="note" data-i="note">The birthday filled in is just an example. Everything is calculated in your browser and never saved.</p>
+    <p class="note" data-i="note">Everything is calculated in your browser and never saved.</p>
    </form>
   </div>
   <figure style="margin:0">
@@ -748,7 +748,7 @@ SAMJAE:{out:["나가는 삼재","돼지·토끼·양띠에게 2027년은 날삼�
 };
 
 const U={
- en:{h1:"Your 2027 fortune",lead:"2027 is the <b>Year of the Red Sheep</b> (丁未, “jeong-mi”). In Korean saju, every year has its own pair of characters, and the way they hit <i>your</i> birth chart decides how your year goes. Let's see what 2027 has planned for you.",ld:"Birth date",sol:"Solar",lun:"Lunar",leap:"Leap month",eLen:(y,m,L)=>`Lunar month ${m} of ${y} only has ${L} days.`,eLeap:(y,m)=>`Lunar year ${y} has no leap month ${m}.`,conv:(a,b)=>`Lunar ${a} = solar ${b}`,lt:"Birth time",am:"AM",pm:"PM",unk:"I don't know my birth time",sum:"Born outside Korea? Pick your birth time zone.",tzl:"Time zone where you were born",tza:"Korea time (KST, default)",go:"Reveal my 2027",note:"The birthday filled in is just an example. Everything is calculated in your browser and never saved.",cap:"Why red? The top character 丁 is Yin Fire, and fire is red. The bottom one, 未, is the Sheep.",ph:{bm:"MM",bdd:"DD",by:"YYYY",th:"HH",tm:"MM"},ar:{bm:"Month",bdd:"Day",by:"Year",th:"Hour",tm:"Minute"},
+ en:{h1:"Your 2027 fortune",lead:"2027 is the <b>Year of the Red Sheep</b> (丁未, “jeong-mi”). In Korean saju, every year has its own pair of characters, and the way they hit <i>your</i> birth chart decides how your year goes. Let's see what 2027 has planned for you.",ld:"Birth date",sol:"Solar",lun:"Lunar",leap:"Leap month",eLen:(y,m,L)=>`Lunar month ${m} of ${y} only has ${L} days.`,eLeap:(y,m)=>`Lunar year ${y} has no leap month ${m}.`,conv:(a,b)=>`Lunar ${a} = solar ${b}`,lt:"Birth time",am:"AM",pm:"PM",unk:"I don't know my birth time",sum:"Born outside Korea? Pick your birth time zone.",tzl:"Time zone where you were born",tza:"Korea time (KST, default)",go:"Reveal my 2027",note:"Everything is calculated in your browser and never saved.",cap:"Why red? The top character 丁 is Yin Fire, and fire is red. The bottom one, 未, is the Sheep.",ph:{bm:"MM",bdd:"DD",by:"YYYY",th:"HH",tm:"MM"},ar:{bm:"Month",bdd:"Day",by:"Year",th:"Hour",tm:"Minute"},
   eY:"Please enter a year between 1900 and 2099.",eM:"Month should be 1 to 12.",eD:n=>`That month only has ${n} days.`,eH:"Hour should be 1 to 12. Or tick “I don't know my birth time”.",eMi:"Minutes should be 0 to 59.",
   load:['Opening the 2027 almanac…','Waking up the Red Sheep…','Plotting your 12 months…','Sharpening the roasts…'],
   grade:v=>v>=80?'S-tier year':v>=72?'A-tier year':v>=64?'B-tier year':'Plot-twist year',
@@ -778,7 +778,7 @@ const U={
   ani:ANI,
   copy:(y,f,g,top)=>`My 2027 (Year of the Red Sheep): ${y.t}, ${g} (${f.overall}/100)\nLove ${f.sc[0]} · Money ${f.sc[1]} · Career ${f.sc[2]} · Social ${f.sc[3]}\nPower months: ${top}\n"${y.roasts[0]}"\nMy 2027 mistake: ${y.mistake}`,
   meA:(p)=>`You, ${p.ds%2?'Yin':'Yang'} ${EL[se(p.ds)]}`,sheepA:"The 2027 red sheep"},
- ko:{h1:"나의 2027년 운세",lead:"2027년은 <b>붉은 양의 해</b>, 정미년(丁未)이에요. 사주에서는 해마다 고유한 글자 두 개가 있는데, 그 글자가 <i>내</i> 사주와 어떻게 부딪히느냐에 따라 한 해가 결정돼요. 2027년이 나에게 뭘 준비했는지 까 볼까요?",ld:"생년월일",sol:"양력",lun:"음력",leap:"윤달이에요",eLen:(y,m,L)=>`음력 ${y}년 ${m}월은 ${L}일까지밖에 없어요.`,eLeap:(y,m)=>`음력 ${y}년에는 윤${m}월이 없어요.`,conv:(a,b)=>`음력 ${a} → 양력 ${b}`,lt:"태어난 시간",am:"오전",pm:"오후",unk:"태어난 시간을 몰라요",sum:"한국이 아닌 곳에서 태어났나요?",tzl:"태어난 곳의 시간대",tza:"한국 시간 (기본)",go:"내 2027년 보기",note:"미리 채워진 생일은 예시예요. 계산은 전부 브라우저 안에서만 하고, 어디에도 저장되지 않아요.",cap:"왜 붉은 양일까요? 위 글자 丁은 음의 불이라 빨간색이고, 아래 글자 未가 양이거든요.",ph:{bm:"월",bdd:"일",by:"연도",th:"시",tm:"분"},ar:{bm:"월",bdd:"일",by:"연도",th:"시",tm:"분"},
+ ko:{h1:"나의 2027년 운세",lead:"2027년은 <b>붉은 양의 해</b>, 정미년(丁未)이에요. 사주에서는 해마다 고유한 글자 두 개가 있는데, 그 글자가 <i>내</i> 사주와 어떻게 부딪히느냐에 따라 한 해가 결정돼요. 2027년이 나에게 뭘 준비했는지 까 볼까요?",ld:"생년월일",sol:"양력",lun:"음력",leap:"윤달이에요",eLen:(y,m,L)=>`음력 ${y}년 ${m}월은 ${L}일까지밖에 없어요.`,eLeap:(y,m)=>`음력 ${y}년에는 윤${m}월이 없어요.`,conv:(a,b)=>`음력 ${a} → 양력 ${b}`,lt:"태어난 시간",am:"오전",pm:"오후",unk:"태어난 시간을 몰라요",sum:"한국이 아닌 곳에서 태어났나요?",tzl:"태어난 곳의 시간대",tza:"한국 시간 (기본)",go:"내 2027년 보기",note:"계산은 전부 브라우저 안에서만 하고, 어디에도 저장되지 않아요.",cap:"왜 붉은 양일까요? 위 글자 丁은 음의 불이라 빨간색이고, 아래 글자 未가 양이거든요.",ph:{bm:"MM",bdd:"DD",by:"YYYY",th:"HH",tm:"MM"},ar:{bm:"월",bdd:"일",by:"연도",th:"시",tm:"분"},
   eY:"연도는 1900~2099 사이로 입력해 주세요.",eM:"월은 1~12까지만 있어요.",eD:n=>`그 달은 ${n}일까지밖에 없어요.`,eH:"시는 1~12로 입력해 주세요. 모르시면 '태어난 시간을 몰라요'에 체크하세요.",eMi:"분은 0~59까지만 입력할 수 있어요.",
   load:['2027년 만세력 펼치는 중…','붉은 양 깨우는 중…','12달 운세 뽑는 중…','매운맛 팩트 체크 준비 중…'],
   grade:v=>v>=80?'S급의 해':v>=72?'A급의 해':v>=64?'B급의 해':'반전 있는 해',

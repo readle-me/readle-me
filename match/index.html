@@ -802,7 +802,7 @@ let LASTM=null;
 const keep={};
 const FIELDS=['y','m','d','h','mi'];
 function personHTML(k,title){const u=M_(),ko=LANG=='ko';
- const ph={m:ko?'월':'MM',d:ko?'일':'DD',y:ko?'연도':'YYYY',h:ko?'시':'HH',mi:ko?'분':'MM'};
+ const ph={m:'MM',d:'DD',y:'YYYY',h:'HH',mi:'MM'};
  const inp=(f,cls,max)=>`<input id="${k}${f}" class="${cls}" inputmode="numeric" maxlength="${max}" placeholder="${ph[f]}" aria-label="${title} ${ph[f]}">`;
  return`<h3>${title}</h3>
  <fieldset><legend>${u.date}</legend><div class="calrow"><div class="rel cal" role="radiogroup" aria-label="Calendar"><input type="radio" name="${k}cal" id="${k}sol" checked><label for="${k}sol">${u.sol}</label><input type="radio" name="${k}cal" id="${k}lun"><label for="${k}lun">${u.lun}</label></div><label class="chk" for="${k}leap" id="${k}leapw" hidden><input type="checkbox" id="${k}leap"> <span>${u.leap}</span></label></div>
