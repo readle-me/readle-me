@@ -142,16 +142,11 @@ details.dp[open]>summary::after{content:"–"}
 .dpc .tip{background:var(--bg);border-radius:12px;padding:10px 14px;font-weight:700;font-size:15px;margin-top:12px}
 .dpc .fine2{font-size:13px;color:var(--mut)}
 .dpc .jobs{font-weight:700}
-.dpg{display:flex;gap:10px;margin:12px 0}
-.dpg button{flex:1;border:2px solid var(--ink);border-radius:999px;background:var(--card);font-family:inherit;font-weight:800;font-size:16px;padding:10px;cursor:pointer;color:var(--ink)}
-.dpg button[aria-pressed=true]{background:var(--ink);color:var(--card)}
-.dwl,.tjl{list-style:none;padding:0;margin:12px 0}
-.dwl li,.tjl li{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;align-items:baseline;padding:10px 0;border-bottom:1px dashed var(--mut)}
-.dwl li b,.tjl li b{font-family:ui-monospace,Menlo,monospace;font-size:14px;white-space:nowrap}
-.dwl li span,.tjl li span{font-size:15px;line-height:1.45}
-.dwl li i,.tjl li i{font-style:normal;color:var(--acc);font-size:13px;white-space:nowrap}
-.dwl li.now{background:var(--bg);border-radius:10px;padding:10px 8px;border-bottom:0}
-.dwl li.now b::after{content:" ●";color:var(--acc)}
+.tjl{list-style:none;padding:0;margin:12px 0}
+.tjl li{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;align-items:baseline;padding:10px 0;border-bottom:1px dashed var(--mut)}
+.tjl li b{font-family:ui-monospace,Menlo,monospace;font-size:14px;white-space:nowrap}
+.tjl li span{font-size:15px;line-height:1.45}
+.tjl li i{font-style:normal;color:var(--acc);font-size:13px;white-space:nowrap}
 .hz2{font-family:"Noto Serif KR","Noto Serif SC",serif;font-weight:700}
 </style>
 <style>
@@ -728,7 +723,7 @@ $('f').addEventListener('submit',e=>{
  err('');
  const z=$('tz').value;
  const utc=z==='auto'?KTZ(y,m,d,hh,mm):Date.UTC(y,m-1,d,hh,mm)-(+z)*36e5;
- const p=saju(y,m,d,hh,mm,known,utc),a=analyze(p);if(window.__setBirth)window.__setBirth({utc,y});
+ const p=saju(y,m,d,hh,mm,known,utc),a=analyze(p);
  $('res').classList.add('on');$('out').innerHTML='';$('load').classList.add('on');
  $('res').scrollIntoView({behavior:reduce?'auto':'smooth'});
  const msgs=UL().load;
@@ -745,15 +740,15 @@ const TG10=['bi','geob','sik','sang','pj','jj','pg','jg','pi','ji'];
 const tg10=(dm,s)=>{const r=(se(s)-se(dm)+5)%5;return TG10[r*2+((s%2)==(dm%2)?0:1)]};
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 const stars=n=>'★'.repeat(n)+'☆'.repeat(5-n);
-let DPOPEN=false,DPG=null,BIRTH=null;
-window.__setBirth=b=>{BIRTH=b};
+let DPOPEN=false;
+
 
 const L={
-en:{btn:'Tell me more',sub:'9 deeper readings: yearly, 10-year cycles, money, love and more',h:'Your deeper reading',lead:'Tap a topic to open it. Same birthday, same answer, every time.',
- sec:['2027 Tojeong-style','10-year luck cycles','Money','Love','Marriage','Career','Business','Friends','Wellness'],
+en:{btn:'Tell me more',sub:'8 deeper readings: your 2027, money, love, career and more',h:'Your deeper reading',lead:'Tap a topic to open it. Same birthday, same answer, every time.',
+ sec:['2027 Tojeong-style','Money','Love','Marriage','Career','Business','Friends','Wellness'],
  tip:'Tip'},
-ko:{btn:'더 자세히 알아보고 싶어요',sub:'토정비결부터 대운, 재물운, 애정운까지 9가지 자세한 풀이',h:'더 자세한 사주풀이',lead:'궁금한 항목을 눌러 보세요. 같은 생일이면 언제나 같은 결과가 나와요.',
- sec:['토정비결 (2027년 월별)','대운풀이','재물운','애정운','결혼운','직업운','사업운','친구운','건강운'],
+ko:{btn:'더 자세히 알아보고 싶어요',sub:'토정비결부터 재물운, 애정운, 직업운까지 8가지 자세한 풀이',h:'더 자세한 사주풀이',lead:'궁금한 항목을 눌러 보세요. 같은 생일이면 언제나 같은 결과가 나와요.',
+ sec:['토정비결 (2027년 월별)','재물운','애정운','결혼운','직업운','사업운','친구운','건강운'],
  tip:'한 줄 팁'}
 };
 
@@ -839,13 +834,6 @@ en:{
   miss:(e,o)=>`In traditional Korean medicine, ${e} is linked with the ${o}. Your chart has no ${e}, so that area may need a little extra attention.`,
   bal:"Your five elements are fairly even, a good base for steady energy. Regular sleep and meals keep it that way.",
   fine:"Just for fun, not medical advice. For any real symptoms, please see a doctor."},
- dw:{intro:"Every 10 years, your luck changes season. In saju these are called daewoon (big luck cycles). The old rule counts them in opposite directions for men and women, so pick one:",
-  m:'Male',f:'Female',age:(a,b)=>`Age ${a}–${b}`,now:'now',
-  th:["a decade of independence and competition. Your confidence grows, but share the spotlight carefully.","a creative, expressive decade. Great for making things, side projects and being seen.","a money-and-results decade. Chances to earn, invest and build something real.","a decade of responsibility. Promotions, titles and pressure that shapes you.","a learning decade. Study, mentors, certificates and inner growth."],
-  good:"This cycle's energy supports your chart, so it tends to feel like a tailwind.",
-  meh:"This cycle's energy is less helpful for your chart, so you may work harder for the same results, but you grow a lot from it.",
-  cur:'Your current cycle',nxt:'Your next cycle',star:(g)=>`${g} stars`,
-  fine:"Ages are approximate. Your first cycle starts based on how close you were born to a seasonal turning point, counted the traditional way (3 days = 1 year)."},
  tj:{yr:(g,th)=>`2027's top character, <span class="hz2">丁</span> (Yin Fire), is your ${g} star: ${th}`,
   th:["a year to back yourself and build confidence, with a bit more competition around you.","a year to create, speak up and show what you can do.","a year of money moves and practical results.","a year of responsibility, structure and recognition.","a year of learning, support and recharging."],
   ycl:"Your day animal is the Ox, which clashes with 2027's Sheep. Expect some changes this year, so stay flexible.",
@@ -918,13 +906,6 @@ ko:{
   miss:(e,o)=>`한의학에서는 ${e} 기운이 ${o} 쪽과 연결된다고 봐요. 사주에 ${e} 기운이 없어서, 이 부분을 조금 더 신경 써 주면 좋아요.`,
   bal:"오행이 비교적 고르게 있어서 컨디션이 안정적인 편이에요. 규칙적인 잠과 식사가 이 균형을 지켜 줘요.",
   fine:"재미로 보는 풀이이고 의학적 조언이 아니에요. 실제로 불편한 증상이 있다면 꼭 병원에 가 보세요."},
- dw:{intro:"대운은 10년마다 바뀌는 운의 계절이에요. 전통 방식에서는 남녀에 따라 대운이 흐르는 방향이 달라서, 하나를 골라 주세요.",
-  m:'남성',f:'여성',age:(a,b)=>`${a}~${b}세`,now:'지금',
-  th:["독립과 경쟁의 10년이에요. 자신감이 커지지만, 주인공 자리는 나눠 쓰는 지혜가 필요해요.","표현과 창작의 10년이에요. 무언가를 만들고, 부업을 키우고, 나를 드러내기 좋은 시기예요.","돈과 성과의 10년이에요. 벌고, 모으고, 실제로 무언가를 쌓을 기회가 많아요.","책임의 10년이에요. 승진과 직함, 그리고 나를 단련하는 압박이 함께 와요.","배움의 10년이에요. 공부, 멘토, 자격증, 그리고 내면의 성장이 중심이 돼요."],
-  good:"이 시기의 기운이 내 사주를 도와줘서 순풍처럼 느껴지기 쉬워요.",
-  meh:"이 시기의 기운은 내 사주에 크게 도움이 되는 편은 아니라서, 같은 결과에도 노력이 더 들 수 있어요. 대신 그만큼 크게 성장해요.",
-  cur:'지금 대운',nxt:'다음 대운',star:(g)=>`${g}의 시기`,
-  fine:"나이는 만 나이 기준의 대략적인 값이에요. 첫 대운이 시작되는 나이는 태어난 날이 절기와 얼마나 가까운지로 정해요(전통 방식으로 3일을 1년으로 계산해요)."},
  tj:{yr:(g,th)=>`2027년의 천간 <span class="hz2">丁</span>(음의 불)은 나에게 ${g}이에요. ${th}`,
   th:["나를 믿고 자신감을 키우는 해예요. 대신 주변에 경쟁도 조금 늘어요.","만들고, 말하고, 내 실력을 보여 주는 해예요.","돈의 흐름이 활발하고 현실적인 성과가 나는 해예요.","책임과 체계, 그리고 인정이 함께 오는 해예요.","배우고, 도움받고, 재충전하는 해예요."],
   ycl:"일지가 소(丑)라서 2027년의 양(未)과 충을 이뤄요. 변화가 생기기 쉬운 해이니 유연하게 움직이세요.",
@@ -961,25 +942,7 @@ function health(B,lg){const T=TX[lg].health,E=DEL[lg],c=B.cnt,mx=Math.max(...c),
  if(!h){h=T.hBal;ps.push(T.bal);tips.push(T.care[B.me])}
  return[clamp(5-(mx>=4?1:0)-(mx>=3?1:0)-(miss.length>=1?1:0)-(miss.length>=2?1:0),2,5),`<h3>${h}</h3>${ps.map(x=>`<p>${x}</p>`).join('')}${tips.map(x=>`<p class="tip">${x}</p>`).join('')}<p class="fine2">${T.fine}</p>`]}
 
-function dwStart(utc,fwd){const mI=t=>Math.floor((((sunLon(t)-315)%360)+360)%360/30);const m0=mI(utc);let t=utc;const st=fwd?36e5:-36e5;
- for(let i=0;i<24*40;i++){t+=st;if(mI(t)!==m0)break}return Math.max(1,Math.round(Math.abs(t-utc)/864e5/3))}
-function daewoon(B,lg,p){const T=TX[lg].dw;
- const gbtn=`<div class="dpg" role="group"><button type="button" data-g="m" aria-pressed="${DPG=='m'}">${T.m}</button><button type="button" data-g="f" aria-pressed="${DPG=='f'}">${T.f}</button></div>`;
- let html=`<p>${T.intro}</p>${gbtn}`;
- if(!DPG||!BIRTH)return[0,html];
- const yang=p.ys%2==0,fwd=(yang&&DPG=='m')||(!yang&&DPG=='f'),dir=fwd?1:-1,start=dwStart(BIRTH.utc,fwd);
- const age=new Date().getFullYear()-BIRTH.y;const list=[];
- for(let i=1;i<=8;i++){const s=((p.ms+dir*i)%10+10)%10,b=((p.mb+dir*i)%12+12)%12,a0=start+10*(i-1),a1=a0+9;
-  const gs=B.grp(se(s)),gb=B.grp(BE[b]),hs=helpful(B,gs),hb=helpful(B,gb);
-  list.push({s,b,a0,a1,gs,hs,st:clamp(1+(hs?2:0)+(hb?1:0)+(HAPB[p.db]==b?1:0)-((b-p.db+12)%12==6?1:0),1,5),now:age>=a0&&age<=a1})}
- const nm=x=>`<span class="hz2">${S[x.s]}${B_(x.b)}</span> ${lg=='ko'?`${SKR[x.s]}${BKR[x.b]} · ${DEL.ko[se(x.s)].replace(/\(.*\)/,'')} ${DANI.ko[x.b]}`:`${DEL.en[se(x.s)]} ${DANI.en[x.b]}`}`;
- html+=`<ul class="dwl">${list.map(x=>`<li class="${x.now?'now':''}"><b>${T.age(x.a0,x.a1)}</b><span>${nm(x)}</span><i>${stars(x.st)}</i></li>`).join('')}</ul>`;
- let ci=list.findIndex(x=>x.now);if(ci<0)ci=age<list[0].a0?-1:list.length-1;
- const desc=(x,lab)=>`<h3>${lab}: ${T.age(x.a0,x.a1)}</h3><p>${T.star(DGRP[lg][x.gs])} · ${T.th[x.gs]}</p><p>${x.hs?T.good:T.meh}</p>`;
- if(ci>=0)html+=desc(list[ci],T.cur);if(ci+1<list.length)html+=desc(list[ci+1],T.nxt);
- html+=`<p class="fine2">${T.fine}</p>`;
- return[ci>=0?list[ci].st:list[0].st,html]}
-const B_=b=>B[b];
+
 
 function tojeong(B,lg,p){const T=TX[lg].tj,dm=p.ds,yg=B.grp(se(3));
  let html=`<p>${T.yr(DGRP[lg][yg],T.th[yg])}</p>`;
@@ -995,7 +958,7 @@ function tojeong(B,lg,p){const T=TX[lg].tj,dm=p.ds,yg=B.grp(se(3));
  return[st,html]}
 
 function panel(p){const lg=LANG=='ko'?'ko':'en',B=base(p),Lx=L[lg];
- const parts=[tojeong(B,lg,p),daewoon(B,lg,p),money(B,lg),love(B,lg),marry(B,lg,p),career(B,lg),biz(B,lg),friend(B,lg),health(B,lg)];
+ const parts=[tojeong(B,lg,p),money(B,lg),love(B,lg),marry(B,lg,p),career(B,lg),biz(B,lg),friend(B,lg),health(B,lg)];
  return`<h2>${Lx.h}</h2><p class="dpl">${Lx.lead}</p>${parts.map(([st,h],i)=>sec(i,Lx.sec[i],st,h,false)).join('')}`}
 
 function mount(p){const out=$('out');if(!out)return;const lg=LANG=='ko'?'ko':'en',Lx=L[lg];
@@ -1005,7 +968,6 @@ function mount(p){const out=$('out');if(!out)return;const lg=LANG=='ko'?'ko':'en
  const draw=()=>{const was=[...pp.querySelectorAll('details[open]')].map(d=>d.dataset.k);pp.innerHTML=panel(p);was.forEach(k=>{const d=pp.querySelector(`details[data-k="${k}"]`);if(d)d.open=true})};
  if(DPOPEN)draw();
  $('dpb').addEventListener('click',()=>{DPOPEN=!DPOPEN;$('dpb').setAttribute('aria-expanded',DPOPEN);pp.hidden=!DPOPEN;if(DPOPEN){draw();pp.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'})}});
- pp.addEventListener('click',e=>{const b=e.target.closest('.dpg button');if(!b)return;DPG=b.dataset.g;draw();const d=pp.querySelector('details[data-k="1"]');if(d)d.open=true});
 }
 const _render=render;
 render=function(p,a){_render(p,a);try{mount(p)}catch(e){console.error(e)}};
