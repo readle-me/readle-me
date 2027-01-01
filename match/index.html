@@ -396,14 +396,19 @@ details summary{cursor:pointer;font-size:15px;color:var(--mut);min-height:32px;d
 #mres .cmg b{font-size:clamp(19px,2.6vw,22px);font-weight:900;-webkit-text-stroke:.35px currentColor;letter-spacing:.03em;margin-bottom:10px;padding-bottom:8px;border-bottom:1.5px dashed var(--mut)}
 #mres .cmg li,#mres .cmg p{font-size:16px;line-height:1.6}
 #mres .sub .rr{margin:10px 0 0;font-size:14.5px;line-height:1.5}
-.whos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.who{padding:14px 12px;text-align:center;background:var(--card)}
-.who .wq{display:block;font-weight:900;font-size:15px;margin-bottom:10px}
-.who .ww{display:flex;flex-direction:column;align-items:center;gap:6px}
-.who .ww .me{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--c);border:2px solid var(--ink)}
-.who .ww .me svg{width:86%;height:86%}
-.who .ww b{font-size:15px}
-@media (max-width:640px){.whos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.whos{display:grid;gap:12px}
+.who{padding:16px;background:var(--card);text-align:left}
+.who .wh{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.who .wq{font-weight:900;font-size:17px;line-height:1.3}
+.who .wb{display:flex;align-items:center;gap:6px;font-weight:800;font-size:14px;white-space:nowrap}
+.who .wb .me{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--c);border:2px solid var(--ink)}
+.who .wb .me svg{width:86%;height:86%}
+.who .wbar{display:flex;height:34px;border:2px solid var(--ink);border-radius:999px;overflow:hidden;margin-top:12px;font-weight:800;font-size:13px;color:#30263A}
+.who .wbar span{display:flex;align-items:center;padding:0 12px;white-space:nowrap;overflow:hidden}
+.who .wbar .b{justify-content:flex-end;border-left:2px solid var(--ink)}
+.who .why{margin:8px 0 0;color:var(--mut);font-size:15px;line-height:1.5}
+.who .rst{margin:10px 0 0;background:var(--bg);border:2px dashed var(--ink);border-radius:12px;padding:10px 12px;font-weight:700;font-size:15px;line-height:1.5}
+.who .rst b{display:inline-block;background:var(--ink);color:var(--card);border-radius:6px;padding:0 6px;margin-right:6px;font-size:12px}
 .mload{margin-top:28px;padding:34px 20px;text-align:center}
 .lduo{display:flex;justify-content:center;align-items:center;gap:18px}
 .lduo .me{width:92px;height:92px;border-radius:50%;display:grid;place-items:center;background:var(--c);border:2px solid var(--ink);animation:lb .9s ease-in-out infinite}
@@ -879,12 +884,151 @@ const MX={
   wh:'둘 중 누가 더?',whS:'각자 사주 속 오행으로 판정했어요. 이의 신청은 안 받아요.',
   wq:['먼저 연락하기','먼저 사과하기','여행 계획 다 짜기','약속에 늦기','메뉴 정하기','영화 보다 울기'],
   load:['두 사람의 일간 비교하는 중…','숨은 인연 찾는 중…','오행 저울질하는 중…','매운맛 팩트 체크 준비 중…']}};
-const WHW=[[1,2,0,0,0],[0,0,1,0,2],[0,0,1,2,0],[0,0,0,-1,2],[0,1,0,2,0],[2,0,0,0,1]];
+const BQ=[
+ {k:'friend',ko:'친구',en:'Friend',q:[
+  ['먼저 연락하기','Text first',1,0,'마음이 생기면 바로 연락하는 타입이에요','acts on feelings right away','그래서 둘 다 답장만 기다려요','so you both just wait for a reply'],
+  ['먼저 사과하기','Apologize first',4,2,'속으로 곱씹다가 결국 먼저 숙여요','mulls it over, then caves first','그래서 사과는 늘 밥 한 끼로 대신해요','so sorry usually comes as a shared meal'],
+  ['여행 계획 다 짜기','Plan the whole trip',2,3,'일정표 만드는 게 은근히 즐거워요','secretly loves making itineraries','그래서 여행은 늘 즉흥이에요','so every trip is spontaneous'],
+  ['약속에 늦기','Show up late',0,4,'가는 길에 하고 싶은 게 자꾸 생겨요','keeps finding things to do on the way','그래서 둘 다 10분씩 늦어요','so you are both ten minutes late'],
+  ['메뉴 정하기','Pick where to eat',3,1,'결정이 빠르고 단호해요','decides fast and sticks to it','그래서 메뉴 정하는 데만 20분 걸려요','so picking food takes 20 minutes'],
+  ['영화 보다 울기','Cry at a movie',4,1,'감정 이입이 빨라요','gets emotionally invested fast','그래서 둘 다 휴지를 챙겨 가요','so you both bring tissues'],
+  ['단톡방 살리기','Keep the group chat alive',1,0,'조용한 걸 못 참아요','can’t stand a quiet chat','그래서 단톡방이 가끔 조용해져요','so the chat goes quiet sometimes'],
+  ['더치페이 계산하기','Split the bill',3,2,'1원 단위까지 정확해요','accurate to the last cent','그래서 늘 "다음엔 네가 사"로 끝나요','so it always ends with “you get the next one”']]},
+ {k:'lover',ko:'연인',en:'Partner',q:[
+  ['먼저 "사랑해" 말하기','Say “I love you” first',1,0,'마음을 숨기지 못해요','can’t hide feelings','그래서 둘이 동시에 말해요','so you say it at the same time'],
+  ['기념일 챙기기','Remember the anniversary',2,3,'날짜와 약속을 잘 지켜요','keeps dates and promises','그래서 둘 다 알림에 기대요','so you both rely on reminders'],
+  ['싸우고 먼저 연락하기','Reach out first after a fight',4,2,'마음이 약해서 오래 못 버텨요','too soft to hold out','그래서 냉전이 딱 하루 가요','so the cold war lasts one day'],
+  ['데이트 코스 짜기','Plan the date',0,1,'새로운 곳 찾는 게 취미예요','loves finding new spots','그래서 늘 가던 곳에 가요','so you always go to the usual place'],
+  ['질투 티 내기','Show jealousy',1,3,'감정이 얼굴에 바로 드러나요','wears feelings on the face','그래서 둘 다 쿨한 척해요','so you both play it cool'],
+  ['통화하다 먼저 잠들기','Fall asleep first on a call',2,4,'편해지면 바로 잠들어요','dozes off once relaxed','그래서 둘 다 같이 잠들어요','so you both fall asleep'],
+  ['인생 사진 찍어 주기','Take the good photos',3,0,'구도와 디테일에 까다로워요','picky about angles and details','그래서 셀카만 잔뜩 남아요','so it’s all selfies'],
+  ['애교 부리기','Be the cute one',4,1,'분위기를 말랑하게 만들 줄 알아요','knows how to soften the mood','그래서 애교 대결이 벌어져요','so it turns into a cuteness contest']]},
+ {k:'spouse',ko:'배우자',en:'Spouse',q:[
+  ['리모컨 쥐기','Hold the remote',3,0,'한번 정하면 안 놓아요','won’t let go once decided','그래서 리모컨이 두 개예요','so you own two remotes'],
+  ['명절 일정 정하기','Plan the holidays',2,3,'집안 일정을 다 꿰고 있어요','knows every family date','그래서 명절 계획은 늘 막판에 정해요','so holiday plans are last-minute'],
+  ['택배 몰래 시키기','Secretly order packages',0,1,'갖고 싶은 게 자꾸 생겨요','always wants something new','그래서 현관에 택배가 두 배예요','so the doorstep has twice the boxes'],
+  ['설거지 미루기','Put off the dishes',4,1,'일단 쉬고 보자는 주의예요','rests first, chores later','그래서 싱크대가 가득 차요','so the sink fills up'],
+  ['가계부 쓰기','Keep the budget',3,2,'숫자가 맞아야 마음이 편해요','relaxes only when numbers add up','그래서 가계부는 3일째 멈춰 있어요','so the budget app stopped on day 3'],
+  ['먼저 화해하기','Make up first',4,2,'먼저 숙이는 게 편한 사람이에요','finds it easier to give in','그래서 화해는 야식으로 해요','so you make up over a late snack'],
+  ['냉장고 정리하기','Clean out the fridge',2,3,'정리된 게 좋아요','loves things in order','그래서 유통기한 지난 소스가 쌓여요','so expired sauces pile up'],
+  ['집들이 열자고 하기','Push for a housewarming',1,2,'사람 부르는 걸 좋아해요','loves having people over','그래서 집들이는 1년째 미뤄져요','so the party keeps getting pushed']]},
+ {k:'family',ko:'가족',en:'Family',q:[
+  ['잔소리하기','Nag',3,1,'걱정이 말로 먼저 나와요','worry comes out as words','그래서 잔소리를 서로 주고받아요','so you nag each other'],
+  ['먼저 전화하기','Call first',1,4,'보고 싶으면 바로 연락해요','calls as soon as they miss you','그래서 통화는 급한 일 있을 때만 해요','so you only call when something’s up'],
+  ['명절 요리 맡기','Cook for the holidays',2,1,'먹이는 걸로 사랑을 표현해요','shows love by feeding people','그래서 명절엔 배달을 시켜요','so the holidays mean takeout'],
+  ['옛날 얘기 꺼내기','Bring up old stories',4,2,'추억을 오래 간직해요','holds on to memories','그래서 둘 다 기억이 달라요','so you remember it differently'],
+  ['고집 안 꺾기','Refuse to back down',3,0,'한번 정하면 끝까지 가요','sticks to it to the end','그래서 둘 다 안 물러서요','so neither of you backs down'],
+  ['용돈 챙겨 주기','Slip some extra cash',2,4,'챙겨 줘야 마음이 편해요','feels better giving','그래서 봉투가 오고 가요','so the envelope goes back and forth'],
+  ['가족사진 찍자고 하기','Insist on a family photo',1,0,'순간을 남기고 싶어 해요','wants to capture the moment','그래서 사진이 한 장도 없어요','so there are no photos at all'],
+  ['TV 보다 잠들기','Fall asleep watching TV',2,4,'편해지면 바로 잠들어요','dozes off once comfy','그래서 둘 다 소파에서 자요','so you both sleep on the sofa']]},
+ {k:'work',ko:'동료',en:'Coworker',q:[
+  ['회의에서 "근데요" 하기','Say “but actually” in meetings',1,3,'하고 싶은 말은 꼭 해요','always says what they think','그래서 회의가 길어져요','so meetings run long'],
+  ['점심 메뉴 정하기','Pick lunch',3,1,'결정이 빨라요','decides fast','그래서 둘 다 "아무거나"라고 해요','so you both say “whatever”'],
+  ['마감 직전에 몰아서 하기','Cram before the deadline',0,4,'막판 집중력이 폭발해요','peaks at the last minute','그래서 둘 다 야근해요','so you both stay late'],
+  ['회의록 정리하기','Take meeting notes',2,3,'꼼꼼하게 기록해요','writes everything down','그래서 회의록이 없어요','so no one has the notes'],
+  ['새 툴 먼저 써 보기','Try the new tool first',0,1,'새로운 걸 먼저 만져 봐요','loves trying new things','그래서 둘 다 옛날 방식을 고집해요','so you both stick to the old way'],
+  ['커피 사 오기','Bring the coffee',2,1,'챙겨 주는 걸 좋아해요','loves taking care of people','그래서 커피는 각자 사 와요','so everyone buys their own'],
+  ['메일 답장 늦게 하기','Reply late to emails',4,0,'한 번 더 생각하고 답해요','thinks twice before replying','그래서 둘 다 "확인했습니다"만 보내요','so you both just send “Noted.”'],
+  ['칭찬 먼저 하기','Give credit first',1,2,'좋은 건 바로 말해요','says nice things right away','그래서 칭찬은 회식 때 몰아서 해요','so praise comes all at once']]},
+ {k:'bias',ko:'최애',en:'Bias',q:[
+  ['새벽까지 안 자기','Stay up till 3 a.m.',4,1,'밤이 되면 더 살아나요','comes alive at night','그래서 둘 다 새벽 감성이에요','so you are both night owls'],
+  ['같은 노래 100번 듣기','Replay one song 100 times',0,4,'한번 빠지면 끝까지 파요','goes all in once hooked','그래서 플레이리스트가 똑같아요','so your playlists match'],
+  ['무대에서 울컥하기','Tear up on stage',4,1,'감정이 깊고 진해요','feels things deeply','그래서 둘이 같이 울어요','so you cry together'],
+  ['먹방 찍기','Do a mukbang',2,1,'먹는 게 곧 행복이에요','food is happiness','그래서 둘 다 야식을 시켜요','so you both order late-night food'],
+  ['낯가리기','Be shy with strangers',3,4,'처음엔 조용히 지켜봐요','watches quietly at first','그래서 처음엔 둘 다 어색해요','so it’s awkward at first for both'],
+  ['애교 부리기','Do aegyo',4,1,'분위기를 말랑하게 만들어요','softens any room','그래서 애교 대결이 벌어져요','so it becomes an aegyo battle'],
+  ['연습 벌레 되기','Practice nonstop',3,2,'완벽해야 마음이 놓여요','rests only when it’s perfect','그래서 둘 다 연습실에 살아요','so you both live in the practice room'],
+  ['팬 서비스 잘하기','Nail the fan service',1,0,'사람들 반응에서 힘을 얻어요','feeds off a crowd','그래서 눈 맞춤 한 번에 난리가 나요','so one eye contact breaks the internet']]}
+];
+const BX={
+friend:[['연락','texting','{W가} 보낸 카톡 세 개에 {L는} "웅" 하나로 답해요.','Three texts from {W}. One “k” back from {L}.'],
+ ['사과','apologies','싸우고 나면 {W가} 먼저 "밥 먹을래?"로 백기를 들어요.','After a fight, the white flag (“wanna grab food?”) comes from {W}.'],
+ ['계획','planning','{W는} 엑셀로 일정을 짜고, {L는} 그 파일을 한 번도 안 열어요.','Itinerary spreadsheet: made by {W}, never opened by {L}.'],
+ ['지각','being late','{L는} 약속 장소에서 커피 두 잔째인데, {W는} "거의 다 왔어"를 세 번째 보내는 중이에요.','Second coffee for {L}. Third “almost there” from {W}.'],
+ ['메뉴','food picks','{W가} 고른 식당에 {L는} 군말 없이 따라가요. 사실 생각이 없었거든요.','Restaurant picked by {W}. Zero complaints, zero opinions from {L}.'],
+ ['눈물','tears','영화관 불이 켜지면 {W의} 눈만 빨개요.','Lights up, and only {W\'s} eyes are red.'],
+ ['단톡방','group chat','단톡방 메시지의 80%는 {W가} 보낸 거예요.','80% of the group chat? All {W}.'],
+ ['정산','bill splitting','{W는} 정산 링크를 보내고, {L는} 그걸 일주일 뒤에 눌러요.','Payment request from {W}. Tapped a week later by {L}.']],
+lover:[['고백','saying it first','{W가} "사랑해"를 먼저 말하고, {L는} "나도"로 묻어가요.','First “I love you” from {W}. A quick “me too” from {L}.'],
+ ['기념일','anniversaries','100일, 200일은 {W가} 챙기고, {L는} 그날 아침에 알아요.','Every anniversary tracked by {W}. Discovered that morning by {L}.'],
+ ['화해','making up','냉전은 {W가} 보낸 귀여운 이모티콘 하나로 끝나요.','Cold war, ended by one cute sticker from {W}.'],
+ ['데이트 코스','date plans','{W는} 지도에 핀을 스무 개 꽂아 두고, {L는} "아무 데나 좋아"라고 해요.','Twenty saved spots from {W}. “Anywhere’s fine” from {L}.'],
+ ['질투','jealousy','{W는} 괜찮다고 해 놓고 "그 사람 누구야?"를 세 번 물어요.','“It’s fine,” followed by three rounds of “who’s that?” from {W}.'],
+ ['꿀잠','falling asleep','통화 중에 숨소리만 들리면 {W가} 먼저 잠든 거예요.','Call goes quiet? {W} fell asleep first.'],
+ ['사진','photos','{L의} 인생 사진은 전부 {W가} 찍었어요. 정작 {W의} 사진은 다 흔들렸고요.','Every great photo of {L}: taken by {W}. Every photo of {W}: blurry.'],
+ ['애교','being cute','{W가} 애교 한 번 부리면 {L는} 결국 져 줘요.','One cute face from {W}, and it’s game over for {L}.']],
+spouse:[['리모컨','the remote','채널 결정권은 {W}에게 있어요. {L는} 휴대폰으로 딴 거 봐요.','Remote control: {W}. Watching something else on the phone: {L}.'],
+ ['명절','holidays','양가 명절 일정은 {W의} 머릿속에만 있어요.','Both families’ holiday plans live only in {W\'s} head.'],
+ ['택배','packages','현관 택배의 70%는 {W 거}예요. "이거 필요한 거야"라는 말과 함께요.','70% of the boxes at the door: {W\'s}, each one “something we needed.”'],
+ ['설거지','dishes','{W는} "이따 할게"라고 하는데, 그 이따는 다음 날 아침이에요.','“I’ll do them later,” says {W}. Later means tomorrow morning.'],
+ ['가계부','the budget','{W는} 가계부를 쓰고, {L는} 가계부에 적힐 일을 만들어요.','Budget kept by {W}. Plenty to track, thanks to {L}.'],
+ ['화해','making up','부부 싸움은 {W가} 끓여 온 라면 한 그릇으로 끝나요.','Fights end with a bowl of ramen made by {W}.'],
+ ['냉장고','the fridge','냉장고 속 반찬통 위치는 {W}만 알아요.','Where anything is in the fridge? Ask {W}.'],
+ ['집들이','hosting','{W는} 사람을 부르고, {L는} 그날 청소를 해요.','Guests invited by {W}. Cleaning done by {L}.']],
+family:[['잔소리','nagging','{W의} 잔소리는 "밥은 먹었어?"로 시작해서 인생 얘기로 끝나요.','{W\'s} nagging: starts with “did you eat?”, ends with life advice.'],
+ ['전화','calls','가족 안부 연락은 늘 {W}부터 시작해요.','Family check-ins? Always started by {W}.'],
+ ['명절 요리','holiday cooking','명절 음식은 {W가} 하고, {L는} 전 부치는 척하다 집어 먹어요.','Holiday food cooked by {W}. “Helping” (snacking) by {L}.'],
+ ['옛날 얘기','old stories','{W가} 옛날 얘기를 꺼내면 {L는} "그건 아니었거든?" 하고 반박해요.','Old stories from {W}. “That’s not how it went” from {L}.'],
+ ['고집','stubbornness','{W가} 한번 정하면 가족회의는 거기서 끝이에요.','One decision from {W}, and the family meeting is over.'],
+ ['용돈','extra cash','"괜찮다니까"도 {W의} 봉투는 못 이겨요.','The envelope from {W} always beats “no, really, it’s fine.”'],
+ ['가족사진','family photos','"다 같이 한 장만!"을 외치는 건 늘 {W예요}.','“Just one family photo!” Always {W}.'],
+ ['소파 낮잠','sofa naps','TV를 켜 놓고 제일 먼저 잠드는 건 {W예요}.','First asleep with the TV on: {W}.']],
+work:[['반박','pushback','회의가 길어지는 이유의 절반은 {W의} "근데요"예요.','Half of every long meeting: {W\'s} “but actually.”'],
+ ['점심','lunch','점심은 {W가} 고르고, {L는} 그 식당 단골이 돼요.','Lunch picked by {W}. New regular at that place: {L}.'],
+ ['벼락치기','deadlines','{W는} 마감 전날 밤 11시에 제일 빛나요.','Peak productivity for {W}: 11 p.m. the night before the deadline.'],
+ ['회의록','notes','회의가 끝나면 {W의} 회의록이 곧 팀의 기억이 돼요.','After every meeting, {W\'s} notes become the team’s memory.'],
+ ['새 툴','new tools','{W가} 새 툴을 깔면, {L는} 사용법을 {W}한테 물어봐요.','New tool installed by {W}. Questions about it from {L}.'],
+ ['커피','coffee runs','{W} 손에는 늘 커피가 두 잔 있어요. 하나는 {L 거}예요.','Two coffees in {W\'s} hands. One for {L}.'],
+ ['답장','replies','{W의} 답장은 늦지만 길고 완벽해요.','{W\'s} replies: late, but long and perfect.'],
+ ['칭찬','credit','{L의} 성과를 제일 먼저 자랑하고 다니는 건 {W예요}.','First to brag about {L\'s} wins: {W}.']],
+bias:[['새벽','late nights','새벽 3시에도 {W는} 아직 깨어 있어요.','3 a.m. and still wide awake: {W}.'],
+ ['반복 재생','replays','한 곡 반복 재생 기록은 {W가} 이겨요.','One-song-on-repeat record holder: {W}.'],
+ ['눈물','tears','엔딩 무대에서 먼저 우는 건 {W예요}.','First to cry at the final stage: {W}.'],
+ ['먹방','mukbang','{W의} 먹방을 보다가 {L}도 결국 야식을 시켜요.','{W\'s} mukbang → late-night delivery for {L}.'],
+ ['낯가림','shyness','처음 만나면 더 조용한 쪽은 {W예요}.','The quiet one at first meetings: {W}.'],
+ ['애교','aegyo','{W의} 애교 한 번에 {L의} 하루가 녹아요.','One aegyo from {W}, and {L\'s} whole day melts.'],
+ ['연습','practice','연습실 불을 마지막에 끄는 건 {W예요}.','Last one to turn off the practice-room lights: {W}.'],
+ ['팬서비스','fan service','눈 맞춤 한 번으로 난리를 만드는 건 {W예요}.','Chaos from a single wink: {W}.']]
+};
+
+const BUI={ko:{tie:'비김',why:(w,e,t)=>`${w} 쪽이 ${e} 기운이 더 많아요. ${t}.`,tw:t=>`두 사람 기운이 비슷해요. ${t}.`,fp:'팩폭',sv:'이 결과 이미지로 저장',rl:'오늘의 팩폭',nl:'둘 중 누가 더?',el:['나무','불','흙','쇠','물']},
+ en:{tie:'Tie',why:(w,e,t)=>`${bcap(w)}: more ${e} → ${t}.`,tw:t=>`Evenly matched, ${t}.`,fp:'Roast',sv:'Save this as an image',rl:'Today’s roasts',nl:'Who’s more likely to…',el:['Wood','Fire','Earth','Metal','Water']}};
+const bcap=t=>t.charAt(0).toUpperCase()+t.slice(1);
+const bjong=w=>{const c=w.charCodeAt(w.length-1);return c>=0xAC00&&c<=0xD7A3&&(c-0xAC00)%28>0};
+function bko(t,W,L){return t.replace(/\{([WL])( 거|[는가의를]|예요)?\}/g,(m,k,j)=>{const n=k=='W'?W:L,b=bjong(n);
+ if(!j)return n;if(n=='나')return{'는':'나는','가':'내가','의':'내','를':'나를','예요':'나예요',' 거':'내 거'}[j];
+ return n+({'는':b?'은':'는','가':b?'이':'가','의':'의','를':b?'을':'를','예요':b?'이에요':'예요',' 거':' 거'}[j])})}
+function ben(t,W,L){t=t.replace(/\{([WL])('s)?\}/g,(m,k,p)=>{const n=k=='W'?W:L;return p?(n=='you'?'your':n+"'s"):n});return t.replace(/(^|[.?!]\s+)([a-z])/g,(m,a,b)=>a+b.toUpperCase())}
+let WHO_LAST=null;
 function whoHTML(me,th,A,c){
- const sc=(a,w)=>w.reduce((s,k,e)=>s+k*a[e],0),x=MX[LANG];
- return x.wq.map((q,i)=>{const d=sc(A.a,WHW[i])-sc(A.b,WHW[i]),mine=d>0||(d==0&&(me.ds+th.db+i)%2==0),p=mine?me:th;
-  return`<div class="who sk"><span class="wq">${q}</span><div class="ww"><span class="me" style="--c:${EC[se(p.ds)]}">${gzsvg(p.ds,p.db,'')}</span><b>${mine?c.you:c.lab}</b></div></div>`}).join('');
+ const ko=LANG=='ko',ri=REL>5?0:REL,set=BQ[ri],ex=BX[set.k],u=BUI[LANG];
+ const MN=ko?'나':'you',TN=ko?c.lab:REL_EN[REL][1];
+ const sc=(a,q)=>2*a[q[2]]+a[q[3]];
+ const seed=(me.ds*7+me.db*3+th.ds*5+th.db*11+REL*13),k=[1,3,5,7][seed%4],o=seed%8;
+ const pick=set.q.map((q,i)=>({q,i,r:(i*k+o)%8})).sort((a,b)=>a.r-b.r).slice(0,6);
+ const rs=pick.map(({q,i})=>{const a=sc(A.a,q)+1,b=sc(A.b,q)+1,p=Math.round(a/(a+b)*100),w=Math.abs(p-50)<=5?0:p>50?1:2,x=ex[i];
+  const W=w==1?MN:TN,Lo=w==1?TN:MN;
+  const roast=w==0?'':(ko?bko(x[2],W,Lo):ben(x[3],W,Lo));
+  const why=w==0?u.tw(ko?q[6]:q[7]):u.why(W,u.el[q[2]],ko?q[4]:q[5]);
+  return{q,x,p,w,W,roast,why}});
+ const disp=n=>ko?n:bcap(n);
+ const av=(p)=>`<span class="me" style="--c:${EC[se(p.ds)]}">${gzsvg(p.ds,p.db,'')}</span>`;
+ const html=rs.map(r=>`<div class="who sk"><div class="wh"><span class="wq">${ko?r.q[0]:r.q[1]}</span>${r.w==0?`<span class="wb">${u.tie}</span>`:`<span class="wb">${av(r.w==1?me:th)}${disp(r.W)}</span>`}</div><div class="wbar"><span class="a" style="width:${r.p}%;background:${EC[se(me.ds)]}">${disp(MN)} ${r.p}%</span><span class="b" style="width:${100-r.p}%;background:${EC[se(th.ds)]}">${100-r.p}% ${disp(TN)}</span></div><p class="why">${r.why}</p>${r.w?`<p class="rst"><b>${u.fp}</b>${r.roast}</p>`:''}</div>`).join('');
+ // summary title
+ const A1=rs.filter(r=>r.w==1).sort((a,b)=>b.p-a.p),B1=rs.filter(r=>r.w==2).sort((a,b)=>a.p-b.p),nn=r=>r.x[ko?0:1];
+ let title;
+ if(ko){const t=r=>nn(r)+(bjong(nn(r))?'은':'는');
+  if(A1.length&&B1.length)title=`${t(A1[0])} ${MN}, ${t(B1[0])} ${TN}`;else{const S2=A1.length?A1:B1,w=A1.length?MN:TN;title=S2.length>1?`${nn(S2[0])}도 ${nn(S2[1])}도 다 ${w}`:S2.length?`${t(S2[0])} ${w}`:'모든 게 반반인 사이'}}
+ else{if(A1.length&&B1.length)title=`${bcap(nn(A1[0]))}: ${bcap(MN)}. ${bcap(nn(B1[0]))}: ${bcap(TN)}.`;else{const S2=A1.length?A1:B1,w=A1.length?MN:TN;title=S2.length>1?`${bcap(nn(S2[0]))} and ${nn(S2[1])}? All ${w}.`:S2.length?`${bcap(nn(S2[0]))}: ${bcap(w)}.`:'Fifty-fifty on everything.'}}
+ const top=rs.filter(r=>r.w).sort((a,b)=>Math.abs(b.p-50)-Math.abs(a.p-50)).slice(0,3).map(r=>r.roast);
+ const lines=rs.map(r=>`${ko?r.q[0]:r.q[1]} → ${r.w==0?u.tie:disp(r.W)+' '+(r.w==1?r.p:100-r.p)+'%'}`);
+ WHO_LAST={title,top,lines,me,th,c,u};
+ return html+`<div class="acts" style="margin-top:16px"><button type="button" id="wsv">${u.sv}</button></div>`;
 }
+function saveWho(){const w=WHO_LAST;if(!w)return;const ko=LANG=='ko';
+ rmSave({name:'readle-me-who.png',color:'#FBEFD9',discs:[EC[se(w.me.ds)],EC[se(w.th.ds)]],join:'×',svgs:[GZI(w.me.ds,w.me.db),GZI(w.th.ds,w.th.db)],kicker:w.u.nl,tag:w.c.head,title:w.title,
+  quoteLabel:w.u.rl,quote:w.top,noteLabel:w.u.nl,note:w.lines})}
+
 function matchLoading(me,th,done){
  if(reduce){done();return}
  const x=MX[LANG];let k=0;
@@ -967,6 +1111,7 @@ function renderMatch(me,th,quiet){
  const txt=`${c.head}: ${r.v} (${c.grade(r.v)})\n${c.f(s.t)}\n${u.sc.map((n,i)=>`${n} ${A.subs[i]}`).join(' · ')}\n${c.roast}: ${roast}`;
  $('mcp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(txt);$('mcpm').textContent=u.copied}catch(e){$('mcpm').textContent=txt}});
  $('msv').addEventListener('click',()=>rmSave({name:'readle-me-match.png',color:'#FCF1CB',discs:[EC[se(me.ds)],EC[se(th.ds)]],join:'♥',svgs:[GZI(me.ds,me.db),GZI(th.ds,th.db)],tag:c.head,title:c.f(s.t),sub:`${c.you} ${S[me.ds]}${B[me.db]} · ${c.lab} ${S[th.ds]}${B[th.db]}`,score:r.v,scoreLabel:c.grade(r.v),quoteLabel:c.roast,quote:roast,noteLabel:c.todo,note:todo}));
+ {const ws=$('wsv');if(ws)ws.addEventListener('click',saveWho)}
  $('magain').addEventListener('click',()=>{LASTM=null;$('mres').innerHTML='';scrollTo({top:0,behavior:reduce?'auto':'smooth'})});
  const lc=$('mlcopy');if(lc)lc.addEventListener('click',async()=>{const v=$('mlink').value;try{await navigator.clipboard.writeText(v);$('mlmsg').textContent=u.lnkD}catch(e){$('mlink').select();$('mlmsg').textContent=v}});
 }
@@ -987,7 +1132,7 @@ applyLang();
 <script>
 const LOGO=getComputedStyle(document.documentElement).getPropertyValue('--lgo').replace(/^.*base64,|\).*$/g,'').trim();
 window.rmSave=async function(o){
- const W=1080,H0=1350,LK=(o.lucky||[]).length,H=(LK||o.note)?2400:H0,P='#30263A',M='#FFFCF6',MU='#6E6478',FD='Fredoka, Nunito, "Noto Sans KR", sans-serif',NU='Nunito, "Noto Sans KR", sans-serif';
+ const W=1080,H0=1350,LK=(o.lucky||[]).length,H=(LK||o.note||Array.isArray(o.quote))?2400:H0,P='#30263A',M='#FFFCF6',MU='#6E6478',FD='Fredoka, Nunito, "Noto Sans KR", sans-serif',NU='Nunito, "Noto Sans KR", sans-serif';
  const ko=/^ko/.test(document.documentElement.lang);
  const L=ko?{h:'이미지로 저장',s:'저장 · 공유하기',d:'다운로드',hint:'휴대폰에서는 이미지를 길게 눌러서 사진첩에 저장할 수도 있어요.',x:'닫기',foot:'나도 읽어 보기 · readle-me.com'}
           :{h:'Save as image',s:'Save · Share',d:'Download',hint:'On your phone, you can also press and hold the image to save it to your photos.',x:'Close',foot:'Get your own read · readle-me.com'};
@@ -1020,11 +1165,12 @@ window.rmSave=async function(o){
  x.fillStyle=P;x.font='700 66px '+FD;const tl=cut(wrap(txt(o.title),tmax),3);tl.forEach((l,i)=>x.fillText(l,80,y+i*74));y+=tl.length*74-8;
  if(o.sub){x.font='700 31px '+NU;x.fillStyle=MU;cut(wrap(txt(o.sub),tmax),2).forEach(l=>{y+=44;x.fillText(l,80,y)})}
  y=Math.max(y,hasS?ay+ah+262:0)+40;
- if(o.quote){x.font='700 32px '+NU;const room=H0-140-y-86,ql=cut(wrap(txt(o.quote),W-160-72),Math.max(1,Math.floor(room/46)));const bh=86+ql.length*46;
+ if(o.quote){x.font='700 32px '+NU;const room=H0-140-y-86,ql=Array.isArray(o.quote)?o.quote.flatMap(q=>wrap('• '+txt(q),W-160-72)):cut(wrap(txt(o.quote),W-160-72),Math.max(1,Math.floor(room/46)));const bh=86+ql.length*46;
    rr(80,y,W-160,bh,34);x.fillStyle='#FCF1CB';x.fill();x.strokeStyle=P;x.lineWidth=4;x.stroke();
    x.fillStyle=P;x.font='800 24px '+NU;x.fillText(txt(o.quoteLabel||'').toUpperCase(),116,y+50);x.font='700 32px '+NU;ql.forEach((l,i)=>x.fillText(l,116,y+98+i*46));y+=bh}
  let FH=H0;
- if(o.note){y+=28;x.font='700 32px '+NU;const nl=cut(wrap(txt(o.note),W-160-72),5),nh=86+nl.length*46;
+ if(Array.isArray(o.quote))FH=Math.max(H0,y+150);
+ if(o.note){y+=28;x.font='700 32px '+NU;const nl=Array.isArray(o.note)?o.note.flatMap(q=>wrap(txt(q),W-160-72)):cut(wrap(txt(o.note),W-160-72),5),nh=86+nl.length*46;
    rr(80,y,W-160,nh,34);x.fillStyle='#DCEFD6';x.fill();x.strokeStyle=P;x.lineWidth=4;x.stroke();
    x.fillStyle=P;x.font='800 24px '+NU;x.fillText(txt(o.noteLabel||'').toUpperCase(),116,y+50);x.font='700 32px '+NU;nl.forEach((l,i)=>x.fillText(l,116,y+98+i*46));y+=nh;FH=Math.max(H0,y+150)}
  if(LK){y+=58;x.fillStyle=P;x.font='800 26px '+NU;x.fillText(txt(o.luckyLabel||'Lucky charms').toUpperCase(),84,y);y+=26;

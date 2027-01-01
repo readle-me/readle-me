@@ -1268,7 +1268,7 @@ window.addEventListener('load',function(){document.querySelectorAll('.seg.hasdh'
 <script>
 const LOGO=getComputedStyle(document.documentElement).getPropertyValue('--lgo').replace(/^.*base64,|\).*$/g,'').trim();
 window.rmSave=async function(o){
- const W=1080,H0=1350,LK=(o.lucky||[]).length,H=(LK||o.note)?2400:H0,P='#30263A',M='#FFFCF6',MU='#6E6478',FD='Fredoka, Nunito, "Noto Sans KR", sans-serif',NU='Nunito, "Noto Sans KR", sans-serif';
+ const W=1080,H0=1350,LK=(o.lucky||[]).length,H=(LK||o.note||Array.isArray(o.quote))?2400:H0,P='#30263A',M='#FFFCF6',MU='#6E6478',FD='Fredoka, Nunito, "Noto Sans KR", sans-serif',NU='Nunito, "Noto Sans KR", sans-serif';
  const ko=/^ko/.test(document.documentElement.lang);
  const L=ko?{h:'이미지로 저장',s:'저장 · 공유하기',d:'다운로드',hint:'휴대폰에서는 이미지를 길게 눌러서 사진첩에 저장할 수도 있어요.',x:'닫기',foot:'나도 읽어 보기 · readle-me.com'}
           :{h:'Save as image',s:'Save · Share',d:'Download',hint:'On your phone, you can also press and hold the image to save it to your photos.',x:'Close',foot:'Get your own read · readle-me.com'};
@@ -1301,11 +1301,12 @@ window.rmSave=async function(o){
  x.fillStyle=P;x.font='700 66px '+FD;const tl=cut(wrap(txt(o.title),tmax),3);tl.forEach((l,i)=>x.fillText(l,80,y+i*74));y+=tl.length*74-8;
  if(o.sub){x.font='700 31px '+NU;x.fillStyle=MU;cut(wrap(txt(o.sub),tmax),2).forEach(l=>{y+=44;x.fillText(l,80,y)})}
  y=Math.max(y,hasS?ay+ah+262:0)+40;
- if(o.quote){x.font='700 32px '+NU;const room=H0-140-y-86,ql=cut(wrap(txt(o.quote),W-160-72),Math.max(1,Math.floor(room/46)));const bh=86+ql.length*46;
+ if(o.quote){x.font='700 32px '+NU;const room=H0-140-y-86,ql=Array.isArray(o.quote)?o.quote.flatMap(q=>wrap('• '+txt(q),W-160-72)):cut(wrap(txt(o.quote),W-160-72),Math.max(1,Math.floor(room/46)));const bh=86+ql.length*46;
    rr(80,y,W-160,bh,34);x.fillStyle='#FCF1CB';x.fill();x.strokeStyle=P;x.lineWidth=4;x.stroke();
    x.fillStyle=P;x.font='800 24px '+NU;x.fillText(txt(o.quoteLabel||'').toUpperCase(),116,y+50);x.font='700 32px '+NU;ql.forEach((l,i)=>x.fillText(l,116,y+98+i*46));y+=bh}
  let FH=H0;
- if(o.note){y+=28;x.font='700 32px '+NU;const nl=cut(wrap(txt(o.note),W-160-72),5),nh=86+nl.length*46;
+ if(Array.isArray(o.quote))FH=Math.max(H0,y+150);
+ if(o.note){y+=28;x.font='700 32px '+NU;const nl=Array.isArray(o.note)?o.note.flatMap(q=>wrap(txt(q),W-160-72)):cut(wrap(txt(o.note),W-160-72),5),nh=86+nl.length*46;
    rr(80,y,W-160,nh,34);x.fillStyle='#DCEFD6';x.fill();x.strokeStyle=P;x.lineWidth=4;x.stroke();
    x.fillStyle=P;x.font='800 24px '+NU;x.fillText(txt(o.noteLabel||'').toUpperCase(),116,y+50);x.font='700 32px '+NU;nl.forEach((l,i)=>x.fillText(l,116,y+98+i*46));y+=nh;FH=Math.max(H0,y+150)}
  if(LK){y+=58;x.fillStyle=P;x.font='800 26px '+NU;x.fillText(txt(o.luckyLabel||'Lucky charms').toUpperCase(),84,y);y+=26;
