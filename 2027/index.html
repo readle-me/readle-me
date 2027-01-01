@@ -193,6 +193,57 @@ body :is(h1,h2,h3),.disp{font-family:Fredoka,Nunito,"Noto Sans KR",sans-serif;fo
 .rmsv-b>:first-child{background:var(--acc);color:var(--on)}.rmsv-b>:not(:first-child){background:none;color:var(--ink)}
 .rmsv-x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:none;color:var(--ink);font-size:30px;line-height:1;cursor:pointer}
 </style>
+<style>
+.nyqa{display:grid;gap:12px}
+.nyq{padding:16px 18px}
+.nyq h3{font-size:19px;margin:0;text-transform:none;letter-spacing:0}
+.nyv{display:inline-block;margin-top:10px;border:2px solid var(--ink);border-radius:999px;padding:3px 12px;font-weight:900;font-size:14px;color:#30263A}
+.nyv0{background:#DCEFD6}.nyv1{background:#FCEDB6}.nyv2{background:#F8D9D2}
+.nyq p{margin:8px 0 0}
+.nymo{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-weight:800;font-size:14px}
+.nymo span{border:2px solid var(--ink);border-radius:10px;padding:2px 10px}
+.nyan{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:560px){.nyan{grid-template-columns:1fr}}
+.nyac{padding:16px;text-align:center}
+.nyac>small{display:inline-block;border-radius:999px;padding:2px 12px;font-weight:900;font-size:13px;border:2px solid var(--ink);color:#30263A}
+.nyg>small{background:#DCEFD6}.nyc>small{background:#F8D9D2}
+.nyims{display:flex;justify-content:center;gap:6px;margin:12px 0 6px}
+.nyims img{width:64px;height:64px;border-radius:50%;border:2px solid var(--ink);padding:3px;background:var(--bg)}
+.nyac>b{display:block;font-size:18px}
+.nyyr{font-size:13px;color:var(--mut);margin:4px 0 0;text-align:left}
+.nyyr strong{color:var(--ink)}
+.nyac>p:last-child{font-size:14px;text-align:left;margin:10px 0 0}
+.nyrt{list-style:none;margin:0;padding:6px 16px;counter-reset:r}
+.nyrt li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px dashed var(--mut);counter-increment:r}
+.nyrt li:last-child{border-bottom:0}
+.nyrt li::before{content:counter(r);flex:none;width:28px;height:28px;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:14px}
+.nyrt li b{display:block}.nyrt li small{color:var(--mut);font-size:14px}
+.nych{font-size:22px;margin:28px 0 0;text-transform:none;letter-spacing:0}
+.nytabs{display:flex;gap:8px;margin:0 0 14px}
+.nytabs button{border:2px solid var(--ink);border-radius:999px;background:var(--card);padding:6px 14px;font-weight:800;color:var(--ink);font-family:inherit;cursor:pointer}
+.nytabs button[aria-pressed=true]{background:var(--ink);color:var(--card)}
+.nycw{max-width:360px;margin:0 auto}
+.nytc{position:relative;aspect-ratio:720/1010;border:4px solid #30263A;border-radius:26px;background:var(--dc);box-shadow:8px 8px 0 #30263A;padding:12px;overflow:hidden;container-type:inline-size;color:#30263A}
+.nytc::before{content:"";position:absolute;inset:0;background:linear-gradient(125deg,transparent 30%,rgba(255,255,255,.55) 45%,rgba(255,230,250,.4) 52%,rgba(210,240,255,.45) 58%,transparent 70%)}
+.nyti{position:relative;height:100%;border:3px solid #30263A;border-radius:16px;background:var(--mc);padding:4.5cqw 5cqw;display:flex;flex-direction:column}
+.nytt{display:flex;justify-content:space-between;align-items:center;gap:6px}
+.nytt small{display:block;font-weight:800;font-size:3.2cqw;letter-spacing:.12em;opacity:.7}
+.nytt b{font-family:Fredoka,"Noto Sans KR",sans-serif;font-weight:700;font-size:8cqw;line-height:1.05;white-space:nowrap}
+:lang(ko) .nytt b{font-family:"Noto Sans KR",sans-serif;font-weight:900}
+.nytt i{flex:none;width:13cqw;height:13cqw;border-radius:50%;background:#fff;border:3px solid #30263A;display:grid;place-items:center}
+.nytt i img{width:80%}
+.nyart{margin-top:3cqw;height:46cqw;border:3px solid #30263A;border-radius:12px;background:radial-gradient(circle at 50% 55%,#fff 0,#fff 30%,var(--mc) 75%);display:grid;place-items:center}
+.nyart img{width:44cqw}
+.nychip{margin-top:3cqw;align-self:flex-start;background:#30263A;color:#FFFCF6;border-radius:99px;padding:.6cqw 3.4cqw;font-weight:800;font-size:3.5cqw}
+.nyab{margin-top:3.4cqw}.nyab b{font-weight:900;font-size:5cqw}
+.nyab ol{margin:1.6cqw 0 0;padding-left:5.5cqw;font-weight:700;font-size:4.5cqw;line-height:1.55}
+.nytf{margin-top:auto;border-top:2px dashed #30263A;padding-top:2cqw;display:flex;justify-content:space-between;gap:8px;font-weight:800;font-size:3.2cqw}
+.nytf2{border:0;padding-top:1cqw;margin-top:0}
+.nysv{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+.nysv button{border:2px solid var(--ink);border-radius:999px;background:var(--ink);color:var(--card);padding:12px 20px;font-weight:900;font-family:inherit;font-size:16px;cursor:pointer}
+.nysv button+button{background:var(--card);color:var(--ink)}
+</style>
+
 </head>
 <body>
 <header class="rmh"><a class="logo" href="/" aria-label="readle me. home"><span class="lgo" aria-hidden="true"></span></a><nav class="rmn" id="rmn" aria-label="Menu" lang="en"><a href="/2027/" aria-current="page">2027 Fortune</a><a href="/card/">Read Me</a><span title="Coming soon">Riddle Me<i>soon</i></span><a href="/daily/">Daily Me</a><a href="/match/">Match Me</a></nav><div class="lang" role="group" aria-label="Language"><button type="button" id="len" aria-pressed="true">EN</button><button type="button" id="lko" aria-pressed="false">한국어</button></div><button type="button" class="rmmb" id="rmmb" aria-label="Menu" aria-expanded="false" aria-controls="rmn"><svg class="b" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><svg class="x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button></header>
@@ -831,7 +882,7 @@ function dec(c){if(!/^[0-9a-z]{8}$/.test(c))return null;const v=[0,2,4,6].map(i=
  const P=x=>[x%10,x%12];const[ys,yb]=P(v[0]),[ms,mb]=P(v[1]),[ds,db]=P(v[2]);const[hs,hb]=v[3]==60?[null,null]:P(v[3]);return{ys,yb,ms,mb,ds,db,hs,hb}}
 const shareBase=()=>{try{if(window.top!==window||!/^https?:$/.test(location.protocol))return SHARE_BASE}catch(e){return SHARE_BASE}return location.href.split('#')[0]};
 const RK='flskwio';let REL=0,PAIR=null,FRIEND=null;
-const readPair=()=>{const m=/^#pair-([0-9a-z]{8})(?:-([fclskwio]))?$/.exec(location.hash||'');PAIR=m?dec(m[1]):null;if(PAIR&&m[2])REL=RK.indexOf(m[2]=='c'?'l':m[2])};
+const readPair=()=>{const m=/^#pair-([0-9a-z]{8})(?:-([fclskwio]))?$/.exec(location.hash||'');PAIR=null;if(PAIR&&m[2])REL=RK.indexOf(m[2]=='c'?'l':m[2])};
 readPair();
 function counts(p){const c=[0,0,0,0,0];[p.ys,p.ms,p.ds,p.hs].filter(v=>v!==null).forEach(s=>c[se(s)]++);[p.yb,p.mb,p.db,p.hb].filter(v=>v!==null).forEach(b=>c[BE[b]]++);return c}
 function compat(me,fr){
@@ -1103,6 +1154,139 @@ function applyLang(){
 $('len').addEventListener('click',()=>{LANG='en';try{localStorage.setItem('saju-lang','en')}catch(e){}applyLang()});
 $('lko').addEventListener('click',()=>{LANG='ko';try{localStorage.setItem('saju-lang','ko')}catch(e){}applyLang()});
 
+/* ---------- 2027 Q&A, signs, lucky routine, charm card ---------- */
+const NYBE=[4,2,0,0,2,1,1,2,3,3,2,4],NYHAP=[1,0,11,10,9,8,7,6,5,4,3,2],NYWJ=[7,6,9,8,11,10,1,0,3,2,5,4];
+const NYGUI=[[1,7],[0,8],[11,9],[11,9],[1,7],[0,8],[1,7],[2,6],[5,3],[5,3]];
+const NYANI={ko:['쥐','소','호랑이','토끼','용','뱀','말','양','원숭이','닭','개','돼지'],en:['Rat','Ox','Tiger','Rabbit','Dragon','Snake','Horse','Sheep','Monkey','Rooster','Dog','Pig']};
+const NYEL={ko:['나무','불','흙','쇠','물'],en:['Wood','Fire','Earth','Metal','Water']};
+const NYMO={ko:['2월','3월','4월','5월','6월','7월','8월','9월','10월','11월','12월','1월'],en:['Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec','Jan']};
+const NYTOP=[
+ {g:[3,1],ch:1,ko:['이직, 해도 될까?',"좋아요, 움직여 보세요. 올해는 일 쪽 기운이 힘을 실어 줘서, 준비한 만큼 좋은 자리로 이어져요.","타이밍을 골라서 움직이세요. 아무 때나보다는 추천 달에 지원하고 면접 보는 게 훨씬 유리해요.","올해는 실력을 쌓는 해예요. 급하게 옮기기보다 포트폴리오와 인맥을 다져 두면 내년에 더 좋은 제안이 와요."],
+  en:['Should I change jobs?',"Go for it. Career energy is on your side this year, so your prep turns into a better seat.","Pick your moment. Apply and interview in your best months rather than whenever.","Build this year, move next year. Sharpen your portfolio and network first."]},
+ {g:[2,3],lv:1,ko:['올해 연애 시작할 수 있을까?',"인연이 가까이 와 있어요. 소개나 모임은 일단 나가 보세요. 올해는 먼저 움직이는 쪽이 이겨요.","기회는 있어요. 다만 아무 때나 오진 않으니, 추천 달에 약속을 몰아 잡아 보세요.","올해는 나를 가꾸는 해에 가까워요. 취미와 일상을 즐기다 보면, 그 모습에 끌린 사람이 먼저 다가와요."],
+  en:['Will I start dating someone?',"Someone’s closer than you think. Say yes to set-ups and invites; whoever moves first wins.","The chance is there, just not every month. Stack your plans in your best months.","This is more of a glow-up year. Enjoy your own life and the right person will notice."]},
+ {g:[2],mn:1,ko:['돈, 모일까?',"모여요. 올해는 돈 기운이 잘 붙는 해라, 자동이체 하나만 걸어 둬도 연말 통장이 달라져요.","들어오는 만큼 나가기도 해요. 추천 달에 목돈을 만들고, 나머지 달엔 지출을 묶어 두세요.","큰돈보다 새는 돈을 막는 해예요. 구독과 충동구매만 정리해도 올해는 성공이에요."],
+  en:['Will I finally save money?',"Yes. Money sticks to you this year. One automatic transfer will change your December balance.","It comes in and goes out. Build the lump sum in your best months and lock spending the rest.","Plug the leaks this year. Cut the subscriptions and impulse buys and call it a win."]},
+ {g:[4],ch:1,ko:['이사해도 괜찮을까?',"움직일 운이 들어와 있어요. 새집이 새 운을 데려오는 해라, 미뤄 둔 이사라면 올해가 좋아요.","가능해요. 계약은 추천 달에 하고, 서류는 두 번씩 확인하세요.","올해는 지금 자리를 다듬는 게 좋아요. 이사 대신 방 구조를 바꾸면 비슷한 효과가 나요."],
+  en:['Is it a good year to move?',"Moving energy is in. A new place brings new luck, so if you’ve been putting it off, this is the year.","Doable. Sign in your best months and double-check every document.","Stay and refresh. Rearranging your room gives a similar reset."]},
+ {g:[4,3],ko:['시험, 붙을까?',"공부운이 좋아요. 올해 준비한 시험이나 자격증은 결과로 남아요.","노력한 만큼 나와요. 추천 달에 집중 기간을 잡으면 효율이 확 올라가요.","집중력이 흩어지기 쉬운 해예요. 목표를 하나로 좁히고, 같이 공부할 사람을 만드세요."],
+  en:['Will I pass that exam?',"Study luck is strong. Whatever you prep for this year shows up in results.","You’ll get out what you put in. Plan your crunch in your best months.","Focus scatters easily this year. Narrow it to one goal and find a study buddy."]},
+ {g:[1,2],ko:['사이드 프로젝트, 시작해도 될까?',"시작하세요. 올해는 아이디어가 돈과 결과로 이어지기 쉬운 해예요.","작게 시작하세요. 추천 달에 첫 버전을 내고, 반응을 보며 키우면 돼요.","올해는 기획하고 준비하는 해예요. 아이디어를 모아 두면 내년에 제대로 터져요."],
+  en:['Should I start that side project?',"Start it. Ideas turn into money and results easily this year.","Start small. Launch a first version in your best months and grow it from there.","Plan this year. Collect ideas now and launch next year."]}
+];
+const NYRT=[
+ [['화분 하나 끝까지 키우기','Keep one houseplant alive'],['아침 산책 20분','20-minute morning walks'],['온라인 강의 하나 끝까지 듣기','Finish one online course'],['공원에서 피크닉하기','Have a picnic in the park'],['독서 모임 들어가기','Join a book club']],
+ [['한 달에 한 번 해 뜨는 것 보기','Catch one sunrise a month'],['공연이나 페스티벌 가기','Go to a concert or festival'],['러닝 시작하기','Start running'],['친구 불러서 집밥 먹기','Host a dinner at home'],['내가 만든 걸 SNS에 올리기','Post your own work online']],
+ [['가족 얼굴 자주 보러 가기','Visit family more often'],['도자기나 베이킹 클래스 듣기','Take a pottery or baking class'],['가벼운 등산 다니기','Go on easy hikes'],['나만의 주말 루틴 만들기','Build a weekend routine'],['허브나 채소 길러 보기','Grow a few herbs']],
+ [['방 하나 싹 비우고 정리하기','Declutter one room completely'],['은 액세서리 하나 착용하기','Wear one silver piece'],['가계부 시작하기','Start a budget'],['운동 기록 남기기','Track your workouts'],['전시회 가기','Visit an exhibition']],
+ [['바다 여행 한 번 가기','Take one trip to the sea'],['수영 배우기','Learn to swim'],['자기 전에 일기 쓰기','Journal before bed'],['물 자주 마시기','Drink more water'],['반신욕이나 스파 하는 날','A bath or spa day']]
+];
+const NYCH=[{n:['나무 부적','Tree Charm'],st:0,mc:'#CFE6BE',dc:'#7FB36A',col:['초록','green'],num:'3 · 8',dir:['동쪽','east']},
+ {n:['태양 부적','Sun Charm'],st:2,mc:'#FFD0C2',dc:'#EE8A74',col:['빨강','red'],num:'2 · 7',dir:['남쪽','south']},
+ {n:['산 부적','Mountain Charm'],st:4,mc:'#FBE6AE',dc:'#E2B653',col:['노랑','yellow'],num:'5 · 10',dir:['중앙','center']},
+ {n:['보석 부적','Gem Charm'],st:7,mc:'#E7E3F0',dc:'#A99FC0',col:['흰색','white'],num:'4 · 9',dir:['서쪽','west']},
+ {n:['바다 부적','Ocean Charm'],st:8,mc:'#CFE2F6',dc:'#6E9BD3',col:['남색','navy'],num:'1 · 6',dir:['북쪽','north']}];
+const NYUI={
+ ko:{qh:'2027 고민 상담소',qs:'올해 제일 많이 묻는 질문에 사주로 답해 드려요.',v:['GO · 해 보세요','타이밍 보고','올해는 준비'],mo:'추천 달',
+  ah:'올해의 귀인 띠 · 조심할 띠',as:'주변 사람 띠를 떠올려 보세요. 생각나는 얼굴이 있을 거예요.',good:'귀인 띠',care:'조심할 띠',yrs:y=>y.join(' · ')+'년생',
+  gp:'막힐 때 길을 터 주는 사람이에요. 사주에서는 천을귀인이라고 해서, 이 띠 선배나 친구의 조언은 꼭 들어 보는 게 좋아요.',
+  cp:'나쁜 사람이라는 뜻은 아니에요. 말이 엇갈리기 쉬우니 돈 거래나 큰 약속은 한 번 더 확인하세요.',cw:['내 띠와 정면으로 부딪혀요(충).','내 일지와 부딪혀요(충).','괜히 서운해지기 쉬운 원진 관계예요.','2027년에 유독 흔들리는 띠예요.'],
+  rh:'2027 행운 루틴',rs:e=>`내 사주에 부족한 ${e} 기운을 채워 주는 것들이에요. 올해 하나씩 해 보세요.`,en:'기운',
+  ch:'나만의 2027 부적 카드',cs:'부족한 기운을 채워 주는 부적이에요. 저장해서 잠금화면에 두고 다니세요.',tab:e=>`${e} 기운`,miss:e=>`부족한 ${e} 기운을 채워 줘요`,abl:'올해의 행운 루틴',luck:'행운',gui:'귀인',
+  sv1:'공유용 부적 저장',sv2:'배경화면용 부적 저장',ilju:p=>'갑을병정무기경신임계'[p.ds]+'자축인묘진사오미신유술해'[p.db]+'일주',
+  dl:{h:'이미지로 저장',s:'저장 · 공유하기',d:'다운로드',hint:'휴대폰에서는 이미지를 길게 눌러서 사진첩에 저장할 수도 있어요.',x:'닫기'}},
+ en:{qh:'2027 Q&A',qs:'The questions everyone asks in January, answered by your chart.',v:['GO','PICK YOUR MOMENT','NOT YET'],mo:'Best months',
+  ah:'Your lucky and careful signs',as:'Think of the people around you and their zodiac animals. Someone will come to mind.',good:'Lucky sign',care:'Careful sign',yrs:y=>'Born '+y.join(', '),
+  gp:'The one who clears your path when you’re stuck. Saju calls this your noble helper (cheon-eul gwi-in), so listen when someone of this sign gives advice.',
+  cp:'Not bad people, just easy to misread. Double-check money deals and big promises.',cw:['Clashes with your sign.','Clashes with your day animal.','A won-jin pair: little things sting.','Has a bumpy 2027.'],
+  rh:'Your 2027 lucky routine',rs:e=>`Things that add the ${e} energy your chart is missing. Try a few this year.`,en:'energy',
+  ch:'Your 2027 charm card',cs:'A charm that fills in the energy you’re missing. Save it and keep it on your lock screen.',tab:e=>e,miss:e=>`Fills your missing ${e}`,abl:'Your 2027 lucky routine',luck:'Lucky',gui:'Helpers',
+  sv1:'Save charm to share',sv2:'Save charm as wallpaper',ilju:p=>`${SR[p.ds]}-${BR[p.db]} day`,
+  dl:{h:'Save as image',s:'Save · Share',d:'Download',hint:'On your phone, you can also press and hold the image to save it to your photos.',x:'Close'}}
+};
+let NYCI=null,NYLAST=null;
+function nyBase(p){
+ const me=se(p.ds),st=[p.ys,p.ms,p.hs].filter(v=>v!==null),br=[p.yb,p.mb,p.db,p.hb].filter(v=>v!==null),oth=[...st.map(se),...br.map(b=>NYBE[b])],g=[0,0,0,0,0];oth.forEach(e=>g[(e-me+5)%5]++);
+ const grp=e=>(e-me+5)%5;const sup=g[0]+g[4]+((grp(NYBE[p.mb])==0||grp(NYBE[p.mb])==4)?1:0);const strong=sup>=(oth.length+1)/2;
+ const cnt=[0,0,0,0,0];[...[p.ys,p.ms,p.ds,p.hs].filter(v=>v!==null).map(se),...br.map(b=>NYBE[b])].forEach(e=>cnt[e]++);
+ return{grp,strong,cnt,help:gp=>strong?(gp==1||gp==2||gp==3):(gp==0||gp==4)}}
+function nyTopic(p,B,t){
+ const yg=B.grp(se(3)),bg=B.grp(NYBE[7]),change=[p.db,p.yb].some(b=>(b-7+12)%12==6||b==10||b==1);
+ const ms=[];for(let mi=0;mi<12;mi++){const s=(8+mi)%10,b=(mi+2)%12,gp=B.grp(se(s)),cl=(b-p.db+12)%12==6;ms.push({mi,v:(t.g.includes(gp)?2:0)+(B.help(gp)?1:0)+(NYHAP[p.db]==b?1:0)-(cl?3:0)})}
+ const best=ms.filter(m=>m.v>=2).sort((a,b)=>b.v-a.v||a.mi-b.mi).slice(0,3).sort((a,b)=>a.mi-b.mi);
+ const si=t.g.includes(yg),bi=t.g.includes(bg);
+ const s=(si?1:0)+(si&&B.help(yg)?1:0)+(bi?1:0)+(bi&&B.help(bg)?1:0)+(t.ch&&change?1:0)+(t.lv&&NYHAP[p.db]==7?1:0)+(t.mn&&B.strong?1:0)+(best.length>=3?1:best.length==2?.5:0);
+ return{lv:s>=3?0:s>=1.5?1:2,best}}
+const nyYrs=b=>{const r=[];for(let y=1972;y<=2008;y++)if(((y-4)%12+12)%12==b)r.push(y);return r};
+const nyJo=w=>{const c=w.charCodeAt(w.length-1);return(c-0xAC00)%28>0?'과':'와'};
+function nyCard(p,ci,u,k,gn){const c=NYCH[ci],rts=NYRT[ci].slice(0,3).map(x=>x[k]);
+ return`<div class="nytc" style="--mc:${c.mc};--dc:${c.dc}"><div class="nyti"><div class="nytt"><div><small>READLE CHARM · 2027</small><b>${c.n[k]}</b></div><i><img alt="" src="${STI(c.st)}"></i></div><div class="nyart"><img alt="" src="${STI(c.st)}"></div><span class="nychip">${u.miss(NYEL[LANG][ci])}</span><div class="nyab"><b>✦ ${u.abl}</b><ol>${rts.map(r=>`<li>${r}</li>`).join('')}</ol></div><div class="nytf"><span>${u.luck}: ${c.col[k]} · ${c.num} · ${c.dir[k]}</span><span>${u.gui}: ${gn}</span></div><div class="nytf nytf2"><span>${u.ilju(p)}</span><span>★</span></div></div></div>`}
+function nyHTML(p,f){
+ const u=NYUI[LANG],k=LANG=='ko'?0:1,B=nyBase(p),EL=NYEL[LANG],AN=NYANI[LANG];
+ const qa=NYTOP.map(t=>{const r=nyTopic(p,B,t),x=t[LANG];return`<div class="nyq sk"><h3>${x[0]}</h3><span class="nyv nyv${r.lv}">${u.v[r.lv]}</span><p>${x[1+r.lv]}</p>${r.best.length?`<div class="nymo">${u.mo}: ${r.best.map(m=>`<span>${NYMO[LANG][m.mi]}</span>`).join('')}</div>`:''}</div>`}).join('');
+ const gu=NYGUI[p.ds],cand=[[(p.yb+6)%12,0],[(p.db+6)%12,1],[NYWJ[p.yb],2],[1,3]].filter(([b])=>!gu.includes(b)&&b!==p.yb);
+ const seen=new Set(),care=[];cand.forEach(c=>{if(!seen.has(c[0])&&care.length<2){seen.add(c[0]);care.push(c)}});
+ const sc=(cls,lab,bs,txt,why)=>`<div class="nyac sk ${cls}"><small>${lab}</small><div class="nyims">${bs.map(b=>`<img alt="" src="${GZI(b%10,b)}">`).join('')}</div><b>${bs.map(b=>AN[b]).join(LANG=='ko'?' · ':' & ')}</b>${bs.map((b,i)=>`<p class="nyyr">${AN[b]}: ${u.yrs(nyYrs(b))}${why?`<br><strong>${why[i]}</strong>`:''}</p>`).join('')}<p>${txt}</p></div>`;
+ const order=[0,1,2,3,4].sort((a,b)=>B.cnt[a]-B.cnt[b]||a-b),e1=order[0],e2=order[1],miss2=[e1,...(B.cnt[e2]==0?[e2]:[])];
+ if(NYCI===null||!miss2.includes(NYCI))NYCI=e1;
+ const items=[...NYRT[e1].slice(0,3).map(x=>[x,e1]),...NYRT[e2].slice(0,2).map(x=>[x,e2])];
+ const missT=B.cnt[e2]==0?(LANG=='ko'?`${EL[e1]}${nyJo(EL[e1])} ${EL[e2]}`:`${EL[e1]} and ${EL[e2]}`):EL[e1];
+ const gn=gu.map(b=>AN[b]).join(LANG=='ko'?'·':' & ');
+ NYLAST={p,gn,miss2};
+ return`<div class="sec"><h2>${u.qh}</h2><p class="sub">${u.qs}</p><div class="nyqa">${qa}</div></div>
+ <div class="sec"><h2>${u.ah}</h2><p class="sub">${u.as}</p><div class="nyan">${sc('nyg',u.good,gu,u.gp)}${sc('nyc',u.care,care.map(c=>c[0]),u.cp,care.map(c=>u.cw[c[1]]))}</div></div>
+ <div class="sec"><h2>${u.rh}</h2><p class="sub">${u.rs(missT)}</p><ol class="nyrt sk">${items.map(([x,e])=>`<li><span><b>${x[k]}</b><small>${EL[e]} ${u.en}</small></span></li>`).join('')}</ol>
+  <h3 class="nych">${u.ch}</h3><p class="sub">${u.cs}</p>
+  ${miss2.length>1?`<div class="nytabs" role="group">${miss2.map(e=>`<button type="button" data-e="${e}" aria-pressed="${e==NYCI}">${u.tab(EL[e])}</button>`).join('')}</div>`:''}
+  <div class="nycw" id="nycw">${nyCard(p,NYCI,u,k,gn)}</div>
+  <div class="nysv"><button type="button" id="nysv1">${u.sv1}</button><button type="button" id="nysv2">${u.sv2}</button></div>
+ </div>`}
+function nyWire(){
+ const w=$('nycw');if(!w)return;
+ document.querySelectorAll('.nytabs button').forEach(b=>b.addEventListener('click',()=>{NYCI=+b.dataset.e;document.querySelectorAll('.nytabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));const u=NYUI[LANG];w.innerHTML=nyCard(NYLAST.p,NYCI,u,LANG=='ko'?0:1,NYLAST.gn)}));
+ $('nysv1').addEventListener('click',()=>nySave(0));$('nysv2').addEventListener('click',()=>nySave(1));
+}
+async function nySave(wall){
+ const u=NYUI[LANG],k=LANG=='ko'?0:1,c=NYCH[NYCI],p=NYLAST.p,P='#30263A',M='#FFFCF6';
+ try{await Promise.all(['700 60px Fredoka','800 30px Nunito','700 30px "Noto Sans KR"','900 30px "Noto Sans KR"'].map(f=>document.fonts.load(f)))}catch(e){}
+ const W=1080,H=wall?1920:1350,cv=document.createElement('canvas');cv.width=W;cv.height=H;const x=cv.getContext('2d');
+ const rr=(X,Y,w,h,r)=>{x.beginPath();if(x.roundRect)x.roundRect(X,Y,w,h,r);else x.rect(X,Y,w,h)};
+ const img=await new Promise(r=>{const i=new Image();i.onload=()=>r(i);i.onerror=()=>r(null);i.src=STI(c.st)});
+ if(wall){const g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,c.mc);g.addColorStop(1,M);x.fillStyle=g}else x.fillStyle=c.mc;x.fillRect(0,0,W,H);
+ const s=wall?1.12:1.08,cw=720*s,ch=1010*s,cx=(W-cw)/2,cy=wall?(H-ch-190):(H-ch)/2-10;
+ x.save();x.translate(cx,cy);x.scale(s,s);
+ x.fillStyle=P;rr(16,16,720,1010,40);x.fill();
+ x.fillStyle=c.dc;rr(0,0,720,1010,40);x.fill();
+ const hg=x.createLinearGradient(0,0,720,1010);hg.addColorStop(.3,'rgba(255,255,255,0)');hg.addColorStop(.45,'rgba(255,255,255,.55)');hg.addColorStop(.52,'rgba(255,230,250,.4)');hg.addColorStop(.58,'rgba(210,240,255,.45)');hg.addColorStop(.7,'rgba(255,255,255,0)');x.fillStyle=hg;rr(0,0,720,1010,40);x.fill();
+ x.lineWidth=7;x.strokeStyle=P;rr(0,0,720,1010,40);x.stroke();
+ x.fillStyle=c.mc;rr(22,22,676,966,26);x.fill();x.lineWidth=5;x.stroke();
+ const FN=LANG=='ko'?'"Noto Sans KR"':'Fredoka';
+ x.fillStyle=P;x.font='800 22px Nunito';x.globalAlpha=.7;x.fillText('READLE CHARM · 2027',48,84);x.globalAlpha=1;
+ x.font=(LANG=='ko'?'900 54px ':'700 56px ')+FN+', Nunito, sans-serif';x.fillText(c.n[k],48,142);
+ x.fillStyle='#fff';x.beginPath();x.arc(626,98,46,0,Math.PI*2);x.fill();x.lineWidth=5;x.stroke();if(img)x.drawImage(img,590,62,72,72);
+ const ag=x.createRadialGradient(360,400,20,360,400,330);ag.addColorStop(0,'#fff');ag.addColorStop(.35,'#fff');ag.addColorStop(1,c.mc);x.fillStyle=ag;rr(48,170,624,420,20);x.fill();x.lineWidth=5;x.stroke();
+ if(img)x.drawImage(img,195,215,330,330);
+ x.fillStyle=c.dc;x.font='700 44px Nunito';x.fillText('✦',80,232);x.font='700 30px Nunito';x.fillText('✦',610,262);x.font='700 38px Nunito';x.fillText('✦',580,560);
+ x.font='800 24px Nunito, "Noto Sans KR"';const chip=u.miss(NYEL[LANG][NYCI]),tw=x.measureText(chip).width;x.fillStyle=P;rr(48,610,tw+44,44,22);x.fill();x.fillStyle=M;x.fillText(chip,70,641);
+ x.fillStyle=P;x.font='900 32px Nunito, "Noto Sans KR"';x.fillText('✦ '+u.abl,48,708);
+ x.font='700 29px Nunito, "Noto Sans KR"';NYRT[NYCI].slice(0,3).forEach((r,i)=>{let t=(i+1)+'. '+r[k];while(x.measureText(t).width>620&&t.length>4)t=t.slice(0,-2)+'…';x.fillText(t,56,756+i*44)});
+ x.setLineDash([10,8]);x.lineWidth=4;x.beginPath();x.moveTo(48,902);x.lineTo(672,902);x.stroke();x.setLineDash([]);
+ x.font='800 22px Nunito, "Noto Sans KR"';x.fillText(`${u.luck}: ${c.col[k]} · ${c.num} · ${c.dir[k]}`,48,940);x.textAlign='right';x.fillText(`${u.gui}: ${NYLAST.gn}`,672,940);
+ x.textAlign='left';x.fillText(u.ilju(p),48,972);x.textAlign='right';x.fillText('★',672,972);x.textAlign='left';
+ x.restore();
+ x.fillStyle=P;x.globalAlpha=.6;x.font='700 30px Nunito';x.textAlign='center';x.fillText('readle-me.com',W/2,H-(wall?90:40));x.globalAlpha=1;x.textAlign='left';
+ const blob=await new Promise(r=>cv.toBlob(r,'image/png')),name=wall?'readle-me-charm-wallpaper.png':'readle-me-charm.png',url=URL.createObjectURL(blob);
+ let file=null;try{file=new File([blob],name,{type:'image/png'})}catch(e){}
+ const share=!!(file&&navigator.canShare&&navigator.canShare({files:[file]})),L=u.dl;
+ let d=document.getElementById('rmsv');if(!d){d=document.createElement('div');d.id='rmsv';d.className='rmsv';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');d.setAttribute('aria-labelledby','rmsvh');document.body.appendChild(d)}
+ const back=document.activeElement;
+ d.innerHTML=`<div class="rmsv-in"><button type="button" class="rmsv-x" aria-label="${L.x}">×</button><h2 id="rmsvh">${L.h}</h2><img src="${url}" alt="${c.n[k]}"><p>${L.hint}</p><div class="rmsv-b">${share?`<button type="button" class="rmsv-s">${L.s}</button>`:''}<a href="${url}" download="${name}">${L.d}</a></div></div>`;
+ d.hidden=false;const close=()=>{d.hidden=true;document.removeEventListener('keydown',esc);back&&back.focus&&back.focus()};const esc=e=>{if(e.key=='Escape')close()};
+ document.addEventListener('keydown',esc);d.onclick=e=>{if(e.target==d)close()};d.querySelector('.rmsv-x').onclick=close;
+ const sb=d.querySelector('.rmsv-s');if(sb)sb.onclick=()=>navigator.share({files:[file]}).catch(()=>{});
+ (sb||d.querySelector('.rmsv-x')).focus();
+}
+
 function render(p,f,quiet){
  last={p,f};
  const t=T_(),c=C_(),me=se(p.ds),yin=p.ds%2,y=vy(c.Y[f.g],p,f),MN=t.MN;
@@ -1110,7 +1294,7 @@ function render(p,f,quiet){
  const mn=i=>MN[i]+(i==11?t.jan:'');
  const top=[...f.pw].sort((a,b)=>a-b).map(mn).join(', '),low=[...f.lw].sort((a,b)=>a-b).map(mn).join(t.and);
  const best=f.months[f.pw[0]],need=f.miss.length?f.miss[0]:f.lo;
- $('out').innerHTML=(PAIR?compatHTML(p,PAIR):'')+`
+ $('out').innerHTML=`
  <div class="yc sk">
   <div class="duo"><div class="me" style="--c:${EC[me]}">${msvg(me,yin,t.meA(p))}</div><b>×</b><div class="me" style="--c:#ffd9d4"><svg viewBox="0 0 100 100" role="img" aria-label="${t.sheepA}"><image href="${GZI(3,7)}" width="100" height="100"/></svg></div></div>
   <div>
@@ -1191,10 +1375,10 @@ function render(p,f,quiet){
   </div>
  </div>
 
+ ${nyHTML(p,f)}
  <div class="sec motto sk"><span>${t.mt}</span><p>${y.motto}</p></div>
  <div class="shr sk"><h3>${t.shH}</h3><p>${t.shP}</p><div class="shb"><button type="button" id="sv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>${t.sv}</button><button type="button" id="sh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4m-4 4 4-4 4 4M6 12v7h12v-7"/></svg>${t.sl}</button><button type="button" id="cp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>${t.cp}</button></div><p class="fine" id="cpm" role="status"></p></div>
 
- ${inviteHTML(p)}
 
  <div class="acts agn"><button type="button" id="again">${t.ag}</button></div>
  <p class="fine">${t.fine}</p>`;
@@ -1204,7 +1388,7 @@ function render(p,f,quiet){
   document.querySelectorAll('.col i').forEach(i=>i.style.height=(i.dataset.h*0.62)+'%');
   document.querySelectorAll('output[data-n]').forEach(o=>{const n=+o.dataset.n;if(fast){o.textContent=n;return}const t0=performance.now(),step=now=>{const k=Math.min(1,(now-t0)/1200);o.textContent=Math.round(n*(1-(1-k)**3));if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)});
  }));
- wireInvite(p,fast);
+ nyWire();
  const txt=t.copy(y,f,t.grade(f.overall),top);
  $('cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(txt);$('cpm').textContent=t.cpd}catch(e){$('cpm').textContent=txt}});
  $('sh').addEventListener('click',async()=>{const u=SHARE_BASE;try{if(navigator.share){await navigator.share({title:'readle me.',text:t.slT,url:u});return}await navigator.clipboard.writeText(t.slT+' '+u);$('cpm').textContent=t.sld}catch(e){if(e&&e.name=='AbortError')return;$('cpm').textContent=t.slT+' '+u}});
